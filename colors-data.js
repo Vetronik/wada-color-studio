@@ -1,8 +1,8 @@
-// Sanzo Wada - A Dictionary of Color Combinations Vol. 2 (171 Colors & 233 Combinations)
+// Sanzo Wada Vol. 2 (171 Colors & 233 Combinations) + Curated Popular Online Colors & Palettes
 window.WADA_COLORS = [
   {
     "index": 0,
-    "chipNo": 1,
+    "chipNo": "1",
     "name": "Hermosa Pink",
     "hex": "#F9C1CE",
     "rgb": [
@@ -25,20 +25,13 @@ window.WADA_COLORS = [
     "kanji": "鴇色",
     "romaji": "toki-iro",
     "meaning": "crested-ibis pink",
-    "vol2Only": false,
-    "vol2Combinations": [
-      4,
-      20,
-      49,
-      90,
-      115,
-      132,
-      203
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 1,
-    "chipNo": 2,
+    "chipNo": "2",
     "name": "Corinthian Pink",
     "hex": "#F8B6BA",
     "rgb": [
@@ -61,22 +54,13 @@ window.WADA_COLORS = [
     "kanji": "肉色",
     "romaji": "niku-iro",
     "meaning": "flesh color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      27,
-      48,
-      66,
-      79,
-      82,
-      85,
-      94,
-      230,
-      231
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 2,
-    "chipNo": 3,
+    "chipNo": "3",
     "name": "Cameo Pink",
     "hex": "#E0B3B6",
     "rgb": [
@@ -99,18 +83,13 @@ window.WADA_COLORS = [
     "kanji": "一斤染",
     "romaji": "ikkon-zome",
     "meaning": "one-measure safflower dye",
-    "vol2Only": false,
-    "vol2Combinations": [
-      14,
-      30,
-      62,
-      213,
-      227
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 3,
-    "chipNo": 4,
+    "chipNo": "4",
     "name": "Fawn",
     "hex": "#D1B0A7",
     "rgb": [
@@ -133,19 +112,13 @@ window.WADA_COLORS = [
     "kanji": "桜鼠",
     "romaji": "sakura-nezumi",
     "meaning": "cherry-blossom gray",
-    "vol2Only": false,
-    "vol2Combinations": [
-      11,
-      24,
-      27,
-      28,
-      60,
-      71
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 4,
-    "chipNo": 5,
+    "chipNo": "5",
     "name": "Light Brown Drab",
     "hex": "#B59392",
     "rgb": [
@@ -168,18 +141,13 @@ window.WADA_COLORS = [
     "kanji": "梅鼠",
     "romaji": "ume-nezu",
     "meaning": "plum-blossom gray",
-    "vol2Only": false,
-    "vol2Combinations": [
-      35,
-      54,
-      104,
-      203,
-      228
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 5,
-    "chipNo": 6,
+    "chipNo": "6",
     "name": "Coral Red",
     "hex": "#F58E84",
     "rgb": [
@@ -202,24 +170,13 @@ window.WADA_COLORS = [
     "kanji": "珊瑚珠色",
     "romaji": "sangoshu-iro",
     "meaning": "coral-bead color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      47,
-      111,
-      117,
-      119,
-      150,
-      162,
-      164,
-      179,
-      187,
-      214,
-      219
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 6,
-    "chipNo": 7,
+    "chipNo": "7",
     "name": "Fresh Color",
     "hex": "#F6917E",
     "rgb": [
@@ -242,17 +199,13 @@ window.WADA_COLORS = [
     "kanji": "柿色",
     "romaji": "kaki-iro",
     "meaning": "persimmon color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      15,
-      35,
-      56,
-      227
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 7,
-    "chipNo": 8,
+    "chipNo": "8",
     "name": "Grenadine Pink",
     "hex": "#F48067",
     "rgb": [
@@ -275,18 +228,13 @@ window.WADA_COLORS = [
     "kanji": "洗朱",
     "romaji": "arai-shu",
     "meaning": "washed vermillion",
-    "vol2Only": false,
-    "vol2Combinations": [
-      27,
-      78,
-      131,
-      186,
-      220
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 8,
-    "chipNo": 9,
+    "chipNo": "9",
     "name": "Eosine Pink",
     "hex": "#F37F94",
     "rgb": [
@@ -309,25 +257,13 @@ window.WADA_COLORS = [
     "kanji": "浅紅",
     "romaji": "usu-kurenai",
     "meaning": "pale crimson",
-    "vol2Only": false,
-    "vol2Combinations": [
-      24,
-      25,
-      28,
-      38,
-      80,
-      104,
-      108,
-      145,
-      152,
-      216,
-      220,
-      233
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 9,
-    "chipNo": 10,
+    "chipNo": "10",
     "name": "Spinel Red",
     "hex": "#F27291",
     "rgb": [
@@ -350,19 +286,13 @@ window.WADA_COLORS = [
     "kanji": "紅梅色",
     "romaji": "kōbai-iro",
     "meaning": "red-plum-blossom color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      11,
-      21,
-      109,
-      134,
-      192,
-      218
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 10,
-    "chipNo": 11,
+    "chipNo": "11",
     "name": "Old Rose",
     "hex": "#D46D7A",
     "rgb": [
@@ -385,20 +315,13 @@ window.WADA_COLORS = [
     "kanji": "長春色",
     "romaji": "chōshun-iro",
     "meaning": "China-rose color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      4,
-      6,
-      36,
-      84,
-      94,
-      156,
-      163
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 11,
-    "chipNo": 12,
+    "chipNo": "12",
     "name": "Eugenia Red - A",
     "hex": "#E2625E",
     "rgb": [
@@ -421,20 +344,13 @@ window.WADA_COLORS = [
     "kanji": "緋褪色",
     "romaji": "hizame-iro",
     "meaning": "faded scarlet",
-    "vol2Only": false,
-    "vol2Combinations": [
-      18,
-      24,
-      82,
-      102,
-      191,
-      229,
-      232
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 12,
-    "chipNo": 13,
+    "chipNo": "13",
     "name": "Eugenia Red - B",
     "hex": "#DA525D",
     "rgb": [
@@ -457,19 +373,13 @@ window.WADA_COLORS = [
     "kanji": "浅緋",
     "romaji": "usu-hi",
     "meaning": "pale scarlet",
-    "vol2Only": false,
-    "vol2Combinations": [
-      10,
-      47,
-      88,
-      113,
-      208,
-      213
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 13,
-    "chipNo": 14,
+    "chipNo": "14",
     "name": "Raw Sienna",
     "hex": "#BB7125",
     "rgb": [
@@ -492,16 +402,13 @@ window.WADA_COLORS = [
     "kanji": "檜皮色",
     "romaji": "hiwada-iro",
     "meaning": "cypress-bark color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      2,
-      21,
-      56
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 14,
-    "chipNo": 15,
+    "chipNo": "15",
     "name": "Vinaceous Tawny",
     "hex": "#C56127",
     "rgb": [
@@ -524,15 +431,13 @@ window.WADA_COLORS = [
     "kanji": "柿渋色",
     "romaji": "kakishibu-iro",
     "meaning": "persimmon-tannin color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      99,
-      180
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 15,
-    "chipNo": 16,
+    "chipNo": "16",
     "name": "Jasper Red",
     "hex": "#EB5324",
     "rgb": [
@@ -555,18 +460,13 @@ window.WADA_COLORS = [
     "kanji": "紅柿色",
     "romaji": "beni-kaki-iro",
     "meaning": "crimson persimmon",
-    "vol2Only": false,
-    "vol2Combinations": [
-      69,
-      72,
-      96,
-      103,
-      158
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 16,
-    "chipNo": 17,
+    "chipNo": "17",
     "name": "Spectrum Red",
     "hex": "#E31F26",
     "rgb": [
@@ -589,28 +489,13 @@ window.WADA_COLORS = [
     "kanji": "赤色",
     "romaji": "aka-iro",
     "meaning": "red",
-    "vol2Only": false,
-    "vol2Combinations": [
-      5,
-      11,
-      38,
-      53,
-      66,
-      95,
-      113,
-      115,
-      137,
-      138,
-      149,
-      159,
-      173,
-      185,
-      210
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 17,
-    "chipNo": 18,
+    "chipNo": "18",
     "name": "Red Orange",
     "hex": "#DD4027",
     "rgb": [
@@ -633,26 +518,13 @@ window.WADA_COLORS = [
     "kanji": "朱色",
     "romaji": "shu-iro",
     "meaning": "vermillion",
-    "vol2Only": false,
-    "vol2Combinations": [
-      57,
-      64,
-      75,
-      97,
-      100,
-      101,
-      114,
-      128,
-      145,
-      148,
-      167,
-      176,
-      227
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 18,
-    "chipNo": 19,
+    "chipNo": "19",
     "name": "Etruscan Red",
     "hex": "#C55347",
     "rgb": [
@@ -675,15 +547,13 @@ window.WADA_COLORS = [
     "kanji": "雀茶",
     "romaji": "suzume-cha",
     "meaning": "sparrow tea brown",
-    "vol2Only": false,
-    "vol2Combinations": [
-      65,
-      153
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 19,
-    "chipNo": 20,
+    "chipNo": "20",
     "name": "Burnt Sienna",
     "hex": "#AE5224",
     "rgb": [
@@ -706,16 +576,13 @@ window.WADA_COLORS = [
     "kanji": "栗梅",
     "romaji": "kuri-ume",
     "meaning": "chestnut plum",
-    "vol2Only": false,
-    "vol2Combinations": [
-      4,
-      177,
-      178
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 20,
-    "chipNo": 21,
+    "chipNo": "21",
     "name": "Ochre Red",
     "hex": "#AB544D",
     "rgb": [
@@ -738,12 +605,13 @@ window.WADA_COLORS = [
     "kanji": "小豆茶",
     "romaji": "azuki-cha",
     "meaning": "adzuki tea brown",
-    "vol2Only": false,
-    "vol2Combinations": []
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 21,
-    "chipNo": 22,
+    "chipNo": "22",
     "name": "Scarlet",
     "hex": "#CB2F43",
     "rgb": [
@@ -766,18 +634,13 @@ window.WADA_COLORS = [
     "kanji": "紅",
     "romaji": "kurenai",
     "meaning": "crimson",
-    "vol2Only": false,
-    "vol2Combinations": [
-      15,
-      79,
-      161,
-      183,
-      205
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 22,
-    "chipNo": 23,
+    "chipNo": "23",
     "name": "Carmine",
     "hex": "#CC1236",
     "rgb": [
@@ -800,16 +663,13 @@ window.WADA_COLORS = [
     "kanji": "臙脂色",
     "romaji": "enji-iro",
     "meaning": "cochineal crimson",
-    "vol2Only": false,
-    "vol2Combinations": [
-      136,
-      181,
-      193
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 23,
-    "chipNo": 24,
+    "chipNo": "24",
     "name": "Indian Lake",
     "hex": "#C53C69",
     "rgb": [
@@ -832,19 +692,13 @@ window.WADA_COLORS = [
     "kanji": "浅蘇芳",
     "romaji": "usu-suō",
     "meaning": "pale sappanwood",
-    "vol2Only": false,
-    "vol2Combinations": [
-      11,
-      60,
-      68,
-      135,
-      143,
-      203
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 24,
-    "chipNo": 25,
+    "chipNo": "25",
     "name": "Rosolanc Purple",
     "hex": "#B73F74",
     "rgb": [
@@ -867,18 +721,13 @@ window.WADA_COLORS = [
     "kanji": "牡丹色",
     "romaji": "botan-iro",
     "meaning": "peony color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      45,
-      92,
-      106,
-      121,
-      204
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 25,
-    "chipNo": 26,
+    "chipNo": "26",
     "name": "Pomegranite Purple",
     "hex": "#B71F57",
     "rgb": [
@@ -901,22 +750,13 @@ window.WADA_COLORS = [
     "kanji": "苺色",
     "romaji": "ichigo-iro",
     "meaning": "strawberry color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      35,
-      63,
-      104,
-      123,
-      124,
-      133,
-      171,
-      189,
-      209
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 26,
-    "chipNo": 27,
+    "chipNo": "27",
     "name": "Hydrangea Red",
     "hex": "#A94151",
     "rgb": [
@@ -939,16 +779,13 @@ window.WADA_COLORS = [
     "kanji": "小豆色",
     "romaji": "azuki-iro",
     "meaning": "adzuki-bean color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      49,
-      215,
-      219
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 27,
-    "chipNo": 28,
+    "chipNo": "28",
     "name": "Brick Red",
     "hex": "#A84222",
     "rgb": [
@@ -971,17 +808,13 @@ window.WADA_COLORS = [
     "kanji": "柿色",
     "romaji": "kaki-iro",
     "meaning": "persimmon color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      219,
-      221,
-      222,
-      228
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 28,
-    "chipNo": 29,
+    "chipNo": "29",
     "name": "Carmine Red",
     "hex": "#A62C37",
     "rgb": [
@@ -1004,16 +837,13 @@ window.WADA_COLORS = [
     "kanji": "紅色",
     "romaji": "beni-iro",
     "meaning": "safflower crimson",
-    "vol2Only": false,
-    "vol2Combinations": [
-      14,
-      154,
-      175
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 29,
-    "chipNo": 30,
+    "chipNo": "30",
     "name": "Pompeian Red",
     "hex": "#AB2439",
     "rgb": [
@@ -1036,15 +866,13 @@ window.WADA_COLORS = [
     "kanji": "紅樺色",
     "romaji": "beni-kaba-iro",
     "meaning": "crimson birch",
-    "vol2Only": false,
-    "vol2Combinations": [
-      140,
-      197
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 30,
-    "chipNo": 31,
+    "chipNo": "31",
     "name": "Red",
     "hex": "#A72144",
     "rgb": [
@@ -1067,20 +895,13 @@ window.WADA_COLORS = [
     "kanji": "茜色",
     "romaji": "akane-iro",
     "meaning": "madder color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      4,
-      7,
-      11,
-      76,
-      81,
-      112,
-      164
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 31,
-    "chipNo": 32,
+    "chipNo": "32",
     "name": "Brown",
     "hex": "#7C4226",
     "rgb": [
@@ -1103,14 +924,13 @@ window.WADA_COLORS = [
     "kanji": "鳶茶色",
     "romaji": "tobi-cha-iro",
     "meaning": "kite tea brown",
-    "vol2Only": false,
-    "vol2Combinations": [
-      152
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 32,
-    "chipNo": 33,
+    "chipNo": "33",
     "name": "Hay's Russet",
     "hex": "#793327",
     "rgb": [
@@ -1133,15 +953,13 @@ window.WADA_COLORS = [
     "kanji": "鳶色",
     "romaji": "tobi-iro",
     "meaning": "black-kite brown",
-    "vol2Only": false,
-    "vol2Combinations": [
-      111,
-      153
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 33,
-    "chipNo": 34,
+    "chipNo": "34",
     "name": "Vandyke Red",
     "hex": "#82241F",
     "rgb": [
@@ -1164,15 +982,13 @@ window.WADA_COLORS = [
     "kanji": "紅海老茶",
     "romaji": "beni-ebicha",
     "meaning": "crimson shrimp brown",
-    "vol2Only": false,
-    "vol2Combinations": [
-      55,
-      218
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 34,
-    "chipNo": 35,
+    "chipNo": "35",
     "name": "Pansy Purple",
     "hex": "#7D133A",
     "rgb": [
@@ -1195,14 +1011,13 @@ window.WADA_COLORS = [
     "kanji": "蘇芳色",
     "romaji": "suō-iro",
     "meaning": "sappanwood color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      27
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 35,
-    "chipNo": 36,
+    "chipNo": "36",
     "name": "Pale Burnt Lake",
     "hex": "#802626",
     "rgb": [
@@ -1225,14 +1040,13 @@ window.WADA_COLORS = [
     "kanji": "海老茶色",
     "romaji": "ebicha-iro",
     "meaning": "shrimp brown",
-    "vol2Only": false,
-    "vol2Combinations": [
-      2
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 36,
-    "chipNo": 37,
+    "chipNo": "37",
     "name": "Violet Red",
     "hex": "#642D5E",
     "rgb": [
@@ -1255,12 +1069,13 @@ window.WADA_COLORS = [
     "kanji": "京紫",
     "romaji": "kyō-murasaki",
     "meaning": "Kyoto purple",
-    "vol2Only": false,
-    "vol2Combinations": []
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 37,
-    "chipNo": 38,
+    "chipNo": "38",
     "name": "Vistoris Lake",
     "hex": "#6D4145",
     "rgb": [
@@ -1283,18 +1098,13 @@ window.WADA_COLORS = [
     "kanji": "栗皮色",
     "romaji": "kurikawa-iro",
     "meaning": "chestnut-skin color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      10,
-      28,
-      34,
-      58,
-      77
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 38,
-    "chipNo": 39,
+    "chipNo": "39",
     "name": "Sulpher Yellow",
     "hex": "#F5ECC2",
     "rgb": [
@@ -1317,26 +1127,13 @@ window.WADA_COLORS = [
     "kanji": "蒸栗色",
     "romaji": "mushikuri-iro",
     "meaning": "steamed-chestnut color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      1,
-      21,
-      26,
-      40,
-      55,
-      63,
-      68,
-      104,
-      112,
-      117,
-      132,
-      134,
-      148
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 39,
-    "chipNo": 40,
+    "chipNo": "40",
     "name": "Pale Lemon Yellow",
     "hex": "#FFEFAE",
     "rgb": [
@@ -1359,25 +1156,13 @@ window.WADA_COLORS = [
     "kanji": "淡卵色",
     "romaji": "usu-tamago-iro",
     "meaning": "pale egg color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      13,
-      23,
-      54,
-      66,
-      72,
-      85,
-      102,
-      118,
-      162,
-      176,
-      187,
-      226
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 40,
-    "chipNo": 41,
+    "chipNo": "41",
     "name": "Naples Yellow",
     "hex": "#FBE6A0",
     "rgb": [
@@ -1400,31 +1185,13 @@ window.WADA_COLORS = [
     "kanji": "淡黄蘗",
     "romaji": "usu-kihada",
     "meaning": "pale Amur-cork-tree yellow",
-    "vol2Only": false,
-    "vol2Combinations": [
-      2,
-      27,
-      29,
-      47,
-      77,
-      89,
-      97,
-      105,
-      116,
-      151,
-      156,
-      158,
-      180,
-      208,
-      210,
-      214,
-      220,
-      230
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 41,
-    "chipNo": 42,
+    "chipNo": "42",
     "name": "Ivory Buff",
     "hex": "#EBD3A2",
     "rgb": [
@@ -1447,29 +1214,13 @@ window.WADA_COLORS = [
     "kanji": "白茶",
     "romaji": "shira-cha",
     "meaning": "whitish tea brown",
-    "vol2Only": false,
-    "vol2Combinations": [
-      5,
-      12,
-      19,
-      43,
-      56,
-      64,
-      81,
-      87,
-      89,
-      114,
-      135,
-      137,
-      144,
-      164,
-      223,
-      227
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 42,
-    "chipNo": 43,
+    "chipNo": "43",
     "name": "Seashell Pink",
     "hex": "#FDD4BD",
     "rgb": [
@@ -1492,23 +1243,13 @@ window.WADA_COLORS = [
     "kanji": "肌色",
     "romaji": "hada-iro",
     "meaning": "skin color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      1,
-      14,
-      25,
-      34,
-      60,
-      112,
-      150,
-      152,
-      159,
-      220
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 43,
-    "chipNo": 44,
+    "chipNo": "44",
     "name": "Light Pinkish Cinnamon",
     "hex": "#FCC79B",
     "rgb": [
@@ -1531,17 +1272,13 @@ window.WADA_COLORS = [
     "kanji": "淡香色",
     "romaji": "usu-kō-iro",
     "meaning": "pale incense color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      2,
-      4,
-      59,
-      74
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 44,
-    "chipNo": 45,
+    "chipNo": "45",
     "name": "Pinkish Cinnamon",
     "hex": "#EEB480",
     "rgb": [
@@ -1564,19 +1301,13 @@ window.WADA_COLORS = [
     "kanji": "砥粉色",
     "romaji": "tonoko-iro",
     "meaning": "whetstone-powder color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      2,
-      14,
-      66,
-      98,
-      125,
-      206
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 45,
-    "chipNo": 46,
+    "chipNo": "46",
     "name": "Cinnamon Buff",
     "hex": "#FDC57E",
     "rgb": [
@@ -1599,20 +1330,13 @@ window.WADA_COLORS = [
     "kanji": "玉蜀黍色",
     "romaji": "tōmorokoshi-iro",
     "meaning": "corn color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      22,
-      26,
-      45,
-      88,
-      111,
-      176,
-      221
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 46,
-    "chipNo": 47,
+    "chipNo": "47",
     "name": "Cream Yellow",
     "hex": "#FDBF68",
     "rgb": [
@@ -1635,20 +1359,13 @@ window.WADA_COLORS = [
     "kanji": "卵色",
     "romaji": "tamago-iro",
     "meaning": "egg color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      42,
-      91,
-      93,
-      154,
-      165,
-      201,
-      231
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 47,
-    "chipNo": 48,
+    "chipNo": "48",
     "name": "Golden Yellow",
     "hex": "#F3A257",
     "rgb": [
@@ -1671,15 +1388,13 @@ window.WADA_COLORS = [
     "kanji": "金茶",
     "romaji": "kin-cha",
     "meaning": "golden tea brown",
-    "vol2Only": false,
-    "vol2Combinations": [
-      18,
-      209
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 48,
-    "chipNo": 49,
+    "chipNo": "49",
     "name": "Vinaceous Cinnamon",
     "hex": "#EEA78C",
     "rgb": [
@@ -1702,18 +1417,13 @@ window.WADA_COLORS = [
     "kanji": "香色",
     "romaji": "kō-iro",
     "meaning": "incense color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      17,
-      33,
-      81,
-      88,
-      96
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 49,
-    "chipNo": 50,
+    "chipNo": "50",
     "name": "Ochraceous Salmon",
     "hex": "#D8A37B",
     "rgb": [
@@ -1736,18 +1446,13 @@ window.WADA_COLORS = [
     "kanji": "欵冬色",
     "romaji": "fuki-iro",
     "meaning": "butterbur color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      60,
-      97,
-      157,
-      158,
-      202
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 50,
-    "chipNo": 51,
+    "chipNo": "51",
     "name": "Isabella Color",
     "hex": "#C5A56E",
     "rgb": [
@@ -1770,14 +1475,13 @@ window.WADA_COLORS = [
     "kanji": "落葉色",
     "romaji": "ochiba-iro",
     "meaning": "fallen-leaf color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      84
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 51,
-    "chipNo": 52,
+    "chipNo": "52",
     "name": "Maple",
     "hex": "#C59F6B",
     "rgb": [
@@ -1800,19 +1504,13 @@ window.WADA_COLORS = [
     "kanji": "幹色",
     "romaji": "miki-iro",
     "meaning": "tree-trunk color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      6,
-      10,
-      90,
-      114,
-      211,
-      231
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 52,
-    "chipNo": 53,
+    "chipNo": "53",
     "name": "Olive Buff",
     "hex": "#C1C494",
     "rgb": [
@@ -1835,21 +1533,13 @@ window.WADA_COLORS = [
     "kanji": "桑色白茶",
     "romaji": "kuwa-iro-shira-cha",
     "meaning": "whitish mulberry tea",
-    "vol2Only": false,
-    "vol2Combinations": [
-      15,
-      33,
-      50,
-      84,
-      140,
-      145,
-      221,
-      226
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 53,
-    "chipNo": 54,
+    "chipNo": "54",
     "name": "Ecru",
     "hex": "#C2AE93",
     "rgb": [
@@ -1872,20 +1562,13 @@ window.WADA_COLORS = [
     "kanji": "灰汁色",
     "romaji": "aku-iro",
     "meaning": "lye color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      3,
-      82,
-      86,
-      90,
-      100,
-      112,
-      212
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 54,
-    "chipNo": 55,
+    "chipNo": "55",
     "name": "Yellow",
     "hex": "#FFF200",
     "rgb": [
@@ -1908,23 +1591,13 @@ window.WADA_COLORS = [
     "kanji": "黄色",
     "romaji": "ki-iro",
     "meaning": "yellow",
-    "vol2Only": false,
-    "vol2Combinations": [
-      20,
-      66,
-      104,
-      120,
-      132,
-      139,
-      140,
-      166,
-      206,
-      222
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 55,
-    "chipNo": 56,
+    "chipNo": "56",
     "name": "Lemon Yellow",
     "hex": "#F8ED43",
     "rgb": [
@@ -1947,16 +1620,13 @@ window.WADA_COLORS = [
     "kanji": "金絲雀色",
     "romaji": "kanariya-iro",
     "meaning": "canary color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      33,
-      108,
-      138
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 56,
-    "chipNo": 57,
+    "chipNo": "57",
     "name": "Apricot Yellow",
     "hex": "#FFDD00",
     "rgb": [
@@ -1979,21 +1649,13 @@ window.WADA_COLORS = [
     "kanji": "鬱金色",
     "romaji": "ukon-iro",
     "meaning": "turmeric color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      6,
-      107,
-      130,
-      167,
-      171,
-      193,
-      194,
-      224
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 57,
-    "chipNo": 58,
+    "chipNo": "58",
     "name": "Pyrite Yellow",
     "hex": "#CAB356",
     "rgb": [
@@ -2016,18 +1678,13 @@ window.WADA_COLORS = [
     "kanji": "淡青朽葉",
     "romaji": "usu-ao-kuchiba",
     "meaning": "pale blue-green decayed leaves",
-    "vol2Only": false,
-    "vol2Combinations": [
-      26,
-      29,
-      83,
-      155,
-      189
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 58,
-    "chipNo": 59,
+    "chipNo": "59",
     "name": "Olive Ocher",
     "hex": "#D6B43E",
     "rgb": [
@@ -2050,18 +1707,13 @@ window.WADA_COLORS = [
     "kanji": "油色",
     "romaji": "abura-iro",
     "meaning": "oil color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      18,
-      68,
-      163,
-      197,
-      215
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 59,
-    "chipNo": 60,
+    "chipNo": "60",
     "name": "Yellow Ocher",
     "hex": "#E2B540",
     "rgb": [
@@ -2084,23 +1736,13 @@ window.WADA_COLORS = [
     "kanji": "山吹茶",
     "romaji": "yamabuki-cha",
     "meaning": "kerria tea gold",
-    "vol2Only": false,
-    "vol2Combinations": [
-      9,
-      67,
-      73,
-      131,
-      147,
-      175,
-      185,
-      192,
-      225,
-      232
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 60,
-    "chipNo": 61,
+    "chipNo": "61",
     "name": "Orange Yellow",
     "hex": "#FCB315",
     "rgb": [
@@ -2123,23 +1765,13 @@ window.WADA_COLORS = [
     "kanji": "山吹色",
     "romaji": "yamabuki-iro",
     "meaning": "kerria color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      96,
-      98,
-      100,
-      113,
-      127,
-      152,
-      160,
-      181,
-      218,
-      233
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 61,
-    "chipNo": 62,
+    "chipNo": "62",
     "name": "Yellow Orange",
     "hex": "#F99D1B",
     "rgb": [
@@ -2162,17 +1794,13 @@ window.WADA_COLORS = [
     "kanji": "柑子色",
     "romaji": "kōji-iro",
     "meaning": "mandarin-orange color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      4,
-      136,
-      153,
-      182
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 62,
-    "chipNo": 63,
+    "chipNo": "63",
     "name": "Apricot Orange",
     "hex": "#F68C50",
     "rgb": [
@@ -2195,20 +1823,13 @@ window.WADA_COLORS = [
     "kanji": "深支子",
     "romaji": "koki-kuchinashi",
     "meaning": "deep gardenia",
-    "vol2Only": false,
-    "vol2Combinations": [
-      60,
-      76,
-      94,
-      122,
-      166,
-      183,
-      200
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 63,
-    "chipNo": 64,
+    "chipNo": "64",
     "name": "Orange",
     "hex": "#F37420",
     "rgb": [
@@ -2231,20 +1852,13 @@ window.WADA_COLORS = [
     "kanji": "橙色",
     "romaji": "tōshoku",
     "meaning": "bitter-orange color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      31,
-      42,
-      77,
-      80,
-      178,
-      196,
-      198
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 64,
-    "chipNo": 65,
+    "chipNo": "65",
     "name": "Peach Red",
     "hex": "#F15A30",
     "rgb": [
@@ -2267,19 +1881,13 @@ window.WADA_COLORS = [
     "kanji": "杏色",
     "romaji": "anzu-iro",
     "meaning": "apricot color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      13,
-      87,
-      146,
-      206,
-      210,
-      221
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 65,
-    "chipNo": 66,
+    "chipNo": "66",
     "name": "English Red",
     "hex": "#D96629",
     "rgb": [
@@ -2302,21 +1910,13 @@ window.WADA_COLORS = [
     "kanji": "蒲色",
     "romaji": "kaba-iro",
     "meaning": "cattail color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      9,
-      30,
-      118,
-      156,
-      184,
-      195,
-      199,
-      231
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 66,
-    "chipNo": 67,
+    "chipNo": "67",
     "name": "Cinnamon Rufous",
     "hex": "#C27544",
     "rgb": [
@@ -2339,15 +1939,13 @@ window.WADA_COLORS = [
     "kanji": "代赭色",
     "romaji": "taisha-iro",
     "meaning": "red-ocher color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      60,
-      208
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 67,
-    "chipNo": 68,
+    "chipNo": "68",
     "name": "Orange Rufous",
     "hex": "#C16B27",
     "rgb": [
@@ -2370,18 +1968,13 @@ window.WADA_COLORS = [
     "kanji": "飴色",
     "romaji": "ame-iro",
     "meaning": "candy color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      39,
-      61,
-      67,
-      83,
-      154
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 68,
-    "chipNo": 69,
+    "chipNo": "69",
     "name": "Sulphine Yellow",
     "hex": "#C19F2C",
     "rgb": [
@@ -2404,21 +1997,13 @@ window.WADA_COLORS = [
     "kanji": "黄蘗色",
     "romaji": "kihada-iro",
     "meaning": "Amur-cork-tree yellow",
-    "vol2Only": false,
-    "vol2Combinations": [
-      8,
-      52,
-      70,
-      126,
-      129,
-      168,
-      216,
-      228
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 69,
-    "chipNo": 70,
+    "chipNo": "70",
     "name": "Khaki",
     "hex": "#BC892B",
     "rgb": [
@@ -2441,21 +2026,13 @@ window.WADA_COLORS = [
     "kanji": "黄茶",
     "romaji": "ki-cha",
     "meaning": "yellow tea",
-    "vol2Only": false,
-    "vol2Combinations": [
-      9,
-      12,
-      32,
-      74,
-      75,
-      79,
-      207,
-      222
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 70,
-    "chipNo": 71,
+    "chipNo": "71",
     "name": "Citron Yellow",
     "hex": "#B2B73E",
     "rgb": [
@@ -2478,18 +2055,13 @@ window.WADA_COLORS = [
     "kanji": "菜種油色",
     "romaji": "natane-iro",
     "meaning": "rapeseed-oil color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      2,
-      23,
-      36,
-      59,
-      228
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 71,
-    "chipNo": 72,
+    "chipNo": "72",
     "name": "Citrine",
     "hex": "#B09F36",
     "rgb": [
@@ -2512,17 +2084,13 @@ window.WADA_COLORS = [
     "kanji": "青朽葉",
     "romaji": "ao-kuchiba",
     "meaning": "blue-green decayed leaves",
-    "vol2Only": false,
-    "vol2Combinations": [
-      2,
-      7,
-      29,
-      220
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 72,
-    "chipNo": 73,
+    "chipNo": "73",
     "name": "Buffy Citrine",
     "hex": "#96874D",
     "rgb": [
@@ -2545,16 +2113,13 @@ window.WADA_COLORS = [
     "kanji": "黄海松茶",
     "romaji": "ki-miru-cha",
     "meaning": "yellow seaweed tea",
-    "vol2Only": false,
-    "vol2Combinations": [
-      14,
-      54,
-      91
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 73,
-    "chipNo": 74,
+    "chipNo": "74",
     "name": "Dark Citrine",
     "hex": "#8B835B",
     "rgb": [
@@ -2577,14 +2142,13 @@ window.WADA_COLORS = [
     "kanji": "路考茶",
     "romaji": "rokō-cha",
     "meaning": "Rokō's tea brown",
-    "vol2Only": false,
-    "vol2Combinations": [
-      3
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 74,
-    "chipNo": 75,
+    "chipNo": "75",
     "name": "Light Grayish Olive",
     "hex": "#848061",
     "rgb": [
@@ -2607,12 +2171,13 @@ window.WADA_COLORS = [
     "kanji": "利久茶",
     "romaji": "rikyū-cha",
     "meaning": "Rikyū tea brown",
-    "vol2Only": false,
-    "vol2Combinations": []
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 75,
-    "chipNo": 76,
+    "chipNo": "76",
     "name": "Krongbergs Green",
     "hex": "#84875E",
     "rgb": [
@@ -2635,14 +2200,13 @@ window.WADA_COLORS = [
     "kanji": "鶯色",
     "romaji": "uguisu-iro",
     "meaning": "bush-warbler color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      8
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 76,
-    "chipNo": 77,
+    "chipNo": "77",
     "name": "Olive",
     "hex": "#837E31",
     "rgb": [
@@ -2665,14 +2229,13 @@ window.WADA_COLORS = [
     "kanji": "橄欖色",
     "romaji": "orību",
     "meaning": "olive color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      212
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 77,
-    "chipNo": 78,
+    "chipNo": "78",
     "name": "Orange Citrine",
     "hex": "#986F2D",
     "rgb": [
@@ -2695,20 +2258,13 @@ window.WADA_COLORS = [
     "kanji": "銀煤竹",
     "romaji": "gin-susutake",
     "meaning": "silvery soot-stained bamboo",
-    "vol2Only": false,
-    "vol2Combinations": [
-      30,
-      57,
-      87,
-      155,
-      158,
-      173,
-      179
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 78,
-    "chipNo": 79,
+    "chipNo": "79",
     "name": "Sudan Brown",
     "hex": "#A36752",
     "rgb": [
@@ -2731,18 +2287,13 @@ window.WADA_COLORS = [
     "kanji": "丁字茶",
     "romaji": "chōji-cha",
     "meaning": "clove tea brown",
-    "vol2Only": false,
-    "vol2Combinations": [
-      15,
-      71,
-      151,
-      212,
-      217
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 79,
-    "chipNo": 80,
+    "chipNo": "80",
     "name": "Olive Green",
     "hex": "#6B7140",
     "rgb": [
@@ -2765,12 +2316,13 @@ window.WADA_COLORS = [
     "kanji": "海松茶",
     "romaji": "miru-cha",
     "meaning": "seaweed tea",
-    "vol2Only": false,
-    "vol2Combinations": []
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 80,
-    "chipNo": 81,
+    "chipNo": "81",
     "name": "Light Brownish Olive",
     "hex": "#806E4B",
     "rgb": [
@@ -2793,16 +2345,13 @@ window.WADA_COLORS = [
     "kanji": "鶯茶",
     "romaji": "uguisu-cha",
     "meaning": "bush-warbler tea brown",
-    "vol2Only": false,
-    "vol2Combinations": [
-      18,
-      50,
-      57
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 81,
-    "chipNo": 82,
+    "chipNo": "82",
     "name": "Deep Grayish Olive",
     "hex": "#635A3A",
     "rgb": [
@@ -2825,12 +2374,13 @@ window.WADA_COLORS = [
     "kanji": "生壁色",
     "romaji": "namakabe-iro",
     "meaning": "fresh-plaster-wall color",
-    "vol2Only": false,
-    "vol2Combinations": []
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 82,
-    "chipNo": 83,
+    "chipNo": "83",
     "name": "Pale Raw Umber",
     "hex": "#71502F",
     "rgb": [
@@ -2853,17 +2403,13 @@ window.WADA_COLORS = [
     "kanji": "媚茶色",
     "romaji": "kobi-cha-iro",
     "meaning": "alluring tea brown",
-    "vol2Only": false,
-    "vol2Combinations": [
-      93,
-      125,
-      153,
-      210
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 83,
-    "chipNo": 84,
+    "chipNo": "84",
     "name": "Sepia",
     "hex": "#644B1E",
     "rgb": [
@@ -2886,17 +2432,13 @@ window.WADA_COLORS = [
     "kanji": "憲法色",
     "romaji": "kenpō-iro",
     "meaning": "Kenpō black-brown",
-    "vol2Only": false,
-    "vol2Combinations": [
-      41,
-      72,
-      150,
-      164
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 84,
-    "chipNo": 85,
+    "chipNo": "85",
     "name": "Madder Brown",
     "hex": "#762C19",
     "rgb": [
@@ -2919,16 +2461,13 @@ window.WADA_COLORS = [
     "kanji": "赤白橡",
     "romaji": "aka-no-shiro-tsurubami",
     "meaning": "reddish pale oak",
-    "vol2Only": false,
-    "vol2Combinations": [
-      78,
-      198,
-      207
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 85,
-    "chipNo": 86,
+    "chipNo": "86",
     "name": "Mars Brown Tobacco",
     "hex": "#653514",
     "rgb": [
@@ -2951,19 +2490,13 @@ window.WADA_COLORS = [
     "kanji": "煙草色",
     "romaji": "tabako-iro",
     "meaning": "tobacco color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      59,
-      84,
-      156,
-      163,
-      195,
-      209
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 86,
-    "chipNo": 87,
+    "chipNo": "87",
     "name": "Vandyke Brown",
     "hex": "#4B3317",
     "rgb": [
@@ -2986,20 +2519,13 @@ window.WADA_COLORS = [
     "kanji": "焦茶色",
     "romaji": "koge-cha-iro",
     "meaning": "scorched tea brown",
-    "vol2Only": false,
-    "vol2Combinations": [
-      3,
-      34,
-      168,
-      203,
-      211,
-      218,
-      227
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 87,
-    "chipNo": 88,
+    "chipNo": "88",
     "name": "Turquoise Green",
     "hex": "#B5DECC",
     "rgb": [
@@ -3022,19 +2548,13 @@ window.WADA_COLORS = [
     "kanji": "白緑",
     "romaji": "byakuroku",
     "meaning": "whitish mineral green",
-    "vol2Only": false,
-    "vol2Combinations": [
-      20,
-      85,
-      113,
-      206,
-      225,
-      228
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 88,
-    "chipNo": 89,
+    "chipNo": "89",
     "name": "Glaucous Green",
     "hex": "#B4CDC2",
     "rgb": [
@@ -3057,18 +2577,13 @@ window.WADA_COLORS = [
     "kanji": "裏葉色",
     "romaji": "uraha-iro",
     "meaning": "leaf-underside color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      1,
-      59,
-      63,
-      86,
-      92
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 89,
-    "chipNo": 90,
+    "chipNo": "90",
     "name": "Dark Greenish Glaucous",
     "hex": "#B7C2A9",
     "rgb": [
@@ -3091,16 +2606,13 @@ window.WADA_COLORS = [
     "kanji": "若苗色",
     "romaji": "wakanae-iro",
     "meaning": "young rice-seedling color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      51,
-      68,
-      112
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 90,
-    "chipNo": 91,
+    "chipNo": "91",
     "name": "Yellow Green",
     "hex": "#AFD472",
     "rgb": [
@@ -3123,16 +2635,13 @@ window.WADA_COLORS = [
     "kanji": "若草色",
     "romaji": "wakakusa-iro",
     "meaning": "young grass color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      53,
-      124,
-      219
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 91,
-    "chipNo": 92,
+    "chipNo": "92",
     "name": "Light Green Yellow",
     "hex": "#C7D14F",
     "rgb": [
@@ -3155,17 +2664,13 @@ window.WADA_COLORS = [
     "kanji": "鶸色",
     "romaji": "hiwa-iro",
     "meaning": "siskin color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      87,
-      177,
-      193,
-      211
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 92,
-    "chipNo": 93,
+    "chipNo": "93",
     "name": "Night Green",
     "hex": "#87C540",
     "rgb": [
@@ -3188,16 +2693,13 @@ window.WADA_COLORS = [
     "kanji": "鶸萌木",
     "romaji": "hiwa-moegi",
     "meaning": "siskin sprout-green",
-    "vol2Only": false,
-    "vol2Combinations": [
-      34,
-      43,
-      115
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 93,
-    "chipNo": 94,
+    "chipNo": "94",
     "name": "Olive Yellow",
     "hex": "#A6A159",
     "rgb": [
@@ -3220,14 +2722,13 @@ window.WADA_COLORS = [
     "kanji": "苔色",
     "romaji": "koke-iro",
     "meaning": "moss color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      24
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 94,
-    "chipNo": 95,
+    "chipNo": "95",
     "name": "Artemesia Green",
     "hex": "#709390",
     "rgb": [
@@ -3250,20 +2751,13 @@ window.WADA_COLORS = [
     "kanji": "千草鼠",
     "romaji": "chigusa-nezumi",
     "meaning": "thousand-grass gray",
-    "vol2Only": false,
-    "vol2Combinations": [
-      29,
-      30,
-      31,
-      67,
-      125,
-      222,
-      227
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 95,
-    "chipNo": 96,
+    "chipNo": "96",
     "name": "Andover Green",
     "hex": "#6D7E77",
     "rgb": [
@@ -3286,15 +2780,13 @@ window.WADA_COLORS = [
     "kanji": "山鳩色",
     "romaji": "yamabato-iro",
     "meaning": "turtledove green",
-    "vol2Only": false,
-    "vol2Combinations": [
-      9,
-      61
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 96,
-    "chipNo": 97,
+    "chipNo": "97",
     "name": "Rainette Green",
     "hex": "#8FA071",
     "rgb": [
@@ -3317,14 +2809,13 @@ window.WADA_COLORS = [
     "kanji": "松葉色",
     "romaji": "matsuba-iro",
     "meaning": "pine-needle green",
-    "vol2Only": false,
-    "vol2Combinations": [
-      152
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 97,
-    "chipNo": 98,
+    "chipNo": "98",
     "name": "Chromium Green",
     "hex": "#719470",
     "rgb": [
@@ -3347,21 +2838,13 @@ window.WADA_COLORS = [
     "kanji": "老緑",
     "romaji": "oi-midori",
     "meaning": "aged green",
-    "vol2Only": false,
-    "vol2Combinations": [
-      18,
-      77,
-      79,
-      90,
-      195,
-      208,
-      226,
-      231
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 98,
-    "chipNo": 99,
+    "chipNo": "99",
     "name": "Pistachio Green",
     "hex": "#648F7B",
     "rgb": [
@@ -3384,18 +2867,13 @@ window.WADA_COLORS = [
     "kanji": "木賊色",
     "romaji": "tokusa-iro",
     "meaning": "scouring-rush green",
-    "vol2Only": false,
-    "vol2Combinations": [
-      51,
-      92,
-      128,
-      148,
-      161
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 99,
-    "chipNo": 100,
+    "chipNo": "100",
     "name": "Sea Green",
     "hex": "#00B49B",
     "rgb": [
@@ -3418,17 +2896,13 @@ window.WADA_COLORS = [
     "kanji": "若竹色",
     "romaji": "wakatake-iro",
     "meaning": "young-bamboo green",
-    "vol2Only": false,
-    "vol2Combinations": [
-      40,
-      151,
-      165,
-      172
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 100,
-    "chipNo": 101,
+    "chipNo": "101",
     "name": "Benzol Green",
     "hex": "#00978D",
     "rgb": [
@@ -3451,16 +2925,13 @@ window.WADA_COLORS = [
     "kanji": "青竹色",
     "romaji": "aotake-iro",
     "meaning": "green-bamboo color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      55,
-      129,
-      197
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 101,
-    "chipNo": 102,
+    "chipNo": "102",
     "name": "Light Porcelain Green",
     "hex": "#00908A",
     "rgb": [
@@ -3483,18 +2954,13 @@ window.WADA_COLORS = [
     "kanji": "老竹色",
     "romaji": "oitake-iro",
     "meaning": "aged-bamboo color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      3,
-      80,
-      116,
-      177,
-      228
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 102,
-    "chipNo": 103,
+    "chipNo": "103",
     "name": "Green",
     "hex": "#489B6E",
     "rgb": [
@@ -3517,26 +2983,13 @@ window.WADA_COLORS = [
     "kanji": "緑色",
     "romaji": "midori-iro",
     "meaning": "green",
-    "vol2Only": false,
-    "vol2Combinations": [
-      13,
-      22,
-      88,
-      89,
-      96,
-      99,
-      102,
-      107,
-      127,
-      210,
-      211,
-      218,
-      224
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 103,
-    "chipNo": 104,
+    "chipNo": "104",
     "name": "Dull Viridian Green",
     "hex": "#009465",
     "rgb": [
@@ -3559,18 +3012,13 @@ window.WADA_COLORS = [
     "kanji": "草色",
     "romaji": "kusa-iro",
     "meaning": "grass color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      35,
-      65,
-      137,
-      180,
-      201
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 104,
-    "chipNo": 105,
+    "chipNo": "105",
     "name": "Oil Green",
     "hex": "#819238",
     "rgb": [
@@ -3593,15 +3041,13 @@ window.WADA_COLORS = [
     "kanji": "麹塵",
     "romaji": "kikujin",
     "meaning": "yeast-mold dust green",
-    "vol2Only": false,
-    "vol2Combinations": [
-      42,
-      198
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 105,
-    "chipNo": 106,
+    "chipNo": "106",
     "name": "Diamine Green",
     "hex": "#1A7444",
     "rgb": [
@@ -3624,17 +3070,13 @@ window.WADA_COLORS = [
     "kanji": "常磐色",
     "romaji": "tokiwa-iro",
     "meaning": "evergreen color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      8,
-      103,
-      136,
-      185
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 106,
-    "chipNo": 107,
+    "chipNo": "107",
     "name": "Cossack Green",
     "hex": "#437742",
     "rgb": [
@@ -3657,18 +3099,13 @@ window.WADA_COLORS = [
     "kanji": "萌木色",
     "romaji": "moegi-iro",
     "meaning": "sprouting-tree green",
-    "vol2Only": false,
-    "vol2Combinations": [
-      53,
-      70,
-      174,
-      177,
-      199
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 107,
-    "chipNo": 108,
+    "chipNo": "108",
     "name": "Lincoln Green",
     "hex": "#555832",
     "rgb": [
@@ -3691,15 +3128,13 @@ window.WADA_COLORS = [
     "kanji": "海松色",
     "romaji": "miru-iro",
     "meaning": "seaweed color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      42,
-      65
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 108,
-    "chipNo": 109,
+    "chipNo": "109",
     "name": "Blackish Olive",
     "hex": "#42533E",
     "rgb": [
@@ -3722,17 +3157,13 @@ window.WADA_COLORS = [
     "kanji": "藍海松茶",
     "romaji": "ai-miru-cha",
     "meaning": "indigo seaweed tea",
-    "vol2Only": false,
-    "vol2Combinations": [
-      29,
-      30,
-      162,
-      225
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 109,
-    "chipNo": 110,
+    "chipNo": "110",
     "name": "Deep Slate Olive",
     "hex": "#253122",
     "rgb": [
@@ -3755,15 +3186,13 @@ window.WADA_COLORS = [
     "kanji": "千斎茶",
     "romaji": "sensai-cha",
     "meaning": "Sensai tea brown",
-    "vol2Only": false,
-    "vol2Combinations": [
-      57,
-      173
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 110,
-    "chipNo": 111,
+    "chipNo": "111",
     "name": "Nile Blue",
     "hex": "#BCE4E5",
     "rgb": [
@@ -3786,18 +3215,13 @@ window.WADA_COLORS = [
     "kanji": "水色",
     "romaji": "mizu-iro",
     "meaning": "water color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      13,
-      14,
-      207,
-      208,
-      222
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 111,
-    "chipNo": 112,
+    "chipNo": "112",
     "name": "Pale King's Blue",
     "hex": "#A7D4E4",
     "rgb": [
@@ -3820,29 +3244,13 @@ window.WADA_COLORS = [
     "kanji": "瓶覗",
     "romaji": "kamenozoki",
     "meaning": "a peek into the dye vat",
-    "vol2Only": false,
-    "vol2Combinations": [
-      31,
-      32,
-      63,
-      71,
-      84,
-      90,
-      111,
-      113,
-      145,
-      152,
-      153,
-      163,
-      193,
-      214,
-      220,
-      230
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 112,
-    "chipNo": 113,
+    "chipNo": "113",
     "name": "Light Glaucous Blue",
     "hex": "#A5C8D1",
     "rgb": [
@@ -3865,29 +3273,13 @@ window.WADA_COLORS = [
     "kanji": "深川鼠",
     "romaji": "fukagawa-nezumi",
     "meaning": "Fukagawa gray",
-    "vol2Only": false,
-    "vol2Combinations": [
-      7,
-      16,
-      17,
-      23,
-      44,
-      54,
-      58,
-      88,
-      93,
-      154,
-      170,
-      186,
-      187,
-      196,
-      218,
-      223
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 113,
-    "chipNo": 114,
+    "chipNo": "114",
     "name": "Salvia Blue",
     "hex": "#97ACC8",
     "rgb": [
@@ -3910,19 +3302,13 @@ window.WADA_COLORS = [
     "kanji": "空色",
     "romaji": "sora-iro",
     "meaning": "sky color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      33,
-      72,
-      105,
-      151,
-      189,
-      217
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 114,
-    "chipNo": 115,
+    "chipNo": "115",
     "name": "Cobalt Green",
     "hex": "#96D1AA",
     "rgb": [
@@ -3945,22 +3331,13 @@ window.WADA_COLORS = [
     "kanji": "青磁色",
     "romaji": "seiji-iro",
     "meaning": "celadon color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      5,
-      20,
-      22,
-      41,
-      73,
-      76,
-      182,
-      190,
-      211
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 115,
-    "chipNo": 116,
+    "chipNo": "116",
     "name": "Calamine Blue",
     "hex": "#78CDD0",
     "rgb": [
@@ -3983,25 +3360,13 @@ window.WADA_COLORS = [
     "kanji": "淡浅葱",
     "romaji": "usu-asagi",
     "meaning": "pale onion blue",
-    "vol2Only": false,
-    "vol2Combinations": [
-      20,
-      36,
-      80,
-      124,
-      150,
-      167,
-      188,
-      217,
-      219,
-      221,
-      226,
-      229
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 116,
-    "chipNo": 117,
+    "chipNo": "117",
     "name": "Venice Green",
     "hex": "#62C6BF",
     "rgb": [
@@ -4024,22 +3389,13 @@ window.WADA_COLORS = [
     "kanji": "水浅葱",
     "romaji": "mizu-asagi",
     "meaning": "water onion-blue",
-    "vol2Only": false,
-    "vol2Combinations": [
-      7,
-      106,
-      111,
-      162,
-      202,
-      213,
-      225,
-      230,
-      233
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 117,
-    "chipNo": 118,
+    "chipNo": "118",
     "name": "Cerulian Blue",
     "hex": "#0093A5",
     "rgb": [
@@ -4062,24 +3418,13 @@ window.WADA_COLORS = [
     "kanji": "花浅葱",
     "romaji": "hana-asagi",
     "meaning": "flower pale-indigo",
-    "vol2Only": false,
-    "vol2Combinations": [
-      16,
-      77,
-      78,
-      104,
-      112,
-      113,
-      134,
-      139,
-      147,
-      165,
-      206
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 118,
-    "chipNo": 119,
+    "chipNo": "119",
     "name": "Peacock Blue",
     "hex": "#00939B",
     "rgb": [
@@ -4102,15 +3447,13 @@ window.WADA_COLORS = [
     "kanji": "浅葱色",
     "romaji": "asagi-iro",
     "meaning": "pale scallion blue",
-    "vol2Only": false,
-    "vol2Combinations": [
-      41,
-      45
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 119,
-    "chipNo": 120,
+    "chipNo": "120",
     "name": "Green Blue",
     "hex": "#099197",
     "rgb": [
@@ -4133,19 +3476,13 @@ window.WADA_COLORS = [
     "kanji": "納戸鼠",
     "romaji": "nando-nezumi",
     "meaning": "storeroom gray",
-    "vol2Only": false,
-    "vol2Combinations": [
-      144,
-      166,
-      168,
-      169,
-      183,
-      232
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 120,
-    "chipNo": 121,
+    "chipNo": "121",
     "name": "Olympic Blue",
     "hex": "#5A82B3",
     "rgb": [
@@ -4168,26 +3505,13 @@ window.WADA_COLORS = [
     "kanji": "浅縹",
     "romaji": "usu-hanada",
     "meaning": "pale hanada blue",
-    "vol2Only": false,
-    "vol2Combinations": [
-      24,
-      25,
-      76,
-      83,
-      105,
-      110,
-      128,
-      131,
-      195,
-      209,
-      211,
-      217,
-      223
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 121,
-    "chipNo": 122,
+    "chipNo": "122",
     "name": "Blue",
     "hex": "#006EB8",
     "rgb": [
@@ -4210,19 +3534,13 @@ window.WADA_COLORS = [
     "kanji": "青色",
     "romaji": "ao-iro",
     "meaning": "blue",
-    "vol2Only": false,
-    "vol2Combinations": [
-      51,
-      52,
-      74,
-      103,
-      111,
-      212
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 122,
-    "chipNo": 123,
+    "chipNo": "123",
     "name": "Antwarp Blue",
     "hex": "#007190",
     "rgb": [
@@ -4245,19 +3563,13 @@ window.WADA_COLORS = [
     "kanji": "納戸色",
     "romaji": "nando-iro",
     "meaning": "storeroom blue",
-    "vol2Only": false,
-    "vol2Combinations": [
-      81,
-      82,
-      87,
-      100,
-      115,
-      120
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 123,
-    "chipNo": 124,
+    "chipNo": "124",
     "name": "Helvetia Blue",
     "hex": "#005B8D",
     "rgb": [
@@ -4280,22 +3592,13 @@ window.WADA_COLORS = [
     "kanji": "活色［勝色］",
     "romaji": "katsu-iro",
     "meaning": "victory color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      16,
-      21,
-      37,
-      86,
-      129,
-      158,
-      196,
-      216,
-      233
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 124,
-    "chipNo": 125,
+    "chipNo": "125",
     "name": "Dark Medici Blue",
     "hex": "#547076",
     "rgb": [
@@ -4318,24 +3621,13 @@ window.WADA_COLORS = [
     "kanji": "藍鼠",
     "romaji": "ai-nezumi",
     "meaning": "indigo gray",
-    "vol2Only": false,
-    "vol2Combinations": [
-      17,
-      64,
-      91,
-      152,
-      166,
-      176,
-      196,
-      219,
-      225,
-      229,
-      232
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 125,
-    "chipNo": 126,
+    "chipNo": "126",
     "name": "Dusky Green",
     "hex": "#004F46",
     "rgb": [
@@ -4358,17 +3650,13 @@ window.WADA_COLORS = [
     "kanji": "海松藍",
     "romaji": "miru-ai",
     "meaning": "seaweed indigo",
-    "vol2Only": false,
-    "vol2Combinations": [
-      51,
-      53,
-      87,
-      200
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 126,
-    "chipNo": 127,
+    "chipNo": "127",
     "name": "Deep Lyons Blue",
     "hex": "#1C4286",
     "rgb": [
@@ -4391,16 +3679,13 @@ window.WADA_COLORS = [
     "kanji": "群青色",
     "romaji": "gunjō-iro",
     "meaning": "ultramarine",
-    "vol2Only": false,
-    "vol2Combinations": [
-      12,
-      16,
-      19
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 127,
-    "chipNo": 128,
+    "chipNo": "128",
     "name": "Violet Blue",
     "hex": "#40456A",
     "rgb": [
@@ -4423,22 +3708,13 @@ window.WADA_COLORS = [
     "kanji": "花色",
     "romaji": "hana-iro",
     "meaning": "flower indigo",
-    "vol2Only": false,
-    "vol2Combinations": [
-      6,
-      37,
-      39,
-      114,
-      140,
-      154,
-      163,
-      170,
-      220
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 128,
-    "chipNo": 129,
+    "chipNo": "129",
     "name": "Vandar Poel's Blue",
     "hex": "#064F6E",
     "rgb": [
@@ -4461,26 +3737,13 @@ window.WADA_COLORS = [
     "kanji": "縹色",
     "romaji": "hanada-iro",
     "meaning": "hanada indigo blue",
-    "vol2Only": false,
-    "vol2Combinations": [
-      18,
-      44,
-      48,
-      68,
-      104,
-      150,
-      152,
-      154,
-      155,
-      156,
-      184,
-      215,
-      229
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 129,
-    "chipNo": 130,
+    "chipNo": "130",
     "name": "Dark Tyrian Blue",
     "hex": "#12354E",
     "rgb": [
@@ -4503,17 +3766,13 @@ window.WADA_COLORS = [
     "kanji": "深縹",
     "romaji": "koki-hanada",
     "meaning": "deep hanada blue",
-    "vol2Only": false,
-    "vol2Combinations": [
-      5,
-      89,
-      176,
-      179
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 130,
-    "chipNo": 131,
+    "chipNo": "131",
     "name": "Dull Violet Black",
     "hex": "#1E0E3F",
     "rgb": [
@@ -4536,20 +3795,13 @@ window.WADA_COLORS = [
     "kanji": "褐色［勝色・搗色］",
     "romaji": "kachi-iro",
     "meaning": "victory color (pounded indigo)",
-    "vol2Only": false,
-    "vol2Combinations": [
-      8,
-      21,
-      32,
-      52,
-      55,
-      67,
-      70
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 131,
-    "chipNo": 132,
+    "chipNo": "132",
     "name": "Deep Indigo",
     "hex": "#051230",
     "rgb": [
@@ -4572,20 +3824,13 @@ window.WADA_COLORS = [
     "kanji": "紺色",
     "romaji": "kon-iro",
     "meaning": "navy indigo",
-    "vol2Only": false,
-    "vol2Combinations": [
-      9,
-      13,
-      17,
-      38,
-      58,
-      61,
-      214
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 132,
-    "chipNo": 133,
+    "chipNo": "133",
     "name": "Deep Slate Green",
     "hex": "#112F2C",
     "rgb": [
@@ -4608,18 +3853,13 @@ window.WADA_COLORS = [
     "kanji": "鉄色",
     "romaji": "tetsu-iro",
     "meaning": "iron color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      14,
-      30,
-      31,
-      36,
-      205
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 133,
-    "chipNo": 134,
+    "chipNo": "134",
     "name": "Grayish Lavender - A",
     "hex": "#B5B1D8",
     "rgb": [
@@ -4642,19 +3882,13 @@ window.WADA_COLORS = [
     "kanji": "藤色",
     "romaji": "fuji-iro",
     "meaning": "wisteria color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      16,
-      19,
-      62,
-      90,
-      191,
-      206
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 134,
-    "chipNo": 135,
+    "chipNo": "135",
     "name": "Grayish Lavender - B",
     "hex": "#C0A9B3",
     "rgb": [
@@ -4677,23 +3911,13 @@ window.WADA_COLORS = [
     "kanji": "薄色",
     "romaji": "usu-iro",
     "meaning": "pale murasaki",
-    "vol2Only": false,
-    "vol2Combinations": [
-      1,
-      6,
-      16,
-      23,
-      39,
-      151,
-      159,
-      207,
-      215,
-      230
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 135,
-    "chipNo": 136,
+    "chipNo": "136",
     "name": "Laelia Pink",
     "hex": "#CA92A8",
     "rgb": [
@@ -4716,20 +3940,13 @@ window.WADA_COLORS = [
     "kanji": "紅藤",
     "romaji": "beni-fuji",
     "meaning": "crimson wisteria",
-    "vol2Only": false,
-    "vol2Combinations": [
-      22,
-      33,
-      43,
-      153,
-      154,
-      221,
-      223
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 136,
-    "chipNo": 137,
+    "chipNo": "137",
     "name": "Lilac",
     "hex": "#B984AF",
     "rgb": [
@@ -4752,16 +3969,13 @@ window.WADA_COLORS = [
     "kanji": "鳩羽紫",
     "romaji": "hatoba-murasaki",
     "meaning": "pigeon-feather purple",
-    "vol2Only": false,
-    "vol2Combinations": [
-      8,
-      39,
-      62
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 137,
-    "chipNo": 138,
+    "chipNo": "138",
     "name": "Eupatorium Purple",
     "hex": "#BF5892",
     "rgb": [
@@ -4784,16 +3998,13 @@ window.WADA_COLORS = [
     "kanji": "梅紫",
     "romaji": "ume-murasaki",
     "meaning": "plum purple",
-    "vol2Only": false,
-    "vol2Combinations": [
-      15,
-      81,
-      82
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 138,
-    "chipNo": 139,
+    "chipNo": "139",
     "name": "Light Mauve",
     "hex": "#9A72AA",
     "rgb": [
@@ -4816,12 +4027,13 @@ window.WADA_COLORS = [
     "kanji": "浅紫",
     "romaji": "usu-murasaki",
     "meaning": "pale purple",
-    "vol2Only": false,
-    "vol2Combinations": []
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 139,
-    "chipNo": 140,
+    "chipNo": "140",
     "name": "Aconite Violet",
     "hex": "#A36AA5",
     "rgb": [
@@ -4844,14 +4056,13 @@ window.WADA_COLORS = [
     "kanji": "半色",
     "romaji": "hashita-iro",
     "meaning": "in-between color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      11
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 140,
-    "chipNo": 141,
+    "chipNo": "141",
     "name": "Dull Blue Violet",
     "hex": "#80719E",
     "rgb": [
@@ -4874,14 +4085,13 @@ window.WADA_COLORS = [
     "kanji": "藤納戸",
     "romaji": "fuji-nando",
     "meaning": "wisteria storeroom-blue",
-    "vol2Only": false,
-    "vol2Combinations": [
-      12
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 141,
-    "chipNo": 142,
+    "chipNo": "142",
     "name": "Dark Soft Violet",
     "hex": "#66629C",
     "rgb": [
@@ -4904,17 +4114,13 @@ window.WADA_COLORS = [
     "kanji": "二藍",
     "romaji": "futa-ai",
     "meaning": "twice-dyed indigo",
-    "vol2Only": false,
-    "vol2Combinations": [
-      16,
-      88,
-      119,
-      223
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 142,
-    "chipNo": 143,
+    "chipNo": "143",
     "name": "Blue Violet",
     "hex": "#6450A1",
     "rgb": [
@@ -4937,15 +4143,13 @@ window.WADA_COLORS = [
     "kanji": "桔梗色",
     "romaji": "kikyō-iro",
     "meaning": "bellflower color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      39,
-      159
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 143,
-    "chipNo": 144,
+    "chipNo": "144",
     "name": "Purple Drab",
     "hex": "#84565B",
     "rgb": [
@@ -4968,14 +4172,13 @@ window.WADA_COLORS = [
     "kanji": "浅滅紫",
     "romaji": "usu-keshi-murasaki",
     "meaning": "pale extinguished purple",
-    "vol2Only": false,
-    "vol2Combinations": [
-      25
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 144,
-    "chipNo": 145,
+    "chipNo": "145",
     "name": "Deep Violet / Plumbeous",
     "hex": "#70727C",
     "rgb": [
@@ -4998,19 +4201,13 @@ window.WADA_COLORS = [
     "kanji": "藤鼠",
     "romaji": "fuji-nezumi",
     "meaning": "wisteria gray",
-    "vol2Only": false,
-    "vol2Combinations": [
-      3,
-      6,
-      108,
-      140,
-      163,
-      193
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 145,
-    "chipNo": 146,
+    "chipNo": "146",
     "name": "Veronia Purple",
     "hex": "#8C4C62",
     "rgb": [
@@ -5033,14 +4230,13 @@ window.WADA_COLORS = [
     "kanji": "牡丹鼠",
     "romaji": "botan-nezumi",
     "meaning": "peony gray",
-    "vol2Only": false,
-    "vol2Combinations": [
-      89
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 146,
-    "chipNo": 147,
+    "chipNo": "147",
     "name": "Dark Slate Purple",
     "hex": "#704357",
     "rgb": [
@@ -5063,14 +4259,13 @@ window.WADA_COLORS = [
     "kanji": "蒲萄色",
     "romaji": "ebi-iro",
     "meaning": "wild-grape color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      106
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 147,
-    "chipNo": 148,
+    "chipNo": "148",
     "name": "Taupe Brown",
     "hex": "#7A4456",
     "rgb": [
@@ -5093,14 +4288,13 @@ window.WADA_COLORS = [
     "kanji": "濃色",
     "romaji": "koki-iro",
     "meaning": "deep murasaki",
-    "vol2Only": false,
-    "vol2Combinations": [
-      55
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 148,
-    "chipNo": 149,
+    "chipNo": "149",
     "name": "Violet Carmine",
     "hex": "#713B4C",
     "rgb": [
@@ -5123,17 +4317,13 @@ window.WADA_COLORS = [
     "kanji": "桑染色",
     "romaji": "kuwazome-iro",
     "meaning": "mulberry-dye color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      81,
-      107,
-      120,
-      155
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 149,
-    "chipNo": 150,
+    "chipNo": "150",
     "name": "Violet",
     "hex": "#4F4086",
     "rgb": [
@@ -5156,15 +4346,13 @@ window.WADA_COLORS = [
     "kanji": "紫色",
     "romaji": "murasaki-iro",
     "meaning": "purple",
-    "vol2Only": false,
-    "vol2Combinations": [
-      138,
-      231
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 150,
-    "chipNo": 151,
+    "chipNo": "151",
     "name": "Red Violet",
     "hex": "#59256A",
     "rgb": [
@@ -5187,14 +4375,13 @@ window.WADA_COLORS = [
     "kanji": "菖蒲色",
     "romaji": "ayame-iro",
     "meaning": "iris color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      142
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 151,
-    "chipNo": 152,
+    "chipNo": "152",
     "name": "Cotinga Purple",
     "hex": "#501345",
     "rgb": [
@@ -5217,16 +4404,13 @@ window.WADA_COLORS = [
     "kanji": "杜若色",
     "romaji": "kakitsubata-iro",
     "meaning": "rabbit-ear-iris color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      15,
-      49,
-      160
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 152,
-    "chipNo": 153,
+    "chipNo": "153",
     "name": "Dusky Madder Violet",
     "hex": "#4E1D4C",
     "rgb": [
@@ -5249,16 +4433,13 @@ window.WADA_COLORS = [
     "kanji": "黒紫",
     "romaji": "koku-shi",
     "meaning": "black purple",
-    "vol2Only": false,
-    "vol2Combinations": [
-      26,
-      62,
-      164
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 153,
-    "chipNo": 154,
+    "chipNo": "154",
     "name": "White",
     "hex": "#FFFFFF",
     "rgb": [
@@ -5281,84 +4462,13 @@ window.WADA_COLORS = [
     "kanji": "白色",
     "romaji": "shiro-iro",
     "meaning": "white",
-    "vol2Only": false,
-    "vol2Combinations": [
-      1,
-      7,
-      10,
-      33,
-      38,
-      41,
-      48,
-      51,
-      77,
-      79,
-      83,
-      87,
-      91,
-      95,
-      99,
-      101,
-      103,
-      105,
-      106,
-      107,
-      108,
-      109,
-      110,
-      111,
-      115,
-      121,
-      122,
-      123,
-      137,
-      139,
-      141,
-      142,
-      144,
-      147,
-      149,
-      154,
-      157,
-      160,
-      161,
-      165,
-      167,
-      168,
-      171,
-      172,
-      173,
-      174,
-      175,
-      179,
-      180,
-      181,
-      182,
-      183,
-      188,
-      189,
-      190,
-      191,
-      192,
-      193,
-      194,
-      195,
-      196,
-      197,
-      198,
-      199,
-      200,
-      201,
-      209,
-      211,
-      212,
-      216,
-      224
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 154,
-    "chipNo": 155,
+    "chipNo": "155",
     "name": "Neutral Gray",
     "hex": "#B6BFC1",
     "rgb": [
@@ -5381,34 +4491,13 @@ window.WADA_COLORS = [
     "kanji": "銀鼠",
     "romaji": "gin-nezu",
     "meaning": "silver gray",
-    "vol2Only": false,
-    "vol2Combinations": [
-      12,
-      23,
-      37,
-      48,
-      72,
-      83,
-      102,
-      111,
-      116,
-      120,
-      126,
-      130,
-      133,
-      135,
-      143,
-      145,
-      149,
-      192,
-      210,
-      230,
-      233
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 155,
-    "chipNo": 156,
+    "chipNo": "156",
     "name": "Mineral Gray",
     "hex": "#A2B0AD",
     "rgb": [
@@ -5431,21 +4520,13 @@ window.WADA_COLORS = [
     "kanji": "鼠色",
     "romaji": "nezumi-iro",
     "meaning": "mouse gray",
-    "vol2Only": false,
-    "vol2Combinations": [
-      10,
-      44,
-      71,
-      119,
-      148,
-      216,
-      218,
-      224
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 156,
-    "chipNo": 157,
+    "chipNo": "157",
     "name": "Warm Gray",
     "hex": "#A1A39A",
     "rgb": [
@@ -5468,19 +4549,13 @@ window.WADA_COLORS = [
     "kanji": "灰色",
     "romaji": "hai-iro",
     "meaning": "ash gray",
-    "vol2Only": false,
-    "vol2Combinations": [
-      5,
-      99,
-      141,
-      146,
-      213,
-      232
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 157,
-    "chipNo": 158,
+    "chipNo": "158",
     "name": "Slate Color",
     "hex": "#34454C",
     "rgb": [
@@ -5503,17 +4578,13 @@ window.WADA_COLORS = [
     "kanji": "石板色",
     "romaji": "sekiban-iro",
     "meaning": "slate-stone color",
-    "vol2Only": false,
-    "vol2Combinations": [
-      63,
-      71,
-      146,
-      161
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 158,
-    "chipNo": 159,
+    "chipNo": "159",
     "name": "Black",
     "hex": "#111314",
     "rgb": [
@@ -5536,89 +4607,13 @@ window.WADA_COLORS = [
     "kanji": "黒色",
     "romaji": "kuro-iro",
     "meaning": "black",
-    "vol2Only": false,
-    "vol2Combinations": [
-      5,
-      64,
-      69,
-      73,
-      75,
-      76,
-      78,
-      81,
-      82,
-      83,
-      85,
-      92,
-      93,
-      95,
-      101,
-      102,
-      103,
-      108,
-      109,
-      110,
-      115,
-      116,
-      117,
-      118,
-      121,
-      122,
-      123,
-      124,
-      125,
-      126,
-      127,
-      128,
-      130,
-      131,
-      133,
-      139,
-      141,
-      142,
-      143,
-      144,
-      145,
-      147,
-      149,
-      154,
-      156,
-      157,
-      165,
-      180,
-      181,
-      184,
-      185,
-      186,
-      187,
-      188,
-      189,
-      191,
-      194,
-      197,
-      199,
-      201,
-      202,
-      208,
-      209,
-      212,
-      213,
-      215,
-      216,
-      217,
-      218,
-      219,
-      222,
-      223,
-      229,
-      231,
-      232,
-      233
-    ]
+    "source": "wada",
+    "originTag": "Wada Buch",
+    "vol2Only": false
   },
   {
     "index": 159,
-    "chipNo": 160,
+    "chipNo": "160",
     "name": "Pale Purplish Vinaceous",
     "hex": "#FDE1E2",
     "rgb": [
@@ -5641,16 +4636,13 @@ window.WADA_COLORS = [
     "kanji": "櫻色",
     "romaji": "sakura-iro",
     "meaning": "cherry-blossom color",
-    "vol2Only": true,
-    "vol2Combinations": [
-      36,
-      207,
-      212
-    ]
+    "source": "wada",
+    "originTag": "Vol. 2 Neu",
+    "vol2Only": true
   },
   {
     "index": 160,
-    "chipNo": 161,
+    "chipNo": "161",
     "name": "Pale Cinnamon-Pink",
     "hex": "#F6E0CD",
     "rgb": [
@@ -5673,16 +4665,13 @@ window.WADA_COLORS = [
     "kanji": "灰櫻",
     "romaji": "hai-sakura",
     "meaning": "ash cherry-blossom",
-    "vol2Only": true,
-    "vol2Combinations": [
-      43,
-      178,
-      183
-    ]
+    "source": "wada",
+    "originTag": "Vol. 2 Neu",
+    "vol2Only": true
   },
   {
     "index": 161,
-    "chipNo": 162,
+    "chipNo": "162",
     "name": "Pale Ecru-Drab",
     "hex": "#C5B7AD",
     "rgb": [
@@ -5705,15 +4694,13 @@ window.WADA_COLORS = [
     "kanji": "薄梅鼠",
     "romaji": "usu-ume-nezu",
     "meaning": "pale plum gray",
-    "vol2Only": true,
-    "vol2Combinations": [
-      46,
-      49
-    ]
+    "source": "wada",
+    "originTag": "Vol. 2 Neu",
+    "vol2Only": true
   },
   {
     "index": 162,
-    "chipNo": 163,
+    "chipNo": "163",
     "name": "Sea-foam Yellow",
     "hex": "#F0E9BE",
     "rgb": [
@@ -5736,15 +4723,13 @@ window.WADA_COLORS = [
     "kanji": "利休白茶",
     "romaji": "rikyū-shira-cha",
     "meaning": "whitish Rikyū tea",
-    "vol2Only": true,
-    "vol2Combinations": [
-      44,
-      94
-    ]
+    "source": "wada",
+    "originTag": "Vol. 2 Neu",
+    "vol2Only": true
   },
   {
     "index": 163,
-    "chipNo": 164,
+    "chipNo": "164",
     "name": "Dull Citrine",
     "hex": "#8A8259",
     "rgb": [
@@ -5767,18 +4752,13 @@ window.WADA_COLORS = [
     "kanji": "鶸茶",
     "romaji": "hiwa-cha",
     "meaning": "siskin tea",
-    "vol2Only": true,
-    "vol2Combinations": [
-      9,
-      50,
-      86,
-      98,
-      226
-    ]
+    "source": "wada",
+    "originTag": "Vol. 2 Neu",
+    "vol2Only": true
   },
   {
     "index": 164,
-    "chipNo": 165,
+    "chipNo": "165",
     "name": "Pale Turtle Green",
     "hex": "#C2D895",
     "rgb": [
@@ -5801,18 +4781,13 @@ window.WADA_COLORS = [
     "kanji": "錆青磁",
     "romaji": "sabi-seiji",
     "meaning": "rusted celadon",
-    "vol2Only": true,
-    "vol2Combinations": [
-      70,
-      78,
-      173,
-      208,
-      216
-    ]
+    "source": "wada",
+    "originTag": "Vol. 2 Neu",
+    "vol2Only": true
   },
   {
     "index": 165,
-    "chipNo": 166,
+    "chipNo": "166",
     "name": "Grape Green",
     "hex": "#A3B063",
     "rgb": [
@@ -5835,16 +4810,13 @@ window.WADA_COLORS = [
     "kanji": "柳茶",
     "romaji": "yanagi-cha",
     "meaning": "willow tea",
-    "vol2Only": true,
-    "vol2Combinations": [
-      40,
-      46,
-      92
-    ]
+    "source": "wada",
+    "originTag": "Vol. 2 Neu",
+    "vol2Only": true
   },
   {
     "index": 166,
-    "chipNo": 167,
+    "chipNo": "167",
     "name": "Pale King's Blue",
     "hex": "#F1F6E9",
     "rgb": [
@@ -5867,24 +4839,13 @@ window.WADA_COLORS = [
     "kanji": "藍白",
     "romaji": "ai-jiro",
     "meaning": "indigo white",
-    "vol2Only": true,
-    "vol2Combinations": [
-      46,
-      69,
-      93,
-      169,
-      170,
-      176,
-      202,
-      204,
-      205,
-      206,
-      225
-    ]
+    "source": "wada",
+    "originTag": "Vol. 2 Neu",
+    "vol2Only": true
   },
   {
     "index": 167,
-    "chipNo": 168,
+    "chipNo": "168",
     "name": "Pale Methy Blue",
     "hex": "#50B4B8",
     "rgb": [
@@ -5907,17 +4868,13 @@ window.WADA_COLORS = [
     "kanji": "錆浅葱",
     "romaji": "sabi-asagi",
     "meaning": "rusted onion blue",
-    "vol2Only": true,
-    "vol2Combinations": [
-      46,
-      47,
-      98,
-      231
-    ]
+    "source": "wada",
+    "originTag": "Vol. 2 Neu",
+    "vol2Only": true
   },
   {
     "index": 168,
-    "chipNo": 169,
+    "chipNo": "169",
     "name": "Violet Ultramarine",
     "hex": "#4822B4",
     "rgb": [
@@ -5940,15 +4897,13 @@ window.WADA_COLORS = [
     "kanji": "濃桔梗色",
     "romaji": "koki-kikyō-iro",
     "meaning": "deep bellflower",
-    "vol2Only": true,
-    "vol2Combinations": [
-      46,
-      97
-    ]
+    "source": "wada",
+    "originTag": "Vol. 2 Neu",
+    "vol2Only": true
   },
   {
     "index": 169,
-    "chipNo": 170,
+    "chipNo": "170",
     "name": "Dark Perilla Purple",
     "hex": "#4E2B1C",
     "rgb": [
@@ -5971,14 +4926,13 @@ window.WADA_COLORS = [
     "kanji": "紫紺",
     "romaji": "shikon",
     "meaning": "purple-navy",
-    "vol2Only": true,
-    "vol2Combinations": [
-      35
-    ]
+    "source": "wada",
+    "originTag": "Vol. 2 Neu",
+    "vol2Only": true
   },
   {
     "index": 170,
-    "chipNo": 171,
+    "chipNo": "171",
     "name": "Dull Purplish Black",
     "hex": "#3A381B",
     "rgb": [
@@ -6001,14 +4955,4620 @@ window.WADA_COLORS = [
     "kanji": "茄子紺",
     "romaji": "nasu-kon",
     "meaning": "eggplant navy",
-    "vol2Only": true,
-    "vol2Combinations": [
+    "source": "wada",
+    "originTag": "Vol. 2 Neu",
+    "vol2Only": true
+  },
+  {
+    "index": 171,
+    "chipNo": "N1",
+    "name": "Matcha Milk Cream",
+    "hex": "#FFF8F3",
+    "rgb": [
+      255,
+      248,
+      243
+    ],
+    "cmyk": [
+      0,
+      3,
+      5,
+      0
+    ],
+    "hsl": [
+      25,
+      100,
+      98
+    ],
+    "family": "orange",
+    "kanji": "🌐",
+    "romaji": "Pastel & Soft",
+    "meaning": "Beliebte Online-Farbe (Strawberry Matcha Latte)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 172,
+    "chipNo": "N2",
+    "name": "Iced Matcha Sage",
+    "hex": "#9BB892",
+    "rgb": [
+      155,
+      184,
+      146
+    ],
+    "cmyk": [
+      16,
+      0,
+      21,
+      28
+    ],
+    "hsl": [
+      106,
+      21,
+      65
+    ],
+    "family": "green",
+    "kanji": "🌐",
+    "romaji": "Pastel & Soft",
+    "meaning": "Beliebte Online-Farbe (Strawberry Matcha Latte)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 173,
+    "chipNo": "N3",
+    "name": "Creamy Pistachio",
+    "hex": "#E4F0C8",
+    "rgb": [
+      228,
+      240,
+      200
+    ],
+    "cmyk": [
+      5,
+      0,
+      17,
+      6
+    ],
+    "hsl": [
+      78,
+      57,
+      86
+    ],
+    "family": "green",
+    "kanji": "🌐",
+    "romaji": "Pastel & Soft",
+    "meaning": "Beliebte Online-Farbe (Strawberry Matcha Latte)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 174,
+    "chipNo": "N4",
+    "name": "Rosehip Berry",
+    "hex": "#C84B68",
+    "rgb": [
+      200,
+      75,
+      104
+    ],
+    "cmyk": [
+      0,
+      62,
+      48,
+      22
+    ],
+    "hsl": [
+      346,
+      53,
+      54
+    ],
+    "family": "red",
+    "kanji": "🌐",
+    "romaji": "Pastel & Soft",
+    "meaning": "Beliebte Online-Farbe (Strawberry Matcha Latte)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 175,
+    "chipNo": "N5",
+    "name": "Dark Berry Ink",
+    "hex": "#3B1926",
+    "rgb": [
+      59,
+      25,
+      38
+    ],
+    "cmyk": [
+      0,
+      58,
+      36,
+      77
+    ],
+    "hsl": [
+      337,
+      40,
+      16
+    ],
+    "family": "red",
+    "kanji": "🌐",
+    "romaji": "Pastel & Soft",
+    "meaning": "Beliebte Online-Farbe (Fresh Strawberry & Cream)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 176,
+    "chipNo": "N6",
+    "name": "Vibrant Strawberry",
+    "hex": "#FF537B",
+    "rgb": [
+      255,
+      83,
+      123
+    ],
+    "cmyk": [
+      0,
+      67,
+      52,
+      0
+    ],
+    "hsl": [
+      346,
+      100,
+      66
+    ],
+    "family": "pink",
+    "kanji": "🌐",
+    "romaji": "Pastel & Soft",
+    "meaning": "Beliebte Online-Farbe (Fresh Strawberry & Cream)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 177,
+    "chipNo": "N7",
+    "name": "Sweet Blossom Pink",
+    "hex": "#FFD6E0",
+    "rgb": [
+      255,
+      214,
+      224
+    ],
+    "cmyk": [
+      0,
+      16,
+      12,
+      0
+    ],
+    "hsl": [
+      345,
+      100,
+      92
+    ],
+    "family": "pink",
+    "kanji": "🌐",
+    "romaji": "Pastel & Soft",
+    "meaning": "Beliebte Online-Farbe (Fresh Strawberry & Cream)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 178,
+    "chipNo": "N8",
+    "name": "Deep Raspberry",
+    "hex": "#E13F7C",
+    "rgb": [
+      225,
+      63,
+      124
+    ],
+    "cmyk": [
+      0,
+      72,
       45,
-      47,
+      12
+    ],
+    "hsl": [
+      337,
+      73,
+      56
+    ],
+    "family": "pink",
+    "kanji": "🌐",
+    "romaji": "Pastel & Soft",
+    "meaning": "Beliebte Online-Farbe (Fresh Strawberry & Cream)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 179,
+    "chipNo": "N9",
+    "name": "Silk Blush Mist",
+    "hex": "#FAF0F2",
+    "rgb": [
+      250,
+      240,
+      242
+    ],
+    "cmyk": [
+      0,
+      4,
+      3,
+      2
+    ],
+    "hsl": [
+      348,
+      50,
+      96
+    ],
+    "family": "pink",
+    "kanji": "🌐",
+    "romaji": "Pastel & Soft",
+    "meaning": "Beliebte Online-Farbe (Ballet Slipper & Espresso)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 180,
+    "chipNo": "N10",
+    "name": "Rich Espresso Bean",
+    "hex": "#2C1D1E",
+    "rgb": [
+      44,
+      29,
+      30
+    ],
+    "cmyk": [
+      0,
+      34,
+      32,
+      83
+    ],
+    "hsl": [
+      356,
+      21,
+      14
+    ],
+    "family": "red",
+    "kanji": "🌐",
+    "romaji": "Pastel & Soft",
+    "meaning": "Beliebte Online-Farbe (Ballet Slipper & Espresso)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 181,
+    "chipNo": "N11",
+    "name": "Rosewood Velvet",
+    "hex": "#9E475B",
+    "rgb": [
+      158,
+      71,
+      91
+    ],
+    "cmyk": [
+      0,
+      55,
+      42,
+      38
+    ],
+    "hsl": [
+      346,
+      38,
+      45
+    ],
+    "family": "red",
+    "kanji": "🌐",
+    "romaji": "Pastel & Soft",
+    "meaning": "Beliebte Online-Farbe (Ballet Slipper & Espresso)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 182,
+    "chipNo": "N12",
+    "name": "Ballet Slipper Pink",
+    "hex": "#EDAEC0",
+    "rgb": [
+      237,
+      174,
+      192
+    ],
+    "cmyk": [
+      0,
+      27,
+      19,
+      7
+    ],
+    "hsl": [
+      343,
+      64,
+      81
+    ],
+    "family": "pink",
+    "kanji": "🌐",
+    "romaji": "Pastel & Soft",
+    "meaning": "Beliebte Online-Farbe (Ballet Slipper & Espresso)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 183,
+    "chipNo": "N13",
+    "name": "Warm Cashmere Sand",
+    "hex": "#E6D2C5",
+    "rgb": [
+      230,
+      210,
+      197
+    ],
+    "cmyk": [
+      0,
+      9,
+      14,
+      10
+    ],
+    "hsl": [
+      24,
+      40,
+      84
+    ],
+    "family": "orange",
+    "kanji": "🌐",
+    "romaji": "Pastel & Soft",
+    "meaning": "Beliebte Online-Farbe (Ballet Slipper & Espresso)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 184,
+    "chipNo": "N14",
+    "name": "Oat Lavender Milk",
+    "hex": "#F8F6FC",
+    "rgb": [
+      248,
+      246,
+      252
+    ],
+    "cmyk": [
+      2,
+      2,
+      0,
+      1
+    ],
+    "hsl": [
+      260,
+      50,
+      98
+    ],
+    "family": "violet",
+    "kanji": "🌐",
+    "romaji": "Pastel & Soft",
+    "meaning": "Beliebte Online-Farbe (Lavender Milk & Oat)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 185,
+    "chipNo": "N15",
+    "name": "Deep Aubergine Ink",
+    "hex": "#261F33",
+    "rgb": [
+      38,
+      31,
+      51
+    ],
+    "cmyk": [
+      25,
+      39,
+      0,
+      80
+    ],
+    "hsl": [
+      261,
+      24,
+      16
+    ],
+    "family": "violet",
+    "kanji": "🌐",
+    "romaji": "Pastel & Soft",
+    "meaning": "Beliebte Online-Farbe (Lavender Milk & Oat)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 186,
+    "chipNo": "N16",
+    "name": "Royal Periwinkle",
+    "hex": "#845EC2",
+    "rgb": [
+      132,
+      94,
+      194
+    ],
+    "cmyk": [
+      32,
+      52,
+      0,
+      24
+    ],
+    "hsl": [
+      263,
+      45,
+      56
+    ],
+    "family": "violet",
+    "kanji": "🌐",
+    "romaji": "Pastel & Soft",
+    "meaning": "Beliebte Online-Farbe (Lavender Milk & Oat)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 187,
+    "chipNo": "N17",
+    "name": "Lilac Cloud",
+    "hex": "#B39CD0",
+    "rgb": [
+      179,
+      156,
+      208
+    ],
+    "cmyk": [
+      14,
+      25,
+      0,
+      18
+    ],
+    "hsl": [
+      267,
+      36,
+      71
+    ],
+    "family": "violet",
+    "kanji": "🌐",
+    "romaji": "Pastel & Soft",
+    "meaning": "Beliebte Online-Farbe (Lavender Milk & Oat)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 188,
+    "chipNo": "N18",
+    "name": "Mint Whisper",
+    "hex": "#A8E6CF",
+    "rgb": [
+      168,
+      230,
+      207
+    ],
+    "cmyk": [
+      27,
+      0,
+      10,
+      10
+    ],
+    "hsl": [
+      158,
+      55,
+      78
+    ],
+    "family": "green",
+    "kanji": "🌐",
+    "romaji": "Pastel & Soft",
+    "meaning": "Beliebte Online-Farbe (Lavender Milk & Oat)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 189,
+    "chipNo": "N19",
+    "name": "Deep Pine Slate",
+    "hex": "#263532",
+    "rgb": [
+      38,
+      53,
+      50
+    ],
+    "cmyk": [
+      28,
+      0,
+      6,
+      79
+    ],
+    "hsl": [
+      168,
+      16,
+      18
+    ],
+    "family": "blue",
+    "kanji": "🌐",
+    "romaji": "Pastel & Soft",
+    "meaning": "Beliebte Online-Farbe (Peach Sorbet & Sage)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 190,
+    "chipNo": "N20",
+    "name": "Soft Peach Coral",
+    "hex": "#FFB8B1",
+    "rgb": [
+      255,
+      184,
+      177
+    ],
+    "cmyk": [
+      0,
+      28,
+      31,
+      0
+    ],
+    "hsl": [
+      5,
+      100,
+      85
+    ],
+    "family": "pink",
+    "kanji": "🌐",
+    "romaji": "Pastel & Soft",
+    "meaning": "Beliebte Online-Farbe (Peach Sorbet & Sage)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 191,
+    "chipNo": "N21",
+    "name": "Muted Garden Sage",
+    "hex": "#AAC5A2",
+    "rgb": [
+      170,
+      197,
+      162
+    ],
+    "cmyk": [
+      14,
+      0,
+      18,
+      23
+    ],
+    "hsl": [
+      106,
+      23,
+      70
+    ],
+    "family": "green",
+    "kanji": "🌐",
+    "romaji": "Pastel & Soft",
+    "meaning": "Beliebte Online-Farbe (Peach Sorbet & Sage)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 192,
+    "chipNo": "N22",
+    "name": "Sakura Mist",
+    "hex": "#FDF6F8",
+    "rgb": [
+      253,
+      246,
+      248
+    ],
+    "cmyk": [
+      0,
+      3,
+      2,
+      1
+    ],
+    "hsl": [
+      343,
+      64,
+      98
+    ],
+    "family": "pink",
+    "kanji": "🌐",
+    "romaji": "Pastel & Soft",
+    "meaning": "Beliebte Online-Farbe (Sakura Cloud & Dusty Mauve)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 193,
+    "chipNo": "N23",
+    "name": "Plum Charcoal",
+    "hex": "#2E222B",
+    "rgb": [
+      46,
+      34,
+      43
+    ],
+    "cmyk": [
+      0,
+      26,
+      7,
+      82
+    ],
+    "hsl": [
+      315,
+      15,
+      16
+    ],
+    "family": "violet",
+    "kanji": "🌐",
+    "romaji": "Pastel & Soft",
+    "meaning": "Beliebte Online-Farbe (Sakura Cloud & Dusty Mauve)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 194,
+    "chipNo": "N24",
+    "name": "Dusty Rose Mauve",
+    "hex": "#D48C9E",
+    "rgb": [
+      212,
+      140,
+      158
+    ],
+    "cmyk": [
+      0,
+      34,
+      25,
+      17
+    ],
+    "hsl": [
+      345,
+      46,
+      69
+    ],
+    "family": "pink",
+    "kanji": "🌐",
+    "romaji": "Pastel & Soft",
+    "meaning": "Beliebte Online-Farbe (Sakura Cloud & Dusty Mauve)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 195,
+    "chipNo": "N25",
+    "name": "Wisteria Haze",
+    "hex": "#B08BBB",
+    "rgb": [
+      176,
+      139,
+      187
+    ],
+    "cmyk": [
+      6,
+      26,
+      0,
+      27
+    ],
+    "hsl": [
+      286,
+      26,
+      64
+    ],
+    "family": "violet",
+    "kanji": "🌐",
+    "romaji": "Pastel & Soft",
+    "meaning": "Beliebte Online-Farbe (Sakura Cloud & Dusty Mauve)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 196,
+    "chipNo": "N26",
+    "name": "Editorial Charcoal",
+    "hex": "#1E1E1E",
+    "rgb": [
+      30,
+      30,
+      30
+    ],
+    "cmyk": [
+      0,
+      0,
+      0,
+      88
+    ],
+    "hsl": [
+      0,
+      0,
+      12
+    ],
+    "family": "neutral",
+    "kanji": "🌐",
+    "romaji": "Editorial & Luxury",
+    "meaning": "Beliebte Online-Farbe (Cloud Dancer & Warm Clay)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 197,
+    "chipNo": "N27",
+    "name": "Cocoa Umber",
+    "hex": "#5C4033",
+    "rgb": [
+      92,
+      64,
+      51
+    ],
+    "cmyk": [
+      0,
+      30,
+      45,
+      64
+    ],
+    "hsl": [
+      19,
+      29,
+      28
+    ],
+    "family": "brown",
+    "kanji": "🌐",
+    "romaji": "Editorial & Luxury",
+    "meaning": "Beliebte Online-Farbe (Cloud Dancer & Warm Clay)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 198,
+    "chipNo": "N28",
+    "name": "Warm Clay Blush",
+    "hex": "#B5836A",
+    "rgb": [
+      181,
+      131,
+      106
+    ],
+    "cmyk": [
+      0,
+      28,
+      41,
+      29
+    ],
+    "hsl": [
+      20,
+      34,
+      56
+    ],
+    "family": "brown",
+    "kanji": "🌐",
+    "romaji": "Editorial & Luxury",
+    "meaning": "Beliebte Online-Farbe (Cloud Dancer & Warm Clay)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 199,
+    "chipNo": "N29",
+    "name": "Travertine Sand",
+    "hex": "#E7DCCF",
+    "rgb": [
+      231,
+      220,
+      207
+    ],
+    "cmyk": [
+      0,
+      5,
+      10,
+      9
+    ],
+    "hsl": [
+      33,
+      33,
+      86
+    ],
+    "family": "orange",
+    "kanji": "🌐",
+    "romaji": "Editorial & Luxury",
+    "meaning": "Beliebte Online-Farbe (Cloud Dancer & Warm Clay)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 200,
+    "chipNo": "N30",
+    "name": "Warm Rice Cream",
+    "hex": "#F9F8F3",
+    "rgb": [
+      249,
+      248,
+      243
+    ],
+    "cmyk": [
+      0,
+      0,
+      2,
+      2
+    ],
+    "hsl": [
+      50,
+      33,
+      96
+    ],
+    "family": "yellow",
+    "kanji": "🌐",
+    "romaji": "Editorial & Luxury",
+    "meaning": "Beliebte Online-Farbe (Neutral Iced Matcha)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 201,
+    "chipNo": "N31",
+    "name": "Sumi Charcoal",
+    "hex": "#1A1A1A",
+    "rgb": [
+      26,
+      26,
+      26
+    ],
+    "cmyk": [
+      0,
+      0,
+      0,
+      90
+    ],
+    "hsl": [
+      0,
+      0,
+      10
+    ],
+    "family": "neutral",
+    "kanji": "🌐",
+    "romaji": "Editorial & Luxury",
+    "meaning": "Beliebte Online-Farbe (Neutral Iced Matcha)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 202,
+    "chipNo": "N32",
+    "name": "Deep Matcha Olive",
+    "hex": "#3B4D3C",
+    "rgb": [
+      59,
+      77,
+      60
+    ],
+    "cmyk": [
+      23,
+      0,
+      22,
+      70
+    ],
+    "hsl": [
+      123,
+      13,
+      27
+    ],
+    "family": "green",
+    "kanji": "🌐",
+    "romaji": "Editorial & Luxury",
+    "meaning": "Beliebte Online-Farbe (Neutral Iced Matcha)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 203,
+    "chipNo": "N33",
+    "name": "Organic Sage Gray",
+    "hex": "#A5A78F",
+    "rgb": [
+      165,
+      167,
+      143
+    ],
+    "cmyk": [
+      1,
+      0,
+      14,
+      35
+    ],
+    "hsl": [
+      65,
+      12,
+      61
+    ],
+    "family": "yellow",
+    "kanji": "🌐",
+    "romaji": "Editorial & Luxury",
+    "meaning": "Beliebte Online-Farbe (Neutral Iced Matcha)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 204,
+    "chipNo": "N34",
+    "name": "Morning Dew Mist",
+    "hex": "#DCE4DF",
+    "rgb": [
+      220,
+      228,
+      223
+    ],
+    "cmyk": [
+      4,
+      0,
+      2,
+      11
+    ],
+    "hsl": [
+      142,
+      13,
+      88
+    ],
+    "family": "green",
+    "kanji": "🌐",
+    "romaji": "Editorial & Luxury",
+    "meaning": "Beliebte Online-Farbe (Neutral Iced Matcha)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 205,
+    "chipNo": "N35",
+    "name": "Deep Royal Navy",
+    "hex": "#0D1C42",
+    "rgb": [
+      13,
+      28,
+      66
+    ],
+    "cmyk": [
+      80,
+      58,
+      0,
+      74
+    ],
+    "hsl": [
+      223,
+      67,
+      15
+    ],
+    "family": "blue",
+    "kanji": "🌐",
+    "romaji": "Editorial & Luxury",
+    "meaning": "Beliebte Online-Farbe (Parisian Navy & Champagne)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 206,
+    "chipNo": "N36",
+    "name": "Classic Admiralty Navy",
+    "hex": "#22396F",
+    "rgb": [
+      34,
+      57,
+      111
+    ],
+    "cmyk": [
+      69,
+      49,
+      0,
+      56
+    ],
+    "hsl": [
+      222,
+      53,
+      28
+    ],
+    "family": "blue",
+    "kanji": "🌐",
+    "romaji": "Editorial & Luxury",
+    "meaning": "Beliebte Online-Farbe (Parisian Navy & Champagne)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 207,
+    "chipNo": "N37",
+    "name": "Metallic Champagne",
+    "hex": "#DEC384",
+    "rgb": [
+      222,
+      195,
+      132
+    ],
+    "cmyk": [
+      0,
+      12,
+      41,
+      13
+    ],
+    "hsl": [
+      42,
+      58,
+      69
+    ],
+    "family": "yellow",
+    "kanji": "🌐",
+    "romaji": "Editorial & Luxury",
+    "meaning": "Beliebte Online-Farbe (Parisian Navy & Champagne)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 208,
+    "chipNo": "N38",
+    "name": "Bordeaux Velvet",
+    "hex": "#7B2738",
+    "rgb": [
+      123,
+      39,
+      56
+    ],
+    "cmyk": [
+      0,
+      68,
+      54,
+      52
+    ],
+    "hsl": [
+      348,
+      52,
+      32
+    ],
+    "family": "red",
+    "kanji": "🌐",
+    "romaji": "Editorial & Luxury",
+    "meaning": "Beliebte Online-Farbe (Parisian Navy & Champagne)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 209,
+    "chipNo": "N39",
+    "name": "Artisanal Terracotta",
+    "hex": "#D1855C",
+    "rgb": [
+      209,
+      133,
+      92
+    ],
+    "cmyk": [
+      0,
+      36,
+      56,
+      18
+    ],
+    "hsl": [
+      21,
+      56,
+      59
+    ],
+    "family": "orange",
+    "kanji": "🌐",
+    "romaji": "Editorial & Luxury",
+    "meaning": "Beliebte Online-Farbe (Kinfolk Linen & Terracotta)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 210,
+    "chipNo": "N40",
+    "name": "Burnished Copper",
+    "hex": "#8C5A3C",
+    "rgb": [
+      140,
+      90,
+      60
+    ],
+    "cmyk": [
+      0,
+      36,
+      57,
+      45
+    ],
+    "hsl": [
+      22,
+      40,
+      39
+    ],
+    "family": "brown",
+    "kanji": "🌐",
+    "romaji": "Editorial & Luxury",
+    "meaning": "Beliebte Online-Farbe (Kinfolk Linen & Terracotta)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 211,
+    "chipNo": "N41",
+    "name": "International Orange",
+    "hex": "#FF4F00",
+    "rgb": [
+      255,
       79,
+      0
+    ],
+    "cmyk": [
+      0,
+      69,
+      100,
+      0
+    ],
+    "hsl": [
+      19,
+      100,
+      50
+    ],
+    "family": "orange",
+    "kanji": "🌐",
+    "romaji": "Editorial & Luxury",
+    "meaning": "Beliebte Online-Farbe (Swiss Gallery & Signal Orange)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 212,
+    "chipNo": "N42",
+    "name": "Swiss Cobalt Blue",
+    "hex": "#1F4E9E",
+    "rgb": [
+      31,
+      78,
+      158
+    ],
+    "cmyk": [
+      80,
+      51,
+      0,
+      38
+    ],
+    "hsl": [
+      218,
+      67,
+      37
+    ],
+    "family": "blue",
+    "kanji": "🌐",
+    "romaji": "Editorial & Luxury",
+    "meaning": "Beliebte Online-Farbe (Swiss Gallery & Signal Orange)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 213,
+    "chipNo": "N43",
+    "name": "Concrete Stone",
+    "hex": "#B8B5AD",
+    "rgb": [
+      184,
+      181,
+      173
+    ],
+    "cmyk": [
+      0,
+      2,
+      6,
+      28
+    ],
+    "hsl": [
+      44,
+      7,
+      70
+    ],
+    "family": "neutral",
+    "kanji": "🌐",
+    "romaji": "Editorial & Luxury",
+    "meaning": "Beliebte Online-Farbe (Swiss Gallery & Signal Orange)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 214,
+    "chipNo": "N44",
+    "name": "Nordic Birch White",
+    "hex": "#F4F6F8",
+    "rgb": [
+      244,
+      246,
+      248
+    ],
+    "cmyk": [
+      2,
+      1,
+      0,
+      3
+    ],
+    "hsl": [
+      210,
+      22,
+      96
+    ],
+    "family": "blue",
+    "kanji": "🌐",
+    "romaji": "Editorial & Luxury",
+    "meaning": "Beliebte Online-Farbe (Nordic Birch & Fjord Blue)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 215,
+    "chipNo": "N45",
+    "name": "Nordic Slate Ink",
+    "hex": "#1F2937",
+    "rgb": [
+      31,
+      41,
+      55
+    ],
+    "cmyk": [
+      44,
+      25,
+      0,
+      78
+    ],
+    "hsl": [
+      215,
+      28,
+      17
+    ],
+    "family": "blue",
+    "kanji": "🌐",
+    "romaji": "Editorial & Luxury",
+    "meaning": "Beliebte Online-Farbe (Nordic Birch & Fjord Blue)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 216,
+    "chipNo": "N46",
+    "name": "Deep Fjord Blue",
+    "hex": "#3B6E8C",
+    "rgb": [
+      59,
+      110,
+      140
+    ],
+    "cmyk": [
+      58,
+      21,
+      0,
+      45
+    ],
+    "hsl": [
+      202,
+      41,
+      39
+    ],
+    "family": "blue",
+    "kanji": "🌐",
+    "romaji": "Editorial & Luxury",
+    "meaning": "Beliebte Online-Farbe (Nordic Birch & Fjord Blue)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 217,
+    "chipNo": "N47",
+    "name": "Muted Eucalyptus",
+    "hex": "#7FA39B",
+    "rgb": [
+      127,
+      163,
+      155
+    ],
+    "cmyk": [
+      22,
+      0,
+      5,
+      36
+    ],
+    "hsl": [
+      167,
+      16,
+      57
+    ],
+    "family": "green",
+    "kanji": "🌐",
+    "romaji": "Editorial & Luxury",
+    "meaning": "Beliebte Online-Farbe (Nordic Birch & Fjord Blue)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 218,
+    "chipNo": "N48",
+    "name": "Warm Birch Bark",
+    "hex": "#D9C5B2",
+    "rgb": [
+      217,
+      197,
+      178
+    ],
+    "cmyk": [
+      0,
+      9,
+      18,
+      15
+    ],
+    "hsl": [
+      29,
+      34,
+      77
+    ],
+    "family": "orange",
+    "kanji": "🌐",
+    "romaji": "Editorial & Luxury",
+    "meaning": "Beliebte Online-Farbe (Nordic Birch & Fjord Blue)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 219,
+    "chipNo": "N49",
+    "name": "Pastry Box Ivory",
+    "hex": "#EDE3D0",
+    "rgb": [
+      237,
+      227,
+      208
+    ],
+    "cmyk": [
+      0,
+      4,
+      12,
+      7
+    ],
+    "hsl": [
+      39,
+      45,
+      87
+    ],
+    "family": "orange",
+    "kanji": "🌐",
+    "romaji": "Film & Kunst",
+    "meaning": "Beliebte Online-Farbe (The Grand Budapest Hotel)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 220,
+    "chipNo": "N50",
+    "name": "Lobby Velvet Black",
+    "hex": "#2E162B",
+    "rgb": [
+      46,
+      22,
+      43
+    ],
+    "cmyk": [
+      0,
+      52,
+      7,
+      82
+    ],
+    "hsl": [
+      308,
+      35,
+      13
+    ],
+    "family": "violet",
+    "kanji": "🌐",
+    "romaji": "Film & Kunst",
+    "meaning": "Beliebte Online-Farbe (The Grand Budapest Hotel)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 221,
+    "chipNo": "N51",
+    "name": "Lobby Carpet Red",
+    "hex": "#8F1D2C",
+    "rgb": [
+      143,
+      29,
+      44
+    ],
+    "cmyk": [
+      0,
+      80,
+      69,
+      44
+    ],
+    "hsl": [
+      352,
+      66,
+      34
+    ],
+    "family": "red",
+    "kanji": "🌐",
+    "romaji": "Film & Kunst",
+    "meaning": "Beliebte Online-Farbe (The Grand Budapest Hotel)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 222,
+    "chipNo": "N52",
+    "name": "Alpine Facade Pink",
+    "hex": "#E7A2B0",
+    "rgb": [
+      231,
+      162,
+      176
+    ],
+    "cmyk": [
+      0,
+      30,
+      24,
+      9
+    ],
+    "hsl": [
+      348,
+      59,
+      77
+    ],
+    "family": "pink",
+    "kanji": "🌐",
+    "romaji": "Film & Kunst",
+    "meaning": "Beliebte Online-Farbe (The Grand Budapest Hotel)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 223,
+    "chipNo": "N53",
+    "name": "Mendls Ribbon Blue",
+    "hex": "#7288B9",
+    "rgb": [
+      114,
+      136,
+      185
+    ],
+    "cmyk": [
+      38,
+      26,
+      0,
+      27
+    ],
+    "hsl": [
+      221,
+      34,
+      59
+    ],
+    "family": "blue",
+    "kanji": "🌐",
+    "romaji": "Film & Kunst",
+    "meaning": "Beliebte Online-Farbe (The Grand Budapest Hotel)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 224,
+    "chipNo": "N54",
+    "name": "Concierge Purple",
+    "hex": "#5A285F",
+    "rgb": [
+      90,
+      40,
+      95
+    ],
+    "cmyk": [
+      5,
+      58,
+      0,
+      63
+    ],
+    "hsl": [
+      295,
+      41,
+      26
+    ],
+    "family": "violet",
+    "kanji": "🌐",
+    "romaji": "Film & Kunst",
+    "meaning": "Beliebte Online-Farbe (The Grand Budapest Hotel)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 225,
+    "chipNo": "N55",
+    "name": "Vintage Hotel Mustard",
+    "hex": "#F0C595",
+    "rgb": [
+      240,
+      197,
+      149
+    ],
+    "cmyk": [
+      0,
+      18,
+      38,
+      6
+    ],
+    "hsl": [
+      32,
+      75,
+      76
+    ],
+    "family": "orange",
+    "kanji": "🌐",
+    "romaji": "Film & Kunst",
+    "meaning": "Beliebte Online-Farbe (The Grand Budapest Hotel)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 226,
+    "chipNo": "N56",
+    "name": "Sidecar Cel Cream",
+    "hex": "#F1DAB6",
+    "rgb": [
+      241,
+      218,
+      182
+    ],
+    "cmyk": [
+      0,
+      10,
+      24,
+      5
+    ],
+    "hsl": [
+      37,
+      68,
+      83
+    ],
+    "family": "orange",
+    "kanji": "🌐",
+    "romaji": "Film & Kunst",
+    "meaning": "Beliebte Online-Farbe (Studio Ghibli Meadow)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 227,
+    "chipNo": "N57",
+    "name": "Totoro Canopy Green",
+    "hex": "#395542",
+    "rgb": [
+      57,
+      85,
+      66
+    ],
+    "cmyk": [
+      33,
+      0,
+      22,
+      67
+    ],
+    "hsl": [
+      139,
+      20,
+      28
+    ],
+    "family": "green",
+    "kanji": "🌐",
+    "romaji": "Film & Kunst",
+    "meaning": "Beliebte Online-Farbe (Studio Ghibli Meadow)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 228,
+    "chipNo": "N58",
+    "name": "Ghibli Horizon Blue",
+    "hex": "#2A5974",
+    "rgb": [
+      42,
+      89,
+      116
+    ],
+    "cmyk": [
+      64,
+      23,
+      0,
+      55
+    ],
+    "hsl": [
+      202,
+      47,
+      31
+    ],
+    "family": "blue",
+    "kanji": "🌐",
+    "romaji": "Film & Kunst",
+    "meaning": "Beliebte Online-Farbe (Studio Ghibli Meadow)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 229,
+    "chipNo": "N59",
+    "name": "Wewak Meadow Rose",
+    "hex": "#F0A3B0",
+    "rgb": [
+      240,
+      163,
+      176
+    ],
+    "cmyk": [
+      0,
+      32,
+      27,
+      6
+    ],
+    "hsl": [
+      350,
+      72,
+      79
+    ],
+    "family": "pink",
+    "kanji": "🌐",
+    "romaji": "Film & Kunst",
+    "meaning": "Beliebte Online-Farbe (Studio Ghibli Meadow)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 230,
+    "chipNo": "N60",
+    "name": "Bathhouse Wood",
+    "hex": "#D9A78B",
+    "rgb": [
+      217,
+      167,
+      139
+    ],
+    "cmyk": [
+      0,
+      23,
+      36,
+      15
+    ],
+    "hsl": [
+      22,
+      51,
+      70
+    ],
+    "family": "orange",
+    "kanji": "🌐",
+    "romaji": "Film & Kunst",
+    "meaning": "Beliebte Online-Farbe (Studio Ghibli Meadow)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 231,
+    "chipNo": "N61",
+    "name": "Bauhaus Primary Red",
+    "hex": "#E8291C",
+    "rgb": [
+      232,
+      41,
+      28
+    ],
+    "cmyk": [
+      0,
+      82,
+      88,
+      9
+    ],
+    "hsl": [
+      4,
+      82,
+      51
+    ],
+    "family": "red",
+    "kanji": "🌐",
+    "romaji": "Film & Kunst",
+    "meaning": "Beliebte Online-Farbe (Bauhaus Dessau 1926)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 232,
+    "chipNo": "N62",
+    "name": "Bauhaus Primary Blue",
+    "hex": "#2B4FAA",
+    "rgb": [
+      43,
+      79,
+      170
+    ],
+    "cmyk": [
+      75,
+      54,
+      0,
+      33
+    ],
+    "hsl": [
+      223,
+      60,
+      42
+    ],
+    "family": "blue",
+    "kanji": "🌐",
+    "romaji": "Film & Kunst",
+    "meaning": "Beliebte Online-Farbe (Bauhaus Dessau 1926)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 233,
+    "chipNo": "N63",
+    "name": "Bauhaus Primary Yellow",
+    "hex": "#F5C518",
+    "rgb": [
+      245,
+      197,
+      24
+    ],
+    "cmyk": [
+      0,
+      20,
+      90,
+      4
+    ],
+    "hsl": [
+      47,
+      92,
+      53
+    ],
+    "family": "yellow",
+    "kanji": "🌐",
+    "romaji": "Film & Kunst",
+    "meaning": "Beliebte Online-Farbe (Bauhaus Dessau 1926)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 234,
+    "chipNo": "N64",
+    "name": "Vintage Map Cream",
+    "hex": "#FBF0D9",
+    "rgb": [
+      251,
+      240,
+      217
+    ],
+    "cmyk": [
+      0,
+      4,
+      14,
+      2
+    ],
+    "hsl": [
+      41,
+      81,
+      92
+    ],
+    "family": "orange",
+    "kanji": "🌐",
+    "romaji": "Film & Kunst",
+    "meaning": "Beliebte Online-Farbe (Moonrise Kingdom Summer)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 235,
+    "chipNo": "N65",
+    "name": "Forest Camp Shadow",
+    "hex": "#27362C",
+    "rgb": [
+      39,
+      54,
+      44
+    ],
+    "cmyk": [
+      28,
+      0,
+      19,
+      79
+    ],
+    "hsl": [
+      140,
+      16,
+      18
+    ],
+    "family": "green",
+    "kanji": "🌐",
+    "romaji": "Film & Kunst",
+    "meaning": "Beliebte Online-Farbe (Moonrise Kingdom Summer)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 236,
+    "chipNo": "N66",
+    "name": "Faded Lighthouse Coral",
+    "hex": "#D96B52",
+    "rgb": [
+      217,
+      107,
+      82
+    ],
+    "cmyk": [
+      0,
+      51,
+      62,
+      15
+    ],
+    "hsl": [
+      11,
+      64,
+      59
+    ],
+    "family": "red",
+    "kanji": "🌐",
+    "romaji": "Film & Kunst",
+    "meaning": "Beliebte Online-Farbe (Moonrise Kingdom Summer)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 237,
+    "chipNo": "N67",
+    "name": "Island Cove Aqua",
+    "hex": "#6CA6A3",
+    "rgb": [
+      108,
+      166,
+      163
+    ],
+    "cmyk": [
+      35,
+      0,
+      2,
+      35
+    ],
+    "hsl": [
+      177,
+      25,
+      54
+    ],
+    "family": "blue",
+    "kanji": "🌐",
+    "romaji": "Film & Kunst",
+    "meaning": "Beliebte Online-Farbe (Moonrise Kingdom Summer)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 238,
+    "chipNo": "N68",
+    "name": "Scout Khaki Gold",
+    "hex": "#C89D54",
+    "rgb": [
+      200,
+      157,
+      84
+    ],
+    "cmyk": [
+      0,
+      21,
+      58,
+      22
+    ],
+    "hsl": [
+      38,
+      51,
+      56
+    ],
+    "family": "orange",
+    "kanji": "🌐",
+    "romaji": "Film & Kunst",
+    "meaning": "Beliebte Online-Farbe (Moonrise Kingdom Summer)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 239,
+    "chipNo": "N69",
+    "name": "Badge Mustard",
+    "hex": "#E6B84C",
+    "rgb": [
+      230,
+      184,
+      76
+    ],
+    "cmyk": [
+      0,
+      20,
+      67,
+      10
+    ],
+    "hsl": [
+      42,
+      75,
+      60
+    ],
+    "family": "yellow",
+    "kanji": "🌐",
+    "romaji": "Film & Kunst",
+    "meaning": "Beliebte Online-Farbe (Moonrise Kingdom Summer)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 240,
+    "chipNo": "N70",
+    "name": "Evening Cloud Cream",
+    "hex": "#FAF2E6",
+    "rgb": [
+      250,
+      242,
+      230
+    ],
+    "cmyk": [
+      0,
+      3,
+      8,
+      2
+    ],
+    "hsl": [
+      36,
+      67,
+      94
+    ],
+    "family": "orange",
+    "kanji": "🌐",
+    "romaji": "Film & Kunst",
+    "meaning": "Beliebte Online-Farbe (Howl’s Sunset Harbor)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 241,
+    "chipNo": "N71",
+    "name": "Harbor Night Navy",
+    "hex": "#1F2A3C",
+    "rgb": [
+      31,
+      42,
+      60
+    ],
+    "cmyk": [
+      48,
+      30,
+      0,
+      76
+    ],
+    "hsl": [
+      217,
+      32,
+      18
+    ],
+    "family": "blue",
+    "kanji": "🌐",
+    "romaji": "Film & Kunst",
+    "meaning": "Beliebte Online-Farbe (Howl’s Sunset Harbor)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 242,
+    "chipNo": "N72",
+    "name": "Calcifer Flame",
+    "hex": "#E0533C",
+    "rgb": [
+      224,
+      83,
+      60
+    ],
+    "cmyk": [
+      0,
+      63,
+      73,
+      12
+    ],
+    "hsl": [
+      8,
+      73,
+      56
+    ],
+    "family": "red",
+    "kanji": "🌐",
+    "romaji": "Film & Kunst",
+    "meaning": "Beliebte Online-Farbe (Howl’s Sunset Harbor)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 243,
+    "chipNo": "N73",
+    "name": "Starlight Harbor Teal",
+    "hex": "#4D8B99",
+    "rgb": [
+      77,
+      139,
+      153
+    ],
+    "cmyk": [
+      50,
+      9,
+      0,
+      40
+    ],
+    "hsl": [
+      191,
+      33,
+      45
+    ],
+    "family": "blue",
+    "kanji": "🌐",
+    "romaji": "Film & Kunst",
+    "meaning": "Beliebte Online-Farbe (Howl’s Sunset Harbor)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 244,
+    "chipNo": "N74",
+    "name": "Sunset Apricot",
+    "hex": "#E88D67",
+    "rgb": [
+      232,
+      141,
+      103
+    ],
+    "cmyk": [
+      0,
+      39,
+      56,
+      9
+    ],
+    "hsl": [
+      18,
+      74,
+      66
+    ],
+    "family": "orange",
+    "kanji": "🌐",
+    "romaji": "Film & Kunst",
+    "meaning": "Beliebte Online-Farbe (Howl’s Sunset Harbor)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 245,
+    "chipNo": "N75",
+    "name": "Twilight Lilac",
+    "hex": "#B59BC9",
+    "rgb": [
+      181,
+      155,
+      201
+    ],
+    "cmyk": [
+      10,
+      23,
+      0,
+      21
+    ],
+    "hsl": [
+      274,
+      30,
+      70
+    ],
+    "family": "violet",
+    "kanji": "🌐",
+    "romaji": "Film & Kunst",
+    "meaning": "Beliebte Online-Farbe (Howl’s Sunset Harbor)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 246,
+    "chipNo": "N76",
+    "name": "Deep Aegean Ink",
+    "hex": "#162C46",
+    "rgb": [
+      22,
+      44,
+      70
+    ],
+    "cmyk": [
+      69,
+      37,
+      0,
+      73
+    ],
+    "hsl": [
+      212,
+      52,
+      18
+    ],
+    "family": "blue",
+    "kanji": "🌐",
+    "romaji": "Film & Kunst",
+    "meaning": "Beliebte Online-Farbe (Amalfi Coast Majolica)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 247,
+    "chipNo": "N77",
+    "name": "Majolica Ceramic Blue",
+    "hex": "#1E62B5",
+    "rgb": [
+      30,
+      98,
+      181
+    ],
+    "cmyk": [
+      83,
+      46,
+      0,
+      29
+    ],
+    "hsl": [
+      213,
+      72,
+      41
+    ],
+    "family": "blue",
+    "kanji": "🌐",
+    "romaji": "Film & Kunst",
+    "meaning": "Beliebte Online-Farbe (Amalfi Coast Majolica)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 248,
+    "chipNo": "N78",
+    "name": "Amalfi Lemon",
+    "hex": "#F4C430",
+    "rgb": [
+      244,
+      196,
+      48
+    ],
+    "cmyk": [
+      0,
+      20,
+      80,
+      4
+    ],
+    "hsl": [
+      45,
+      90,
+      57
+    ],
+    "family": "yellow",
+    "kanji": "🌐",
+    "romaji": "Film & Kunst",
+    "meaning": "Beliebte Online-Farbe (Amalfi Coast Majolica)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 249,
+    "chipNo": "N79",
+    "name": "Bougainvillea Magenta",
+    "hex": "#D93870",
+    "rgb": [
+      217,
+      56,
+      112
+    ],
+    "cmyk": [
+      0,
+      74,
+      48,
+      15
+    ],
+    "hsl": [
+      339,
+      68,
+      54
+    ],
+    "family": "red",
+    "kanji": "🌐",
+    "romaji": "Film & Kunst",
+    "meaning": "Beliebte Online-Farbe (Amalfi Coast Majolica)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 250,
+    "chipNo": "N80",
+    "name": "Sorrento Olive",
+    "hex": "#6B8E4E",
+    "rgb": [
+      107,
+      142,
+      78
+    ],
+    "cmyk": [
+      25,
+      0,
+      45,
+      44
+    ],
+    "hsl": [
+      93,
+      29,
+      43
+    ],
+    "family": "green",
+    "kanji": "🌐",
+    "romaji": "Film & Kunst",
+    "meaning": "Beliebte Online-Farbe (Amalfi Coast Majolica)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 251,
+    "chipNo": "N81",
+    "name": "Mocha Base",
+    "hex": "#1E1E2E",
+    "rgb": [
+      30,
+      30,
+      46
+    ],
+    "cmyk": [
+      35,
+      35,
+      0,
+      82
+    ],
+    "hsl": [
+      240,
+      21,
+      15
+    ],
+    "family": "blue",
+    "kanji": "🌐",
+    "romaji": "Dark Mode Kult",
+    "meaning": "Beliebte Online-Farbe (Catppuccin Mocha)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 252,
+    "chipNo": "N82",
+    "name": "Mocha Lavender Text",
+    "hex": "#CDD6F4",
+    "rgb": [
+      205,
+      214,
+      244
+    ],
+    "cmyk": [
+      16,
+      12,
+      0,
+      4
+    ],
+    "hsl": [
+      226,
+      64,
+      88
+    ],
+    "family": "blue",
+    "kanji": "🌐",
+    "romaji": "Dark Mode Kult",
+    "meaning": "Beliebte Online-Farbe (Catppuccin Mocha)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 253,
+    "chipNo": "N83",
+    "name": "Mocha Mauve",
+    "hex": "#CBA6F7",
+    "rgb": [
+      203,
+      166,
+      247
+    ],
+    "cmyk": [
+      18,
+      33,
+      0,
+      3
+    ],
+    "hsl": [
+      267,
+      84,
+      81
+    ],
+    "family": "violet",
+    "kanji": "🌐",
+    "romaji": "Dark Mode Kult",
+    "meaning": "Beliebte Online-Farbe (Catppuccin Mocha)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 254,
+    "chipNo": "N84",
+    "name": "Mocha Pink",
+    "hex": "#F5C2E7",
+    "rgb": [
+      245,
+      194,
+      231
+    ],
+    "cmyk": [
+      0,
+      21,
+      6,
+      4
+    ],
+    "hsl": [
+      316,
+      72,
+      86
+    ],
+    "family": "pink",
+    "kanji": "🌐",
+    "romaji": "Dark Mode Kult",
+    "meaning": "Beliebte Online-Farbe (Catppuccin Mocha)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 255,
+    "chipNo": "N85",
+    "name": "Mocha Peach",
+    "hex": "#FAB387",
+    "rgb": [
+      250,
+      179,
+      135
+    ],
+    "cmyk": [
+      0,
+      28,
+      46,
+      2
+    ],
+    "hsl": [
+      23,
+      92,
+      75
+    ],
+    "family": "orange",
+    "kanji": "🌐",
+    "romaji": "Dark Mode Kult",
+    "meaning": "Beliebte Online-Farbe (Catppuccin Mocha)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 256,
+    "chipNo": "N86",
+    "name": "Mocha Teal",
+    "hex": "#94E2D5",
+    "rgb": [
+      148,
+      226,
+      213
+    ],
+    "cmyk": [
+      35,
+      0,
+      6,
+      11
+    ],
+    "hsl": [
+      170,
+      57,
+      73
+    ],
+    "family": "blue",
+    "kanji": "🌐",
+    "romaji": "Dark Mode Kult",
+    "meaning": "Beliebte Online-Farbe (Catppuccin Mocha)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 257,
+    "chipNo": "N87",
+    "name": "Mocha Sky Blue",
+    "hex": "#89B4FA",
+    "rgb": [
+      137,
+      180,
+      250
+    ],
+    "cmyk": [
+      45,
+      28,
+      0,
+      2
+    ],
+    "hsl": [
+      217,
+      92,
+      76
+    ],
+    "family": "blue",
+    "kanji": "🌐",
+    "romaji": "Dark Mode Kult",
+    "meaning": "Beliebte Online-Farbe (Catppuccin Mocha)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 258,
+    "chipNo": "N88",
+    "name": "Rosé Pine Base",
+    "hex": "#191724",
+    "rgb": [
+      25,
+      23,
+      36
+    ],
+    "cmyk": [
+      31,
+      36,
+      0,
+      86
+    ],
+    "hsl": [
+      249,
+      22,
+      12
+    ],
+    "family": "blue",
+    "kanji": "🌐",
+    "romaji": "Dark Mode Kult",
+    "meaning": "Beliebte Online-Farbe (Rosé Pine)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 259,
+    "chipNo": "N89",
+    "name": "Rosé Dawn Text",
+    "hex": "#E0DEF4",
+    "rgb": [
+      224,
+      222,
+      244
+    ],
+    "cmyk": [
+      8,
+      9,
+      0,
+      4
+    ],
+    "hsl": [
+      245,
+      50,
+      91
+    ],
+    "family": "blue",
+    "kanji": "🌐",
+    "romaji": "Dark Mode Kult",
+    "meaning": "Beliebte Online-Farbe (Rosé Pine)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 260,
+    "chipNo": "N90",
+    "name": "Rosé Blush",
+    "hex": "#EBBCBA",
+    "rgb": [
+      235,
+      188,
+      186
+    ],
+    "cmyk": [
+      0,
+      20,
+      21,
+      8
+    ],
+    "hsl": [
+      2,
+      55,
+      83
+    ],
+    "family": "pink",
+    "kanji": "🌐",
+    "romaji": "Dark Mode Kult",
+    "meaning": "Beliebte Online-Farbe (Rosé Pine)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 261,
+    "chipNo": "N91",
+    "name": "Rosé Honey Gold",
+    "hex": "#F6C177",
+    "rgb": [
+      246,
+      193,
+      119
+    ],
+    "cmyk": [
+      0,
+      22,
+      52,
+      4
+    ],
+    "hsl": [
+      35,
+      88,
+      72
+    ],
+    "family": "orange",
+    "kanji": "🌐",
+    "romaji": "Dark Mode Kult",
+    "meaning": "Beliebte Online-Farbe (Rosé Pine)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 262,
+    "chipNo": "N92",
+    "name": "Rosé Foam Aqua",
+    "hex": "#9CCFD8",
+    "rgb": [
+      156,
+      207,
+      216
+    ],
+    "cmyk": [
+      28,
+      4,
+      0,
+      15
+    ],
+    "hsl": [
+      189,
+      43,
+      73
+    ],
+    "family": "blue",
+    "kanji": "🌐",
+    "romaji": "Dark Mode Kult",
+    "meaning": "Beliebte Online-Farbe (Rosé Pine)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 263,
+    "chipNo": "N93",
+    "name": "Rosé Iris Violet",
+    "hex": "#C4A7E7",
+    "rgb": [
+      196,
+      167,
+      231
+    ],
+    "cmyk": [
+      15,
+      28,
+      0,
+      9
+    ],
+    "hsl": [
+      267,
+      57,
+      78
+    ],
+    "family": "violet",
+    "kanji": "🌐",
+    "romaji": "Dark Mode Kult",
+    "meaning": "Beliebte Online-Farbe (Rosé Pine)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 264,
+    "chipNo": "N94",
+    "name": "Shibuya Mist Text",
+    "hex": "#C0CAF5",
+    "rgb": [
+      192,
+      202,
+      245
+    ],
+    "cmyk": [
+      22,
+      18,
+      0,
+      4
+    ],
+    "hsl": [
+      229,
+      73,
+      86
+    ],
+    "family": "blue",
+    "kanji": "🌐",
+    "romaji": "Dark Mode Kult",
+    "meaning": "Beliebte Online-Farbe (Tokyo Night)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 265,
+    "chipNo": "N95",
+    "name": "Terminal Neon Blue",
+    "hex": "#7AA2F7",
+    "rgb": [
+      122,
+      162,
+      247
+    ],
+    "cmyk": [
+      51,
+      34,
+      0,
+      3
+    ],
+    "hsl": [
+      221,
+      89,
+      72
+    ],
+    "family": "blue",
+    "kanji": "🌐",
+    "romaji": "Dark Mode Kult",
+    "meaning": "Beliebte Online-Farbe (Tokyo Night)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 266,
+    "chipNo": "N96",
+    "name": "Shinjuku Magenta",
+    "hex": "#BB9AF7",
+    "rgb": [
+      187,
+      154,
+      247
+    ],
+    "cmyk": [
+      24,
+      38,
+      0,
+      3
+    ],
+    "hsl": [
+      261,
+      85,
+      79
+    ],
+    "family": "violet",
+    "kanji": "🌐",
+    "romaji": "Dark Mode Kult",
+    "meaning": "Beliebte Online-Farbe (Tokyo Night)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 267,
+    "chipNo": "N97",
+    "name": "Electric Rain Cyan",
+    "hex": "#7DCFFF",
+    "rgb": [
+      125,
+      207,
+      255
+    ],
+    "cmyk": [
+      51,
+      19,
+      0,
+      0
+    ],
+    "hsl": [
+      202,
+      100,
+      75
+    ],
+    "family": "blue",
+    "kanji": "🌐",
+    "romaji": "Dark Mode Kult",
+    "meaning": "Beliebte Online-Farbe (Tokyo Night)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 268,
+    "chipNo": "N98",
+    "name": "Izakaya Amber",
+    "hex": "#E0AF68",
+    "rgb": [
+      224,
+      175,
+      104
+    ],
+    "cmyk": [
+      0,
+      22,
+      54,
+      12
+    ],
+    "hsl": [
+      36,
+      66,
+      64
+    ],
+    "family": "orange",
+    "kanji": "🌐",
+    "romaji": "Dark Mode Kult",
+    "meaning": "Beliebte Online-Farbe (Tokyo Night)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 269,
+    "chipNo": "N99",
+    "name": "Nord Polar Night",
+    "hex": "#2E3440",
+    "rgb": [
+      46,
+      52,
+      64
+    ],
+    "cmyk": [
+      28,
+      19,
+      0,
+      75
+    ],
+    "hsl": [
+      220,
+      16,
+      22
+    ],
+    "family": "blue",
+    "kanji": "🌐",
+    "romaji": "Dark Mode Kult",
+    "meaning": "Beliebte Online-Farbe (Nord Polar Aurora)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 270,
+    "chipNo": "N100",
+    "name": "Nord Snow Storm",
+    "hex": "#ECEFF4",
+    "rgb": [
+      236,
+      239,
+      244
+    ],
+    "cmyk": [
+      3,
+      2,
+      0,
+      4
+    ],
+    "hsl": [
+      218,
+      27,
+      94
+    ],
+    "family": "blue",
+    "kanji": "🌐",
+    "romaji": "Dark Mode Kult",
+    "meaning": "Beliebte Online-Farbe (Nord Polar Aurora)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 271,
+    "chipNo": "N101",
+    "name": "Nord Frost Cyan",
+    "hex": "#88C0D0",
+    "rgb": [
+      136,
+      192,
+      208
+    ],
+    "cmyk": [
+      35,
+      8,
+      0,
+      18
+    ],
+    "hsl": [
+      193,
+      43,
+      67
+    ],
+    "family": "blue",
+    "kanji": "🌐",
+    "romaji": "Dark Mode Kult",
+    "meaning": "Beliebte Online-Farbe (Nord Polar Aurora)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 272,
+    "chipNo": "N102",
+    "name": "Nord Aurora Berry",
+    "hex": "#BF616A",
+    "rgb": [
+      191,
+      97,
+      106
+    ],
+    "cmyk": [
+      0,
+      49,
+      45,
+      25
+    ],
+    "hsl": [
+      354,
+      42,
+      56
+    ],
+    "family": "pink",
+    "kanji": "🌐",
+    "romaji": "Dark Mode Kult",
+    "meaning": "Beliebte Online-Farbe (Nord Polar Aurora)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 273,
+    "chipNo": "N103",
+    "name": "Nord Aurora Moss",
+    "hex": "#A3BE8C",
+    "rgb": [
+      163,
+      190,
+      140
+    ],
+    "cmyk": [
+      14,
+      0,
+      26,
+      25
+    ],
+    "hsl": [
+      92,
+      28,
+      65
+    ],
+    "family": "green",
+    "kanji": "🌐",
+    "romaji": "Dark Mode Kult",
+    "meaning": "Beliebte Online-Farbe (Nord Polar Aurora)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 274,
+    "chipNo": "N104",
+    "name": "Nord Aurora Heather",
+    "hex": "#B48EAD",
+    "rgb": [
+      180,
+      142,
+      173
+    ],
+    "cmyk": [
+      0,
+      21,
+      4,
+      29
+    ],
+    "hsl": [
+      311,
+      20,
+      63
+    ],
+    "family": "violet",
+    "kanji": "🌐",
+    "romaji": "Dark Mode Kult",
+    "meaning": "Beliebte Online-Farbe (Nord Polar Aurora)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 275,
+    "chipNo": "N105",
+    "name": "Gruvbox Charcoal",
+    "hex": "#282828",
+    "rgb": [
+      40,
+      40,
+      40
+    ],
+    "cmyk": [
+      0,
+      0,
+      0,
+      84
+    ],
+    "hsl": [
+      0,
+      0,
+      16
+    ],
+    "family": "neutral",
+    "kanji": "🌐",
+    "romaji": "Dark Mode Kult",
+    "meaning": "Beliebte Online-Farbe (Gruvbox Retro Groove)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 276,
+    "chipNo": "N106",
+    "name": "Gruvbox Vanilla Cream",
+    "hex": "#FBF1C7",
+    "rgb": [
+      251,
+      241,
+      199
+    ],
+    "cmyk": [
+      0,
+      4,
+      21,
+      2
+    ],
+    "hsl": [
+      48,
+      87,
+      88
+    ],
+    "family": "yellow",
+    "kanji": "🌐",
+    "romaji": "Dark Mode Kult",
+    "meaning": "Beliebte Online-Farbe (Gruvbox Retro Groove)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 277,
+    "chipNo": "N107",
+    "name": "Groove Amber Orange",
+    "hex": "#FE8019",
+    "rgb": [
+      254,
+      128,
+      25
+    ],
+    "cmyk": [
+      0,
+      50,
+      90,
+      0
+    ],
+    "hsl": [
+      27,
+      99,
+      55
+    ],
+    "family": "orange",
+    "kanji": "🌐",
+    "romaji": "Dark Mode Kult",
+    "meaning": "Beliebte Online-Farbe (Gruvbox Retro Groove)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 278,
+    "chipNo": "N108",
+    "name": "Groove Jade Aqua",
+    "hex": "#83A598",
+    "rgb": [
+      131,
+      165,
+      152
+    ],
+    "cmyk": [
+      21,
+      0,
+      8,
+      35
+    ],
+    "hsl": [
+      157,
+      16,
+      58
+    ],
+    "family": "green",
+    "kanji": "🌐",
+    "romaji": "Dark Mode Kult",
+    "meaning": "Beliebte Online-Farbe (Gruvbox Retro Groove)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 279,
+    "chipNo": "N109",
+    "name": "Groove Sun Yellow",
+    "hex": "#FABD2F",
+    "rgb": [
+      250,
+      189,
+      47
+    ],
+    "cmyk": [
+      0,
+      24,
+      81,
+      2
+    ],
+    "hsl": [
+      42,
+      95,
+      58
+    ],
+    "family": "yellow",
+    "kanji": "🌐",
+    "romaji": "Dark Mode Kult",
+    "meaning": "Beliebte Online-Farbe (Gruvbox Retro Groove)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 280,
+    "chipNo": "N110",
+    "name": "Groove Vermilion",
+    "hex": "#FB4934",
+    "rgb": [
+      251,
+      73,
+      52
+    ],
+    "cmyk": [
+      0,
+      71,
+      79,
+      2
+    ],
+    "hsl": [
+      6,
+      96,
+      59
+    ],
+    "family": "red",
+    "kanji": "🌐",
+    "romaji": "Dark Mode Kult",
+    "meaning": "Beliebte Online-Farbe (Gruvbox Retro Groove)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 281,
+    "chipNo": "N111",
+    "name": "Groove Dusty Rose",
+    "hex": "#D3869B",
+    "rgb": [
+      211,
+      134,
+      155
+    ],
+    "cmyk": [
+      0,
+      36,
+      27,
+      17
+    ],
+    "hsl": [
+      344,
+      47,
+      68
+    ],
+    "family": "pink",
+    "kanji": "🌐",
+    "romaji": "Dark Mode Kult",
+    "meaning": "Beliebte Online-Farbe (Gruvbox Retro Groove)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 282,
+    "chipNo": "N112",
+    "name": "Dracula Castle Night",
+    "hex": "#282A36",
+    "rgb": [
+      40,
+      42,
+      54
+    ],
+    "cmyk": [
+      26,
+      22,
+      0,
+      79
+    ],
+    "hsl": [
+      231,
+      15,
+      18
+    ],
+    "family": "blue",
+    "kanji": "🌐",
+    "romaji": "Dark Mode Kult",
+    "meaning": "Beliebte Online-Farbe (Dracula Classic)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 283,
+    "chipNo": "N113",
+    "name": "Dracula Orchid Purple",
+    "hex": "#BD93F9",
+    "rgb": [
+      189,
+      147,
+      249
+    ],
+    "cmyk": [
+      24,
+      41,
+      0,
+      2
+    ],
+    "hsl": [
+      265,
+      89,
+      78
+    ],
+    "family": "violet",
+    "kanji": "🌐",
+    "romaji": "Dark Mode Kult",
+    "meaning": "Beliebte Online-Farbe (Dracula Classic)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 284,
+    "chipNo": "N114",
+    "name": "Dracula Neon Pink",
+    "hex": "#FF79C6",
+    "rgb": [
+      255,
+      121,
+      198
+    ],
+    "cmyk": [
+      0,
+      53,
+      22,
+      0
+    ],
+    "hsl": [
+      326,
+      100,
+      74
+    ],
+    "family": "pink",
+    "kanji": "🌐",
+    "romaji": "Dark Mode Kult",
+    "meaning": "Beliebte Online-Farbe (Dracula Classic)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 285,
+    "chipNo": "N115",
+    "name": "Dracula Mint Green",
+    "hex": "#50FA7B",
+    "rgb": [
+      80,
+      250,
+      123
+    ],
+    "cmyk": [
+      68,
+      0,
+      51,
+      2
+    ],
+    "hsl": [
+      135,
+      94,
+      65
+    ],
+    "family": "green",
+    "kanji": "🌐",
+    "romaji": "Dark Mode Kult",
+    "meaning": "Beliebte Online-Farbe (Dracula Classic)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 286,
+    "chipNo": "N116",
+    "name": "Dracula Ice Cyan",
+    "hex": "#8BE9FD",
+    "rgb": [
+      139,
+      233,
+      253
+    ],
+    "cmyk": [
+      45,
+      8,
+      0,
+      1
+    ],
+    "hsl": [
+      191,
+      97,
+      77
+    ],
+    "family": "blue",
+    "kanji": "🌐",
+    "romaji": "Dark Mode Kult",
+    "meaning": "Beliebte Online-Farbe (Dracula Classic)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 287,
+    "chipNo": "N117",
+    "name": "Muted Pastel Terracotta",
+    "hex": "#D99B82",
+    "rgb": [
+      217,
+      155,
+      130
+    ],
+    "cmyk": [
+      0,
+      29,
+      40,
+      15
+    ],
+    "hsl": [
+      17,
+      53,
+      68
+    ],
+    "family": "orange",
+    "kanji": "🌐",
+    "romaji": "Modern Tech & Dark",
+    "meaning": "Beliebte Online-Farbe (Midnight Clay & Terracotta)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 288,
+    "chipNo": "N118",
+    "name": "Copper Ember",
+    "hex": "#B86B4B",
+    "rgb": [
+      184,
+      107,
+      75
+    ],
+    "cmyk": [
+      0,
+      42,
+      59,
+      28
+    ],
+    "hsl": [
+      18,
+      43,
+      51
+    ],
+    "family": "orange",
+    "kanji": "🌐",
+    "romaji": "Modern Tech & Dark",
+    "meaning": "Beliebte Online-Farbe (Midnight Clay & Terracotta)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 289,
+    "chipNo": "N119",
+    "name": "Warm Stone Taupe",
+    "hex": "#A39B93",
+    "rgb": [
+      163,
+      155,
+      147
+    ],
+    "cmyk": [
+      0,
+      5,
+      10,
+      36
+    ],
+    "hsl": [
+      30,
+      8,
+      61
+    ],
+    "family": "neutral",
+    "kanji": "🌐",
+    "romaji": "Modern Tech & Dark",
+    "meaning": "Beliebte Online-Farbe (Midnight Clay & Terracotta)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 290,
+    "chipNo": "N120",
+    "name": "Forest Canopy Sage",
+    "hex": "#6E8F7A",
+    "rgb": [
+      110,
+      143,
+      122
+    ],
+    "cmyk": [
+      23,
+      0,
+      15,
+      44
+    ],
+    "hsl": [
+      142,
+      13,
+      50
+    ],
+    "family": "green",
+    "kanji": "🌐",
+    "romaji": "Modern Tech & Dark",
+    "meaning": "Beliebte Online-Farbe (Moss & Midnight Botanical)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 291,
+    "chipNo": "N121",
+    "name": "Golden Fern Ochre",
+    "hex": "#C9B477",
+    "rgb": [
+      201,
+      180,
+      119
+    ],
+    "cmyk": [
+      0,
+      10,
+      41,
+      21
+    ],
+    "hsl": [
+      45,
+      43,
+      63
+    ],
+    "family": "yellow",
+    "kanji": "🌐",
+    "romaji": "Modern Tech & Dark",
+    "meaning": "Beliebte Online-Farbe (Moss & Midnight Botanical)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 292,
+    "chipNo": "N122",
+    "name": "Twilight Pastel Lavender",
+    "hex": "#D4C5F9",
+    "rgb": [
+      212,
+      197,
+      249
+    ],
+    "cmyk": [
+      15,
+      21,
+      0,
+      2
+    ],
+    "hsl": [
+      257,
+      81,
+      87
+    ],
+    "family": "violet",
+    "kanji": "🌐",
+    "romaji": "Modern Tech & Dark",
+    "meaning": "Beliebte Online-Farbe (Twilight Lavender & Slate)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 293,
+    "chipNo": "N123",
+    "name": "Electric Iris Violet",
+    "hex": "#8B74BD",
+    "rgb": [
+      139,
+      116,
+      189
+    ],
+    "cmyk": [
+      26,
+      39,
+      0,
+      26
+    ],
+    "hsl": [
+      259,
+      36,
+      60
+    ],
+    "family": "violet",
+    "kanji": "🌐",
+    "romaji": "Modern Tech & Dark",
+    "meaning": "Beliebte Online-Farbe (Twilight Lavender & Slate)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 294,
+    "chipNo": "N124",
+    "name": "Cool Silver Mist",
+    "hex": "#9A9AAB",
+    "rgb": [
+      154,
+      154,
+      171
+    ],
+    "cmyk": [
+      10,
+      10,
+      0,
+      33
+    ],
+    "hsl": [
+      240,
+      9,
+      64
+    ],
+    "family": "neutral",
+    "kanji": "🌐",
+    "romaji": "Modern Tech & Dark",
+    "meaning": "Beliebte Online-Farbe (Twilight Lavender & Slate)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 295,
+    "chipNo": "N125",
+    "name": "Champagne Glow",
+    "hex": "#FCF1D0",
+    "rgb": [
+      252,
+      241,
+      208
+    ],
+    "cmyk": [
+      0,
+      4,
+      17,
+      1
+    ],
+    "hsl": [
+      45,
+      88,
+      90
+    ],
+    "family": "yellow",
+    "kanji": "🌐",
+    "romaji": "Modern Tech & Dark",
+    "meaning": "Beliebte Online-Farbe (Regal Midnight & Gold)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 296,
+    "chipNo": "N126",
+    "name": "Royal Sapphire Blue",
+    "hex": "#2E5090",
+    "rgb": [
+      46,
+      80,
+      144
+    ],
+    "cmyk": [
+      68,
+      44,
+      0,
+      44
+    ],
+    "hsl": [
+      219,
+      52,
+      37
+    ],
+    "family": "blue",
+    "kanji": "🌐",
+    "romaji": "Modern Tech & Dark",
+    "meaning": "Beliebte Online-Farbe (Regal Midnight & Gold)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 297,
+    "chipNo": "N127",
+    "name": "Starlight Blue",
+    "hex": "#8CA8D9",
+    "rgb": [
+      140,
+      168,
+      217
+    ],
+    "cmyk": [
+      35,
+      23,
+      0,
+      15
+    ],
+    "hsl": [
+      218,
+      50,
+      70
+    ],
+    "family": "blue",
+    "kanji": "🌐",
+    "romaji": "Modern Tech & Dark",
+    "meaning": "Beliebte Online-Farbe (Regal Midnight & Gold)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 298,
+    "chipNo": "N128",
+    "name": "Deep Zinc Night",
+    "hex": "#09090B",
+    "rgb": [
+      9,
+      9,
+      11
+    ],
+    "cmyk": [
+      18,
+      18,
+      0,
+      96
+    ],
+    "hsl": [
+      240,
+      10,
+      4
+    ],
+    "family": "neutral",
+    "kanji": "🌐",
+    "romaji": "Modern Tech & Dark",
+    "meaning": "Beliebte Online-Farbe (Transformative Teal & Zinc)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 299,
+    "chipNo": "N129",
+    "name": "Electric Cyan",
+    "hex": "#06B6D4",
+    "rgb": [
+      6,
+      182,
+      212
+    ],
+    "cmyk": [
+      97,
+      14,
+      0,
+      17
+    ],
+    "hsl": [
+      189,
+      94,
+      43
+    ],
+    "family": "blue",
+    "kanji": "🌐",
+    "romaji": "Modern Tech & Dark",
+    "meaning": "Beliebte Online-Farbe (Transformative Teal & Zinc)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 300,
+    "chipNo": "N130",
+    "name": "Transformative Teal",
+    "hex": "#0F5C63",
+    "rgb": [
+      15,
+      92,
+      99
+    ],
+    "cmyk": [
+      85,
+      7,
+      0,
+      61
+    ],
+    "hsl": [
+      185,
+      74,
+      22
+    ],
+    "family": "blue",
+    "kanji": "🌐",
+    "romaji": "Modern Tech & Dark",
+    "meaning": "Beliebte Online-Farbe (Transformative Teal & Zinc)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 301,
+    "chipNo": "N131",
+    "name": "Emerald Signal",
+    "hex": "#10B981",
+    "rgb": [
+      16,
+      185,
+      129
+    ],
+    "cmyk": [
+      91,
+      0,
+      30,
+      27
+    ],
+    "hsl": [
+      160,
+      84,
+      39
+    ],
+    "family": "green",
+    "kanji": "🌐",
+    "romaji": "Modern Tech & Dark",
+    "meaning": "Beliebte Online-Farbe (Transformative Teal & Zinc)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 302,
+    "chipNo": "N132",
+    "name": "Matte Anthracite",
+    "hex": "#1E2426",
+    "rgb": [
+      30,
+      36,
+      38
+    ],
+    "cmyk": [
+      21,
+      5,
+      0,
+      85
+    ],
+    "hsl": [
+      195,
+      12,
+      13
+    ],
+    "family": "blue",
+    "kanji": "🌐",
+    "romaji": "Modern Tech & Dark",
+    "meaning": "Beliebte Online-Farbe (Carbon Mint & Anthracite)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 303,
+    "chipNo": "N133",
+    "name": "Glowing Cyber Mint",
+    "hex": "#00E6B0",
+    "rgb": [
+      0,
+      230,
+      176
+    ],
+    "cmyk": [
+      100,
+      0,
+      23,
+      10
+    ],
+    "hsl": [
+      166,
+      100,
+      45
+    ],
+    "family": "green",
+    "kanji": "🌐",
+    "romaji": "Modern Tech & Dark",
+    "meaning": "Beliebte Online-Farbe (Carbon Mint & Anthracite)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 304,
+    "chipNo": "N134",
+    "name": "Steel Slate",
+    "hex": "#63737A",
+    "rgb": [
+      99,
+      115,
+      122
+    ],
+    "cmyk": [
+      19,
+      6,
+      0,
+      52
+    ],
+    "hsl": [
+      198,
+      10,
+      43
+    ],
+    "family": "neutral",
+    "kanji": "🌐",
+    "romaji": "Modern Tech & Dark",
+    "meaning": "Beliebte Online-Farbe (Carbon Mint & Anthracite)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 305,
+    "chipNo": "N135",
+    "name": "Electric Sky",
+    "hex": "#38BDF8",
+    "rgb": [
+      56,
+      189,
+      248
+    ],
+    "cmyk": [
+      77,
+      24,
+      0,
+      3
+    ],
+    "hsl": [
+      198,
+      93,
+      60
+    ],
+    "family": "blue",
+    "kanji": "🌐",
+    "romaji": "Modern Tech & Dark",
+    "meaning": "Beliebte Online-Farbe (Carbon Mint & Anthracite)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 306,
+    "chipNo": "N136",
+    "name": "Sumi Ink Black",
+    "hex": "#242321",
+    "rgb": [
+      36,
+      35,
+      33
+    ],
+    "cmyk": [
+      0,
+      3,
+      8,
+      86
+    ],
+    "hsl": [
+      40,
+      4,
+      14
+    ],
+    "family": "neutral",
+    "kanji": "🌐",
+    "romaji": "Natur & Retro",
+    "meaning": "Beliebte Online-Farbe (Kyoto Matcha & Azuki Bean)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 307,
+    "chipNo": "N137",
+    "name": "Azuki Bean Burgundy",
+    "hex": "#7A3E48",
+    "rgb": [
+      122,
+      62,
+      72
+    ],
+    "cmyk": [
+      0,
+      49,
+      41,
+      52
+    ],
+    "hsl": [
+      350,
+      33,
+      36
+    ],
+    "family": "red",
+    "kanji": "🌐",
+    "romaji": "Natur & Retro",
+    "meaning": "Beliebte Online-Farbe (Kyoto Matcha & Azuki Bean)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 308,
+    "chipNo": "N138",
+    "name": "Kinako Roasted Gold",
+    "hex": "#D4AE6A",
+    "rgb": [
+      212,
+      174,
+      106
+    ],
+    "cmyk": [
+      0,
+      18,
+      50,
+      17
+    ],
+    "hsl": [
+      38,
+      55,
+      62
+    ],
+    "family": "orange",
+    "kanji": "🌐",
+    "romaji": "Natur & Retro",
+    "meaning": "Beliebte Online-Farbe (Kyoto Matcha & Azuki Bean)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 309,
+    "chipNo": "N139",
+    "name": "Warm Album Cream",
+    "hex": "#F7EED6",
+    "rgb": [
+      247,
+      238,
+      214
+    ],
+    "cmyk": [
+      0,
+      4,
+      13,
+      3
+    ],
+    "hsl": [
+      44,
+      67,
+      90
+    ],
+    "family": "yellow",
+    "kanji": "🌐",
+    "romaji": "Natur & Retro",
+    "meaning": "Beliebte Online-Farbe (70s Vinyl & Mustard Groove)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 310,
+    "chipNo": "N140",
+    "name": "Retro Burnt Orange",
+    "hex": "#D95D39",
+    "rgb": [
+      217,
+      93,
+      57
+    ],
+    "cmyk": [
+      0,
+      57,
+      74,
+      15
+    ],
+    "hsl": [
+      14,
+      68,
+      54
+    ],
+    "family": "orange",
+    "kanji": "🌐",
+    "romaji": "Natur & Retro",
+    "meaning": "Beliebte Online-Farbe (70s Vinyl & Mustard Groove)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 311,
+    "chipNo": "N141",
+    "name": "Vintage Teal Groove",
+    "hex": "#2B7A78",
+    "rgb": [
+      43,
+      122,
+      120
+    ],
+    "cmyk": [
+      65,
+      0,
+      2,
+      52
+    ],
+    "hsl": [
       178,
-      228
-    ]
+      48,
+      32
+    ],
+    "family": "blue",
+    "kanji": "🌐",
+    "romaji": "Natur & Retro",
+    "meaning": "Beliebte Online-Farbe (70s Vinyl & Mustard Groove)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 312,
+    "chipNo": "N142",
+    "name": "Harvest Mustard",
+    "hex": "#D8A438",
+    "rgb": [
+      216,
+      164,
+      56
+    ],
+    "cmyk": [
+      0,
+      24,
+      74,
+      15
+    ],
+    "hsl": [
+      40,
+      67,
+      53
+    ],
+    "family": "orange",
+    "kanji": "🌐",
+    "romaji": "Natur & Retro",
+    "meaning": "Beliebte Online-Farbe (70s Vinyl & Mustard Groove)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 313,
+    "chipNo": "N143",
+    "name": "Amber Glass Brown",
+    "hex": "#261C15",
+    "rgb": [
+      38,
+      28,
+      21
+    ],
+    "cmyk": [
+      0,
+      26,
+      45,
+      85
+    ],
+    "hsl": [
+      25,
+      29,
+      12
+    ],
+    "family": "brown",
+    "kanji": "🌐",
+    "romaji": "Natur & Retro",
+    "meaning": "Beliebte Online-Farbe (Botanical Apothecary)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 314,
+    "chipNo": "N144",
+    "name": "Herbal Rosemary Olive",
+    "hex": "#556347",
+    "rgb": [
+      85,
+      99,
+      71
+    ],
+    "cmyk": [
+      14,
+      0,
+      28,
+      61
+    ],
+    "hsl": [
+      90,
+      16,
+      33
+    ],
+    "family": "green",
+    "kanji": "🌐",
+    "romaji": "Natur & Retro",
+    "meaning": "Beliebte Online-Farbe (Botanical Apothecary)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 315,
+    "chipNo": "N145",
+    "name": "Burnt Sienna Clay",
+    "hex": "#B05B3B",
+    "rgb": [
+      176,
+      91,
+      59
+    ],
+    "cmyk": [
+      0,
+      48,
+      66,
+      31
+    ],
+    "hsl": [
+      16,
+      50,
+      46
+    ],
+    "family": "brown",
+    "kanji": "🌐",
+    "romaji": "Natur & Retro",
+    "meaning": "Beliebte Online-Farbe (Botanical Apothecary)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 316,
+    "chipNo": "N146",
+    "name": "Pebble Limestone",
+    "hex": "#C8BFA8",
+    "rgb": [
+      200,
+      191,
+      168
+    ],
+    "cmyk": [
+      0,
+      4,
+      16,
+      22
+    ],
+    "hsl": [
+      43,
+      23,
+      72
+    ],
+    "family": "yellow",
+    "kanji": "🌐",
+    "romaji": "Natur & Retro",
+    "meaning": "Beliebte Online-Farbe (Botanical Apothecary)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 317,
+    "chipNo": "N147",
+    "name": "Soft Sand Dune",
+    "hex": "#F5EBE0",
+    "rgb": [
+      245,
+      235,
+      224
+    ],
+    "cmyk": [
+      0,
+      4,
+      9,
+      4
+    ],
+    "hsl": [
+      31,
+      51,
+      92
+    ],
+    "family": "orange",
+    "kanji": "🌐",
+    "romaji": "Natur & Retro",
+    "meaning": "Beliebte Online-Farbe (Desert Mirage & Cactus)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 318,
+    "chipNo": "N148",
+    "name": "Canyon Umber",
+    "hex": "#2E231E",
+    "rgb": [
+      46,
+      35,
+      30
+    ],
+    "cmyk": [
+      0,
+      24,
+      35,
+      82
+    ],
+    "hsl": [
+      19,
+      21,
+      15
+    ],
+    "family": "brown",
+    "kanji": "🌐",
+    "romaji": "Natur & Retro",
+    "meaning": "Beliebte Online-Farbe (Desert Mirage & Cactus)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 319,
+    "chipNo": "N149",
+    "name": "Adobe Sun Terracotta",
+    "hex": "#D57A56",
+    "rgb": [
+      213,
+      122,
+      86
+    ],
+    "cmyk": [
+      0,
+      43,
+      60,
+      16
+    ],
+    "hsl": [
+      17,
+      60,
+      59
+    ],
+    "family": "orange",
+    "kanji": "🌐",
+    "romaji": "Natur & Retro",
+    "meaning": "Beliebte Online-Farbe (Desert Mirage & Cactus)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 320,
+    "chipNo": "N150",
+    "name": "Saguaro Cactus Green",
+    "hex": "#5F7D6B",
+    "rgb": [
+      95,
+      125,
+      107
+    ],
+    "cmyk": [
+      24,
+      0,
+      14,
+      51
+    ],
+    "hsl": [
+      144,
+      14,
+      43
+    ],
+    "family": "green",
+    "kanji": "🌐",
+    "romaji": "Natur & Retro",
+    "meaning": "Beliebte Online-Farbe (Desert Mirage & Cactus)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 321,
+    "chipNo": "N151",
+    "name": "Turquoise Silver Stone",
+    "hex": "#5299A3",
+    "rgb": [
+      82,
+      153,
+      163
+    ],
+    "cmyk": [
+      50,
+      6,
+      0,
+      36
+    ],
+    "hsl": [
+      187,
+      33,
+      48
+    ],
+    "family": "blue",
+    "kanji": "🌐",
+    "romaji": "Natur & Retro",
+    "meaning": "Beliebte Online-Farbe (Desert Mirage & Cactus)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 322,
+    "chipNo": "N152",
+    "name": "Deep Abyss Navy",
+    "hex": "#102A43",
+    "rgb": [
+      16,
+      42,
+      67
+    ],
+    "cmyk": [
+      76,
+      37,
+      0,
+      74
+    ],
+    "hsl": [
+      209,
+      61,
+      16
+    ],
+    "family": "blue",
+    "kanji": "🌐",
+    "romaji": "Natur & Retro",
+    "meaning": "Beliebte Online-Farbe (Oceanic Breeze & Coral Reef)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 323,
+    "chipNo": "N153",
+    "name": "Pacific Reef Teal",
+    "hex": "#1F8A9D",
+    "rgb": [
+      31,
+      138,
+      157
+    ],
+    "cmyk": [
+      80,
+      12,
+      0,
+      38
+    ],
+    "hsl": [
+      189,
+      67,
+      37
+    ],
+    "family": "blue",
+    "kanji": "🌐",
+    "romaji": "Natur & Retro",
+    "meaning": "Beliebte Online-Farbe (Oceanic Breeze & Coral Reef)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 324,
+    "chipNo": "N154",
+    "name": "Living Reef Coral",
+    "hex": "#FF6F61",
+    "rgb": [
+      255,
+      111,
+      97
+    ],
+    "cmyk": [
+      0,
+      56,
+      62,
+      0
+    ],
+    "hsl": [
+      5,
+      100,
+      69
+    ],
+    "family": "red",
+    "kanji": "🌐",
+    "romaji": "Natur & Retro",
+    "meaning": "Beliebte Online-Farbe (Oceanic Breeze & Coral Reef)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 325,
+    "chipNo": "N155",
+    "name": "Sunlit Driftwood Gold",
+    "hex": "#F2C57C",
+    "rgb": [
+      242,
+      197,
+      124
+    ],
+    "cmyk": [
+      0,
+      19,
+      49,
+      5
+    ],
+    "hsl": [
+      37,
+      82,
+      72
+    ],
+    "family": "orange",
+    "kanji": "🌐",
+    "romaji": "Natur & Retro",
+    "meaning": "Beliebte Online-Farbe (Oceanic Breeze & Coral Reef)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 326,
+    "chipNo": "N156",
+    "name": "Electric Studio Cobalt",
+    "hex": "#2643E9",
+    "rgb": [
+      38,
+      67,
+      233
+    ],
+    "cmyk": [
+      84,
+      71,
+      0,
+      9
+    ],
+    "hsl": [
+      231,
+      82,
+      53
+    ],
+    "family": "blue",
+    "kanji": "🌐",
+    "romaji": "Natur & Retro",
+    "meaning": "Beliebte Online-Farbe (Berry Fizz & Electric Cobalt)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 327,
+    "chipNo": "N157",
+    "name": "Raspberry Fizz",
+    "hex": "#F03882",
+    "rgb": [
+      240,
+      56,
+      130
+    ],
+    "cmyk": [
+      0,
+      77,
+      46,
+      6
+    ],
+    "hsl": [
+      336,
+      86,
+      58
+    ],
+    "family": "pink",
+    "kanji": "🌐",
+    "romaji": "Natur & Retro",
+    "meaning": "Beliebte Online-Farbe (Berry Fizz & Electric Cobalt)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 328,
+    "chipNo": "N158",
+    "name": "Sunny Citron",
+    "hex": "#F7C942",
+    "rgb": [
+      247,
+      201,
+      66
+    ],
+    "cmyk": [
+      0,
+      19,
+      73,
+      3
+    ],
+    "hsl": [
+      45,
+      92,
+      61
+    ],
+    "family": "yellow",
+    "kanji": "🌐",
+    "romaji": "Natur & Retro",
+    "meaning": "Beliebte Online-Farbe (Berry Fizz & Electric Cobalt)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
+  },
+  {
+    "index": 329,
+    "chipNo": "N159",
+    "name": "Fresh Spearmint",
+    "hex": "#34C79B",
+    "rgb": [
+      52,
+      199,
+      155
+    ],
+    "cmyk": [
+      74,
+      0,
+      22,
+      22
+    ],
+    "hsl": [
+      162,
+      59,
+      49
+    ],
+    "family": "green",
+    "kanji": "🌐",
+    "romaji": "Natur & Retro",
+    "meaning": "Beliebte Online-Farbe (Berry Fizz & Electric Cobalt)",
+    "source": "online",
+    "originTag": "Online Neu",
+    "vol2Only": false
   }
 ];
 
@@ -8240,5 +11800,912 @@ window.WADA_VOL2_COMBINATIONS = [
       116,
       158
     ]
+  }
+];
+
+window.ONLINE_COMBINATIONS = [
+  {
+    "id": "online-1",
+    "number": 1,
+    "title": "Strawberry Matcha Latte",
+    "category": "pastel",
+    "categoryLabel": "Pastel & Soft",
+    "sourceNote": "Color Hunt & Pinterest Viral — super harmonischer Kontrast aus Erdbeer-Pink und Matcha-Grün",
+    "colors": [
+      171,
+      109,
+      8,
+      172,
+      173,
+      174
+    ],
+    "roles": {
+      "bg": 171,
+      "text": 109,
+      "accents": [
+        8,
+        172,
+        173,
+        174
+      ]
+    }
+  },
+  {
+    "id": "online-2",
+    "number": 2,
+    "title": "Fresh Strawberry & Cream",
+    "category": "pastel",
+    "categoryLabel": "Pastel & Soft",
+    "sourceNote": "Color Hunt All-Time Favorite — frische Beeren- & Rosatöne auf sanftem Creme",
+    "colors": [
+      171,
+      175,
+      176,
+      177,
+      178
+    ],
+    "roles": {
+      "bg": 171,
+      "text": 175,
+      "accents": [
+        176,
+        177,
+        178
+      ]
+    }
+  },
+  {
+    "id": "online-3",
+    "number": 3,
+    "title": "Ballet Slipper & Espresso",
+    "category": "pastel",
+    "categoryLabel": "Pastel & Soft",
+    "sourceNote": "Modern Coquette & Editorial Trend — zartes Ballett-Rosa geerdet durch dunklen Espresso",
+    "colors": [
+      179,
+      180,
+      181,
+      182,
+      183
+    ],
+    "roles": {
+      "bg": 179,
+      "text": 180,
+      "accents": [
+        181,
+        182,
+        183
+      ]
+    }
+  },
+  {
+    "id": "online-4",
+    "number": 4,
+    "title": "Lavender Milk & Oat",
+    "category": "pastel",
+    "categoryLabel": "Pastel & Soft",
+    "sourceNote": "Coolors Soft UI Favorit — beruhigendes Pastell-Lavendel mit sanftem Mint-Akzent",
+    "colors": [
+      184,
+      185,
+      186,
+      187,
+      188
+    ],
+    "roles": {
+      "bg": 184,
+      "text": 185,
+      "accents": [
+        186,
+        187,
+        188
+      ]
+    }
+  },
+  {
+    "id": "online-5",
+    "number": 5,
+    "title": "Peach Sorbet & Sage",
+    "category": "pastel",
+    "categoryLabel": "Pastel & Soft",
+    "sourceNote": "Color Hunt Spring Bestseller — Pfirsich-Koralle kombiniert mit ruhigem Salbeigrün",
+    "colors": [
+      171,
+      189,
+      190,
+      191,
+      43
+    ],
+    "roles": {
+      "bg": 171,
+      "text": 189,
+      "accents": [
+        190,
+        191,
+        43
+      ]
+    }
+  },
+  {
+    "id": "online-6",
+    "number": 6,
+    "title": "Sakura Cloud & Dusty Mauve",
+    "category": "pastel",
+    "categoryLabel": "Pastel & Soft",
+    "sourceNote": "Aesthetic Portfolio Favorit — gedeckte Mauve- und Kirschblütentöne mit Champagner",
+    "colors": [
+      192,
+      193,
+      194,
+      195,
+      160
+    ],
+    "roles": {
+      "bg": 192,
+      "text": 193,
+      "accents": [
+        194,
+        195,
+        160
+      ]
+    }
+  },
+  {
+    "id": "online-7",
+    "number": 7,
+    "title": "Cloud Dancer & Warm Clay",
+    "category": "editorial",
+    "categoryLabel": "Editorial & Luxury",
+    "sourceNote": "Pantone / Architektur-Minimalismus — warmes Off-White mit edlem Terrakotta & Kakao",
+    "colors": [
+      166,
+      196,
+      197,
+      198,
+      199
+    ],
+    "roles": {
+      "bg": 166,
+      "text": 196,
+      "accents": [
+        197,
+        198,
+        199
+      ]
+    }
+  },
+  {
+    "id": "online-8",
+    "number": 8,
+    "title": "Neutral Iced Matcha",
+    "category": "editorial",
+    "categoryLabel": "Editorial & Luxury",
+    "sourceNote": "Slow-Living & Wellness Webdesign-Trend — organisches Matcha-Oliv auf warmem Papierweiß",
+    "colors": [
+      200,
+      201,
+      202,
+      203,
+      204
+    ],
+    "roles": {
+      "bg": 200,
+      "text": 201,
+      "accents": [
+        202,
+        203,
+        204
+      ]
+    }
+  },
+  {
+    "id": "online-9",
+    "number": 9,
+    "title": "Parisian Navy & Champagne",
+    "category": "editorial",
+    "categoryLabel": "Editorial & Luxury",
+    "sourceNote": "Quiet Luxury Klassiker — tiefes Marineblau und Champagnergold auf Elfenbein",
+    "colors": [
+      200,
+      205,
+      206,
+      207,
+      208
+    ],
+    "roles": {
+      "bg": 200,
+      "text": 205,
+      "accents": [
+        206,
+        207,
+        208
+      ]
+    }
+  },
+  {
+    "id": "online-10",
+    "number": 10,
+    "title": "Kinfolk Linen & Terracotta",
+    "category": "editorial",
+    "categoryLabel": "Editorial & Luxury",
+    "sourceNote": "Magazin- & Interior-Palette — handwerkliche Erdtöne mit warmem Senfgold",
+    "colors": [
+      166,
+      180,
+      209,
+      59,
+      210
+    ],
+    "roles": {
+      "bg": 166,
+      "text": 180,
+      "accents": [
+        209,
+        59,
+        210
+      ]
+    }
+  },
+  {
+    "id": "online-11",
+    "number": 11,
+    "title": "Swiss Gallery & Signal Orange",
+    "category": "editorial",
+    "categoryLabel": "Editorial & Luxury",
+    "sourceNote": "Schweizer Grafikdesign-Stil — radikale Klarheit mit International Orange & Kobalt",
+    "colors": [
+      166,
+      158,
+      211,
+      212,
+      213
+    ],
+    "roles": {
+      "bg": 166,
+      "text": 158,
+      "accents": [
+        211,
+        212,
+        213
+      ]
+    }
+  },
+  {
+    "id": "online-12",
+    "number": 12,
+    "title": "Nordic Birch & Fjord Blue",
+    "category": "editorial",
+    "categoryLabel": "Editorial & Luxury",
+    "sourceNote": "Skandinavisches Webdesign — kühles Birkenweiß mit ruhigem Fjordblau & Eukalyptus",
+    "colors": [
+      214,
+      215,
+      216,
+      217,
+      218
+    ],
+    "roles": {
+      "bg": 214,
+      "text": 215,
+      "accents": [
+        216,
+        217,
+        218
+      ]
+    }
+  },
+  {
+    "id": "online-13",
+    "number": 13,
+    "title": "The Grand Budapest Hotel",
+    "category": "cinema",
+    "categoryLabel": "Film & Kunst",
+    "sourceNote": "Wes Anderson Kult-Palette — Pastell-Fassade, Mendl’s Blau und tiefer Lobby-Samt",
+    "colors": [
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225
+    ],
+    "roles": {
+      "bg": 219,
+      "text": 220,
+      "accents": [
+        221,
+        222,
+        223,
+        224,
+        225
+      ]
+    }
+  },
+  {
+    "id": "online-14",
+    "number": 14,
+    "title": "Studio Ghibli Meadow",
+    "category": "cinema",
+    "categoryLabel": "Film & Kunst",
+    "sourceNote": "Inspiriert von Totoro & Chihiro — nostalgisches Naturgrün, Sommerhimmel & Blütenrosa",
+    "colors": [
+      226,
+      189,
+      227,
+      228,
+      229,
+      230
+    ],
+    "roles": {
+      "bg": 226,
+      "text": 189,
+      "accents": [
+        227,
+        228,
+        229,
+        230
+      ]
+    }
+  },
+  {
+    "id": "online-15",
+    "number": 15,
+    "title": "Bauhaus Dessau 1926",
+    "category": "cinema",
+    "categoryLabel": "Film & Kunst",
+    "sourceNote": "Johannes Ittens Bauhaus-Harmonie — ikonische Primärfarben auf warmem Pergament",
+    "colors": [
+      166,
+      158,
+      231,
+      232,
+      233
+    ],
+    "roles": {
+      "bg": 166,
+      "text": 158,
+      "accents": [
+        231,
+        232,
+        233
+      ]
+    }
+  },
+  {
+    "id": "online-16",
+    "number": 16,
+    "title": "Moonrise Kingdom Summer",
+    "category": "cinema",
+    "categoryLabel": "Film & Kunst",
+    "sourceNote": "Wes Andersons Retro-Sommer — warme Pfadfinder-Ockertöne mit Koralle & See-Türkis",
+    "colors": [
+      234,
+      235,
+      236,
+      237,
+      238,
+      239
+    ],
+    "roles": {
+      "bg": 234,
+      "text": 235,
+      "accents": [
+        236,
+        237,
+        238,
+        239
+      ]
+    }
+  },
+  {
+    "id": "online-17",
+    "number": 17,
+    "title": "Howl’s Sunset Harbor",
+    "category": "cinema",
+    "categoryLabel": "Film & Kunst",
+    "sourceNote": "Malerische Anime-Abendstimmung — Aprikosen-Himmel, Sternen-Petrol & Flammenglut",
+    "colors": [
+      240,
+      241,
+      242,
+      243,
+      244,
+      245
+    ],
+    "roles": {
+      "bg": 240,
+      "text": 241,
+      "accents": [
+        242,
+        243,
+        244,
+        245
+      ]
+    }
+  },
+  {
+    "id": "online-18",
+    "number": 18,
+    "title": "Amalfi Coast Majolica",
+    "category": "cinema",
+    "categoryLabel": "Film & Kunst",
+    "sourceNote": "Mediterrane Keramik-Palette — Amalfi-Zitrone, Majolika-Blau & Bougainvillea-Pink",
+    "colors": [
+      171,
+      246,
+      247,
+      248,
+      249,
+      250
+    ],
+    "roles": {
+      "bg": 171,
+      "text": 246,
+      "accents": [
+        247,
+        248,
+        249,
+        250
+      ]
+    }
+  },
+  {
+    "id": "online-19",
+    "number": 19,
+    "title": "Catppuccin Mocha",
+    "category": "darkcult",
+    "categoryLabel": "Dark Mode Kult",
+    "sourceNote": "Eines der beliebtesten Community-Themes weltweit — samtiges Dunkel mit Pastell-Akzenten",
+    "colors": [
+      251,
+      252,
+      253,
+      254,
+      255,
+      256,
+      257
+    ],
+    "roles": {
+      "bg": 251,
+      "text": 252,
+      "accents": [
+        253,
+        254,
+        255,
+        256,
+        257
+      ]
+    }
+  },
+  {
+    "id": "online-20",
+    "number": 20,
+    "title": "Rosé Pine",
+    "category": "darkcult",
+    "categoryLabel": "Dark Mode Kult",
+    "sourceNote": "Kult-Designsystem für gemütlichen Minimalismus — Kiefern-Nacht mit Rosé & Gold",
+    "colors": [
+      258,
+      259,
+      9,
+      260,
+      261,
+      262,
+      263
+    ],
+    "roles": {
+      "bg": 258,
+      "text": 259,
+      "accents": [
+        9,
+        260,
+        261,
+        262,
+        263
+      ]
+    }
+  },
+  {
+    "id": "online-21",
+    "number": 21,
+    "title": "Tokyo Night",
+    "category": "darkcult",
+    "categoryLabel": "Dark Mode Kult",
+    "sourceNote": "Atmosphärische Cyberpunk-Ästhetik — Tokios Neonlichter bei Nachtregen",
+    "colors": [
+      258,
+      264,
+      265,
+      266,
+      9,
+      267,
+      268
+    ],
+    "roles": {
+      "bg": 258,
+      "text": 264,
+      "accents": [
+        265,
+        266,
+        9,
+        267,
+        268
+      ]
+    }
+  },
+  {
+    "id": "online-22",
+    "number": 22,
+    "title": "Nord Polar Aurora",
+    "category": "darkcult",
+    "categoryLabel": "Dark Mode Kult",
+    "sourceNote": "Arktischer UI-Klassiker — ruhiges Polar-Schiefergrau mit Frost-Blau & Nordlichtern",
+    "colors": [
+      269,
+      270,
+      271,
+      120,
+      272,
+      273,
+      274
+    ],
+    "roles": {
+      "bg": 269,
+      "text": 270,
+      "accents": [
+        271,
+        120,
+        272,
+        273,
+        274
+      ]
+    }
+  },
+  {
+    "id": "online-23",
+    "number": 23,
+    "title": "Gruvbox Retro Groove",
+    "category": "darkcult",
+    "categoryLabel": "Dark Mode Kult",
+    "sourceNote": "Legendäre warme Retro-Palette — extrem augenschonend durch erdige 70s-Akzente",
+    "colors": [
+      275,
+      276,
+      277,
+      278,
+      279,
+      280,
+      281
+    ],
+    "roles": {
+      "bg": 275,
+      "text": 276,
+      "accents": [
+        277,
+        278,
+        279,
+        280,
+        281
+      ]
+    }
+  },
+  {
+    "id": "online-24",
+    "number": 24,
+    "title": "Dracula Classic",
+    "category": "darkcult",
+    "categoryLabel": "Dark Mode Kult",
+    "sourceNote": "Weltbekanntes High-Contrast Dark Theme — leuchtendes Violett, Pink & Mint",
+    "colors": [
+      282,
+      200,
+      283,
+      284,
+      285,
+      286
+    ],
+    "roles": {
+      "bg": 282,
+      "text": 200,
+      "accents": [
+        283,
+        284,
+        285,
+        286
+      ]
+    }
+  },
+  {
+    "id": "online-25",
+    "number": 25,
+    "title": "Midnight Clay & Terracotta",
+    "category": "tech",
+    "categoryLabel": "Modern Tech & Dark",
+    "sourceNote": "Editorial Dark-Mode Trend — warmes Dunkelbraun statt kaltem Schwarz mit Pastell-Terrakotta",
+    "colors": [
+      158,
+      166,
+      287,
+      288,
+      289
+    ],
+    "roles": {
+      "bg": 158,
+      "text": 166,
+      "accents": [
+        287,
+        288,
+        289
+      ]
+    }
+  },
+  {
+    "id": "online-26",
+    "number": 26,
+    "title": "Moss & Midnight Botanical",
+    "category": "tech",
+    "categoryLabel": "Modern Tech & Dark",
+    "sourceNote": "Beliebter organischer Dark-Mode für moderne Apps & Dashboards",
+    "colors": [
+      158,
+      166,
+      88,
+      290,
+      291
+    ],
+    "roles": {
+      "bg": 158,
+      "text": 166,
+      "accents": [
+        88,
+        290,
+        291
+      ]
+    }
+  },
+  {
+    "id": "online-27",
+    "number": 27,
+    "title": "Twilight Lavender & Slate",
+    "category": "tech",
+    "categoryLabel": "Modern Tech & Dark",
+    "sourceNote": "Subtle Luxury SaaS UI — samtiges Schieferschwarz mit edlem Pastell-Lavendel",
+    "colors": [
+      158,
+      214,
+      292,
+      293,
+      294
+    ],
+    "roles": {
+      "bg": 158,
+      "text": 214,
+      "accents": [
+        292,
+        293,
+        294
+      ]
+    }
+  },
+  {
+    "id": "online-28",
+    "number": 28,
+    "title": "Regal Midnight & Gold",
+    "category": "tech",
+    "categoryLabel": "Modern Tech & Dark",
+    "sourceNote": "Color Hunt Top-Favorit für edle Nacht-Interfaces — Mitternachtsblau & Gold",
+    "colors": [
+      205,
+      295,
+      207,
+      296,
+      297
+    ],
+    "roles": {
+      "bg": 205,
+      "text": 295,
+      "accents": [
+        207,
+        296,
+        297
+      ]
+    }
+  },
+  {
+    "id": "online-29",
+    "number": 29,
+    "title": "Transformative Teal & Zinc",
+    "category": "tech",
+    "categoryLabel": "Modern Tech & Dark",
+    "sourceNote": "WGSN / Modern AI & Fintech Trend — tiefes Zink-Schwarz mit elektrischem Cyan & Teal",
+    "colors": [
+      298,
+      184,
+      299,
+      300,
+      301
+    ],
+    "roles": {
+      "bg": 298,
+      "text": 184,
+      "accents": [
+        299,
+        300,
+        301
+      ]
+    }
+  },
+  {
+    "id": "online-30",
+    "number": 30,
+    "title": "Carbon Mint & Anthracite",
+    "category": "tech",
+    "categoryLabel": "Modern Tech & Dark",
+    "sourceNote": "High-Performance Dashboard Klassiker — leuchtendes Mint auf mattem Anthrazit",
+    "colors": [
+      302,
+      184,
+      303,
+      304,
+      305
+    ],
+    "roles": {
+      "bg": 302,
+      "text": 184,
+      "accents": [
+        303,
+        304,
+        305
+      ]
+    }
+  },
+  {
+    "id": "online-31",
+    "number": 31,
+    "title": "Kyoto Matcha & Azuki Bean",
+    "category": "nature",
+    "categoryLabel": "Natur & Retro",
+    "sourceNote": "Moderne japanische Café-Ästhetik — Uji-Matcha, rote Azuki-Bohne & geröstetes Kinako-Gold",
+    "colors": [
+      166,
+      306,
+      250,
+      307,
+      308
+    ],
+    "roles": {
+      "bg": 166,
+      "text": 306,
+      "accents": [
+        250,
+        307,
+        308
+      ]
+    }
+  },
+  {
+    "id": "online-32",
+    "number": 32,
+    "title": "70s Vinyl & Mustard Groove",
+    "category": "nature",
+    "categoryLabel": "Natur & Retro",
+    "sourceNote": "Beliebte Retro-Poster- & Branding-Kombi — Burnt Orange, Senfgold & tiefes Petrol",
+    "colors": [
+      309,
+      306,
+      310,
+      311,
+      312,
+      208
+    ],
+    "roles": {
+      "bg": 309,
+      "text": 306,
+      "accents": [
+        310,
+        311,
+        312,
+        208
+      ]
+    }
+  },
+  {
+    "id": "online-33",
+    "number": 33,
+    "title": "Botanical Apothecary",
+    "category": "nature",
+    "categoryLabel": "Natur & Retro",
+    "sourceNote": "Inspiriert von Naturkosmetik & Aesop — Braunglas, Kräuter-Oliv & warmer Lehm",
+    "colors": [
+      166,
+      313,
+      314,
+      315,
+      316
+    ],
+    "roles": {
+      "bg": 166,
+      "text": 313,
+      "accents": [
+        314,
+        315,
+        316
+      ]
+    }
+  },
+  {
+    "id": "online-34",
+    "number": 34,
+    "title": "Desert Mirage & Cactus",
+    "category": "nature",
+    "categoryLabel": "Natur & Retro",
+    "sourceNote": "Coolors Southwest Favorit — Adobe-Sonne, Kaktusgrün & Türkisstein auf Dünensand",
+    "colors": [
+      317,
+      318,
+      319,
+      320,
+      321
+    ],
+    "roles": {
+      "bg": 317,
+      "text": 318,
+      "accents": [
+        319,
+        320,
+        321
+      ]
+    }
+  },
+  {
+    "id": "online-35",
+    "number": 35,
+    "title": "Oceanic Breeze & Coral Reef",
+    "category": "nature",
+    "categoryLabel": "Natur & Retro",
+    "sourceNote": "Frische Sommer- & Travel-Harmonie — Pazifik-Petrol mit lebendigem Korallenrot",
+    "colors": [
+      214,
+      322,
+      323,
+      324,
+      325
+    ],
+    "roles": {
+      "bg": 214,
+      "text": 322,
+      "accents": [
+        323,
+        324,
+        325
+      ]
+    }
+  },
+  {
+    "id": "online-36",
+    "number": 36,
+    "title": "Berry Fizz & Electric Cobalt",
+    "category": "nature",
+    "categoryLabel": "Natur & Retro",
+    "sourceNote": "Moderner Creative-Agency-Hit — knalliges Kobaltblau & Himbeer-Pink auf ruhigem Milchweiß",
+    "colors": [
+      192,
+      258,
+      326,
+      327,
+      328,
+      329
+    ],
+    "roles": {
+      "bg": 192,
+      "text": 258,
+      "accents": [
+        326,
+        327,
+        328,
+        329
+      ]
+    }
   }
 ];

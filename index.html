@@ -14,16 +14,16 @@
     <!-- LEFT SIDEBAR: PALETTE STUDIO -->
     <aside class="studio-sidebar" id="studioSidebar">
       <div class="sidebar-header">
-        <div class="brand-badge">SANZO WADA · VOL. 2</div>
+        <div class="brand-badge">SANZO WADA VOL. 2 + ONLINE TRENDS</div>
         <h1 class="studio-title">Color Dictionary Studio</h1>
-        <p class="studio-subtitle">171 Originalfarben &amp; 233 Buch-Paletten live testen</p>
+        <p class="studio-subtitle">171 Buchfarben + 159 neue Trendfarben · 269 Paletten live</p>
       </div>
 
       <!-- Sidebar Navigation Tabs -->
       <div class="sidebar-tabs" role="tablist">
-        <button class="tab-btn active" data-tab="builder" role="tab">Eigene Palette</button>
-        <button class="tab-btn" data-tab="catalog" role="tab">Farbbuch (171)</button>
-        <button class="tab-btn" data-tab="combos" role="tab">Vol. 2 Kombis</button>
+        <button class="tab-btn active" data-tab="builder" role="tab">Palette</button>
+        <button class="tab-btn" data-tab="catalog" role="tab">Farben (330)</button>
+        <button class="tab-btn" data-tab="combos" role="tab">Kombis (269)</button>
         <button class="tab-btn" data-tab="saved" role="tab">Favoriten <span id="savedCountBadge" class="count-pill">0</span></button>
       </div>
 
@@ -66,8 +66,13 @@
             </div>
             <button class="text-link-btn" id="btnOpenFullCatalog">Alle Details →</button>
           </div>
+          <div class="source-filter-bar" id="quickSourceBar">
+            <button class="src-pill active" data-qsrc="all">Alle (330)</button>
+            <button class="src-pill" data-qsrc="wada">📖 Wada Buch (171)</button>
+            <button class="src-pill" data-qsrc="online">🌐 Neu / Online (159)</button>
+          </div>
           <div class="search-input-wrap">
-            <input type="text" id="quickSearchInput" placeholder="Suchen z. B. Nile Blue, Carmine, Pompeian Red..." autocomplete="off" />
+            <input type="text" id="quickSearchInput" placeholder="Suchen z. B. Nile Blue, Matcha, Mocha, Strawberry..." autocomplete="off" />
             <button class="clear-search-btn" id="btnClearQuickSearch" title="Suche leeren">×</button>
           </div>
           <div class="family-filter-bar" id="quickFamilyBar"></div>
@@ -87,32 +92,37 @@
         </div>
       </section>
 
-      <!-- TAB 2: FULL BOOK COLOR INDEX (171 COLORS) -->
+      <!-- TAB 2: FULL COLOR CATALOG (171 BOOK + 159 NEW ONLINE COLORS) -->
       <section class="tab-panel" id="tab-catalog">
         <div class="catalog-controls">
           <div class="target-slot-selector">
             <label for="catalogTargetSelect">Klick setzt Farbe für:</label>
             <select id="catalogTargetSelect"></select>
           </div>
+          <div class="source-filter-bar" id="catalogSourceBar">
+            <button class="src-pill active" data-csrc="all">Alle (330)</button>
+            <button class="src-pill" data-csrc="wada">📖 Wada Buch (171)</button>
+            <button class="src-pill" data-csrc="online">🌐 Neu / Online (159)</button>
+          </div>
           <div class="search-input-wrap">
-            <input type="text" id="catalogSearchInput" placeholder="Farbname, Hex, Japanisch (z. B. Nile Blue, sakura)..." autocomplete="off" />
+            <input type="text" id="catalogSearchInput" placeholder="Farbname, Hex, Stil (z. B. Nile Blue, Terracotta, Mocha)..." autocomplete="off" />
           </div>
           <div class="family-filter-bar" id="catalogFamilyBar"></div>
         </div>
         <div class="book-chips-list" id="bookChipsList"></div>
       </section>
 
-      <!-- TAB 3: VOL. 2 COMBINATIONS (233 BOOK PALETTES) -->
+      <!-- TAB 3: COMBINATIONS (36 CURATED ONLINE TRENDS + 233 VOL. 2 BOOK PALETTES) -->
       <section class="tab-panel" id="tab-combos">
         <div class="combos-controls">
-          <p class="combos-intro">Original-Kombinationen aus <em>A Dictionary of Color Combinations Vol. 2</em> (Jahreszeiten Nr. 1–72 &amp; Design/Kimono Nr. 73–233). Klicke auf eine Karte, um sie live anzuwenden!</p>
+          <div class="combo-source-switcher" id="comboSourceSwitcher">
+            <button class="src-pill active" data-combosrc="online">🌐 Beliebte Online-Kombis (36)</button>
+            <button class="src-pill" data-combosrc="wada">📖 Vol. 2 Buch (233)</button>
+          </div>
+          <p class="combos-intro" id="combosIntroText">Kuratierte Lieblings-Farbkombinationen aus Webdesign, Color Hunt, Coolors, Film &amp; Kult-Themes — inkl. neu ergänzter Farben, die im Buch fehlten.</p>
           <div class="combo-filter-row">
-            <input type="text" id="comboSearchInput" placeholder="Nr. oder Farbe suchen (z. B. 42, Nile Blue)..." autocomplete="off" />
-            <select id="comboSectionFilter">
-              <option value="all">Alle (1–233)</option>
-              <option value="seasons">Jahreszeiten (1–72)</option>
-              <option value="applied">Design &amp; Kimono (73–233)</option>
-            </select>
+            <input type="text" id="comboSearchInput" placeholder="Name, Stil oder Farbe suchen..." autocomplete="off" />
+            <select id="comboSectionFilter"></select>
           </div>
           <button class="action-chip full-width-btn" id="btnRotateComboMapping">
             <span>↻</span> Reihenfolge der aktuellen Farben durchrotieren
