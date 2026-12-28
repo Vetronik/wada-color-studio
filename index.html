@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wada Color Studio — Vol. 2 Live Palette Visualizer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="studio-layout">
+    <!-- LEFT SIDEBAR: PALETTE STUDIO -->
+    <aside class="studio-sidebar" id="studioSidebar">
+      <div class="sidebar-header">
+        <div class="brand-badge">SANZO WADA · VOL. 2</div>
+        <h1 class="studio-title">Color Dictionary Studio</h1>
+        <p class="studio-subtitle">171 Originalfarben &amp; 233 Buch-Paletten live testen</p>
+      </div>
+
+      <!-- Sidebar Navigation Tabs -->
+      <div class="sidebar-tabs" role="tablist">
+        <button class="tab-btn active" data-tab="builder" role="tab">Eigene Palette</button>
+        <button class="tab-btn" data-tab="catalog" role="tab">Farbbuch (171)</button>
+        <button class="tab-btn" data-tab="combos" role="tab">Vol. 2 Kombis</button>
+        <button class="tab-btn" data-tab="saved" role="tab">Favoriten <span id="savedCountBadge" class="count-pill">0</span></button>
+      </div>
+
+      <!-- TAB 1: PALETTE BUILDER -->
+      <section class="tab-panel active" id="tab-builder">
+        <div class="panel-actions-row">
+          <button class="action-chip" id="btnRandomHarmony" title="Harmonische Zufallspalette aus dem Buch">
+            <span>✦</span> Zufalls-Harmonie
+          </button>
+          <button class="action-chip" id="btnSwapBgText" title="Hintergrund &amp; Schriftfarbe tauschen">
+            <span>⇄</span> BG / Text
+          </button>
+          <button class="action-chip primary-chip" id="btnSaveFavorite" title="Aktuelle Kombination in Favoriten speichern">
+            <span>♥</span> Merken
+          </button>
+        </div>
+
+        <div class="slots-section-label">Basis-Farben</div>
+        <div id="baseSlotsContainer" class="slots-list"></div>
+
+        <div class="slots-header-row">
+          <span class="slots-section-label">Akzentfarben (<span id="activeAccentCountLabel">3</span> / 5 aktiv)</span>
+          <div class="accent-quick-count" title="Anzahl aktiver Akzentfarben schnell wählen">
+            <button class="num-pill" data-accents="1">1</button>
+            <button class="num-pill" data-accents="2">2</button>
+            <button class="num-pill active" data-accents="3">3</button>
+            <button class="num-pill" data-accents="4">4</button>
+            <button class="num-pill" data-accents="5">5</button>
+          </div>
+        </div>
+        <p class="slots-hint">Du brauchst nicht alle 5 — schalte Akzent 2–5 einzeln ein/aus oder wähle oben 1–5. Die Live-Website passt sich automatisch an!</p>
+        <div id="accentSlotsContainer" class="slots-list"></div>
+
+        <!-- Inline Quick Swatch Picker for currently selected slot -->
+        <div class="quick-picker-card" id="quickPickerCard">
+          <div class="quick-picker-top">
+            <div>
+              <span class="qp-eyebrow">Farbe wählen für:</span>
+              <strong id="qpActiveSlotName">Hintergrund</strong>
+            </div>
+            <button class="text-link-btn" id="btnOpenFullCatalog">Alle Details →</button>
+          </div>
+          <div class="search-input-wrap">
+            <input type="text" id="quickSearchInput" placeholder="Suchen z. B. Nile Blue, Carmine, Pompeian Red..." autocomplete="off" />
+            <button class="clear-search-btn" id="btnClearQuickSearch" title="Suche leeren">×</button>
+          </div>
+          <div class="family-filter-bar" id="quickFamilyBar"></div>
+          <div class="swatch-mini-grid" id="quickSwatchGrid"></div>
+        </div>
+
+        <!-- Export & Contrast Box -->
+        <div class="export-card">
+          <div class="contrast-row">
+            <span>Lesbarkeit (BG ↔ Schrift):</span>
+            <strong id="contrastBadge" class="contrast-pill">--</strong>
+          </div>
+          <div class="export-btns">
+            <button class="secondary-btn" id="btnCopyCss">CSS Variablen kopieren</button>
+            <button class="secondary-btn" id="btnCopyJson">Hex &amp; Namen kopieren</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 2: FULL BOOK COLOR INDEX (171 COLORS) -->
+      <section class="tab-panel" id="tab-catalog">
+        <div class="catalog-controls">
+          <div class="target-slot-selector">
+            <label for="catalogTargetSelect">Klick setzt Farbe für:</label>
+            <select id="catalogTargetSelect"></select>
+          </div>
+          <div class="search-input-wrap">
+            <input type="text" id="catalogSearchInput" placeholder="Farbname, Hex, Japanisch (z. B. Nile Blue, sakura)..." autocomplete="off" />
+          </div>
+          <div class="family-filter-bar" id="catalogFamilyBar"></div>
+        </div>
+        <div class="book-chips-list" id="bookChipsList"></div>
+      </section>
+
+      <!-- TAB 3: VOL. 2 COMBINATIONS (233 BOOK PALETTES) -->
+      <section class="tab-panel" id="tab-combos">
+        <div class="combos-controls">
+          <p class="combos-intro">Original-Kombinationen aus <em>A Dictionary of Color Combinations Vol. 2</em> (Jahreszeiten Nr. 1–72 &amp; Design/Kimono Nr. 73–233). Klicke auf eine Karte, um sie live anzuwenden!</p>
+          <div class="combo-filter-row">
+            <input type="text" id="comboSearchInput" placeholder="Nr. oder Farbe suchen (z. B. 42, Nile Blue)..." autocomplete="off" />
+            <select id="comboSectionFilter">
+              <option value="all">Alle (1–233)</option>
+              <option value="seasons">Jahreszeiten (1–72)</option>
+              <option value="applied">Design &amp; Kimono (73–233)</option>
+            </select>
+          </div>
+          <button class="action-chip full-width-btn" id="btnRotateComboMapping">
+            <span>↻</span> Reihenfolge der aktuellen Farben durchrotieren
+          </button>
+        </div>
+        <div class="combos-list" id="combosList"></div>
+      </section>
+
+      <!-- TAB 4: SAVED FAVORITES -->
+      <section class="tab-panel" id="tab-saved">
+        <div class="saved-header">
+          <p class="combos-intro">Deine gespeicherten Lieblingskombinationen (werden lokal im Browser gemerkt).</p>
+          <button class="action-chip full-width-btn primary-chip" id="btnSaveFavoriteFromTab">
+            <span>♥</span> Aktuelle Palette jetzt speichern
+          </button>
+        </div>
+        <div id="savedPalettesList" class="saved-list"></div>
+      </section>
+    </aside>
+
+    <!-- RIGHT MAIN AREA: LIVE INTERACTIVE WEBSITE PREVIEW -->
+    <main class="preview-workspace">
+      <!-- Top Floating Toolbar -->
+      <header class="workspace-toolbar">
+        <div class="toolbar-left">
+          <button class="sidebar-toggle-btn" id="btnToggleSidebar" title="Seitenleiste ein-/ausblenden">☰ Studio</button>
+          <div class="view-switcher" role="group" aria-label="Vorschau-Modus">
+            <button class="view-btn active" data-view="landing">Editorial &amp; Web-App</button>
+            <button class="view-btn" data-view="dashboard">Analytics Dashboard</button>
+            <button class="view-btn" data-view="poster">Buch-Poster &amp; Karten</button>
+          </div>
+        </div>
+        <div class="active-palette-strip" id="toolbarPaletteStrip" title="Aktive Farben — Klicken zum Bearbeiten"></div>
+      </header>
+
+      <!-- LIVE THEMED PREVIEW CANVAS -->
+      <div class="live-preview-canvas" id="livePreviewCanvas">
+
+        <!-- VIEW 1: EDITORIAL & WEB APPLICATION -->
+        <div class="preview-view active" id="view-landing">
+          <div class="themed-site">
+            <!-- Site Navigation -->
+            <nav class="ts-navbar">
+              <div class="ts-logo">
+                <span class="ts-logo-mark"></span>
+                <span class="ts-logo-text">Atelier Haishoku</span>
+              </div>
+              <div class="ts-nav-links">
+                <a href="#preview" onclick="return false;" class="ts-nav-link active">Kollektion</a>
+                <a href="#preview" onclick="return false;" class="ts-nav-link">Architektur</a>
+                <a href="#preview" onclick="return false;" class="ts-nav-link">Journal</a>
+                <a href="#preview" onclick="return false;" class="ts-nav-link">Über uns</a>
+              </div>
+              <div class="ts-nav-cta">
+                <span class="ts-status-dot"></span>
+                <button class="ts-btn ts-btn-primary">Projekt starten</button>
+              </div>
+            </nav>
+
+            <!-- Hero Section -->
+            <section class="ts-hero">
+              <div class="ts-hero-content">
+                <div class="ts-badge-row">
+                  <span class="ts-pill ts-pill-a2">Sanzo Wada Edition</span>
+                  <span class="ts-pill ts-pill-a3">Live Farb-Harmonie</span>
+                </div>
+                <h2 class="ts-hero-title">
+                  Farben erleben, bevor die erste Zeile <span class="ts-highlight-text">Design</span> entsteht.
+                </h2>
+                <p class="ts-hero-lead">
+                  Teste Hintergrund, Typografie und bis zu fünf Akzentfarben aus <em>A Dictionary of Color Combinations Vol. 2</em> direkt in einer echten Oberfläche. Egal ob minimalistisch mit einem Akzent oder expressiv mit fünf Tönen.
+                </p>
+                <div class="ts-hero-actions">
+                  <button class="ts-btn ts-btn-primary">Primärer Akzent-Button</button>
+                  <button class="ts-btn ts-btn-secondary">Sekundäre Aktion</button>
+                  <button class="ts-btn ts-btn-ghost">Mehr erfahren →</button>
+                </div>
+
+                <!-- Tags demonstrating dynamic 1..5 accents -->
+                <div class="ts-tag-cloud">
+                  <span class="ts-tag ts-tag-1">● Akzent 1 Fokus</span>
+                  <span class="ts-tag ts-tag-2">● Akzent 2 Detail</span>
+                  <span class="ts-tag ts-tag-3">● Akzent 3 Highlight</span>
+                  <span class="ts-tag ts-tag-4">● Akzent 4 Badge</span>
+                  <span class="ts-tag ts-tag-5">● Akzent 5 Nuance</span>
+                </div>
+              </div>
+
+              <!-- Hero Visual Composition reacting to 1-5 accents -->
+              <div class="ts-hero-visual">
+                <div class="ts-art-card">
+                  <div class="ts-art-shapes">
+                    <div class="art-circle art-c1"></div>
+                    <div class="art-circle art-c2"></div>
+                    <div class="art-arch art-c3"></div>
+                    <div class="art-bar art-c4"></div>
+                    <div class="art-dot art-c5"></div>
+                  </div>
+                  <div class="ts-art-caption">
+                    <span class="ts-art-label" id="previewPaletteTitle">Eigene Wada-Komposition</span>
+                    <span class="ts-art-sub" id="previewAccentSummary">3 Akzentfarben aktiv</span>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- Feature Cards Grid -->
+            <section class="ts-features-grid">
+              <article class="ts-card ts-card-accent-1">
+                <div class="ts-card-icon icon-a1">01</div>
+                <h3>Primäre Führung</h3>
+                <p>Hauptbuttons, wichtige Links und zentrale Marken-Elemente nutzen deinen primären Akzentton für klare Hierarchie.</p>
+                <div class="ts-card-footer">
+                  <span class="ts-link-a1">Komponente ansehen →</span>
+                </div>
+              </article>
+
+              <article class="ts-card ts-card-accent-2">
+                <div class="ts-card-icon icon-a2">02</div>
+                <h3>Sekundäre Balance</h3>
+                <p>Unterstützende Karten, Illustrationen und sanfte Hervorhebungen harmonieren automatisch, auch bei nur 1–2 Akzenten.</p>
+                <div class="ts-card-footer">
+                  <span class="ts-link-a2">Details entdecken →</span>
+                </div>
+              </article>
+
+              <article class="ts-card ts-card-accent-3">
+                <div class="ts-card-icon icon-a3">03</div>
+                <h3>Feine Akzentuierung</h3>
+                <p>Badges, Diagramm-Serien und dekorative Linien greifen Akzent 3 bis 5 auf, sobald du sie in deiner Palette aktivierst.</p>
+                <div class="ts-card-footer">
+                  <span class="ts-link-a3">Stil prüfen →</span>
+                </div>
+              </article>
+            </section>
+
+            <!-- Interactive UI Components Strip -->
+            <section class="ts-ui-showcase">
+              <div class="ts-ui-panel">
+                <div class="ts-panel-header">
+                  <h4>UI-Elemente &amp; Formular-Vorschau</h4>
+                  <span class="ts-small-badge">Echtzeit-Kontrast</span>
+                </div>
+                <div class="ts-form-row">
+                  <input type="text" class="ts-input" value="Nile Blue &amp; Carmine Inspiration" readonly />
+                  <button class="ts-btn ts-btn-accent2">Filtern</button>
+                </div>
+                <div class="ts-progress-list">
+                  <div class="ts-prog-item">
+                    <div class="ts-prog-label"><span>Atmosphäre &amp; Ruhe</span><span>78%</span></div>
+                    <div class="ts-prog-track"><div class="ts-prog-fill fill-a1" style="width: 78%"></div></div>
+                  </div>
+                  <div class="ts-prog-item">
+                    <div class="ts-prog-label"><span>Kontrast &amp; Spannung</span><span>64%</span></div>
+                    <div class="ts-prog-track"><div class="ts-prog-fill fill-a2" style="width: 64%"></div></div>
+                  </div>
+                  <div class="ts-prog-item">
+                    <div class="ts-prog-label"><span>Saisonale Tiefe</span><span>91%</span></div>
+                    <div class="ts-prog-track"><div class="ts-prog-fill fill-a4" style="width: 91%"></div></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="ts-quote-panel">
+                <blockquote class="ts-quote">
+                  „Wahre Farbharmonie entsteht im Zusammenspiel unerwarteter Zwischentöne.“
+                </blockquote>
+                <div class="ts-quote-author">
+                  <div class="ts-avatar">SW</div>
+                  <div>
+                    <strong>Sanzo Wada (和田三造)</strong>
+                    <span>Haishoku Sōkan B-hen · 1934–1935</span>
+                  </div>
+                </div>
+                <div class="ts-alert-banner">
+                  <span class="ts-alert-icon">✦</span>
+                  <div>
+                    <strong>Hinweis-Banner (Akzent 5 / Fallback)</strong>
+                    <p>So wirken Benachrichtigungen und Callouts mit deiner aktuellen Auswahl.</p>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- Live Active Color Swatch Breakdown Footer inside site -->
+            <footer class="ts-palette-footer" id="previewFooterSwatches"></footer>
+          </div>
+        </div>
+
+        <!-- VIEW 2: ANALYTICS & APP DASHBOARD -->
+        <div class="preview-view" id="view-dashboard">
+          <div class="themed-site ts-dashboard">
+            <div class="dash-topbar">
+              <div>
+                <span class="ts-pill ts-pill-a1">Workspace Live</span>
+                <h2 class="dash-heading">Design System &amp; Daten-Visualisierung</h2>
+              </div>
+              <div class="dash-actions">
+                <button class="ts-btn ts-btn-secondary">Exportieren</button>
+                <button class="ts-btn ts-btn-primary">+ Neuer Bericht</button>
+              </div>
+            </div>
+
+            <!-- KPI Cards using Accents 1-4 (with graceful fallback) -->
+            <div class="dash-kpi-grid">
+              <div class="dash-kpi-card kpi-1">
+                <span class="kpi-label">Aktive Besucher</span>
+                <strong class="kpi-value">24.890</strong>
+                <span class="kpi-trend trend-a1">▲ +18,4% diese Woche</span>
+              </div>
+              <div class="dash-kpi-card kpi-2">
+                <span class="kpi-label">Farbharmonie-Score</span>
+                <strong class="kpi-value">98,2%</strong>
+                <span class="kpi-trend trend-a2">● Optimal abgestimmt</span>
+              </div>
+              <div class="dash-kpi-card kpi-3">
+                <span class="kpi-label">Gespeicherte Entwürfe</span>
+                <strong class="kpi-value">142</strong>
+                <span class="kpi-trend trend-a3">▲ +12 neue Sets</span>
+              </div>
+              <div class="dash-kpi-card kpi-4">
+                <span class="kpi-label">Lesbarkeits-Index</span>
+                <strong class="kpi-value" id="dashContrastKpi">AAA</strong>
+                <span class="kpi-trend trend-a4">BG zu Text Kontrast</span>
+              </div>
+            </div>
+
+            <!-- Charts Row demonstrating 1 to 5 accent data series -->
+            <div class="dash-charts-grid">
+              <div class="dash-panel">
+                <div class="ts-panel-header">
+                  <h4>Mehrserien-Balkendiagramm (aktive Palette)</h4>
+                  <span class="ts-small-badge" id="chartSeriesBadge">Serien: Akzent 1–3</span>
+                </div>
+                <div class="bar-chart-area" id="dynamicBarChart"></div>
+                <div class="chart-legend" id="dynamicChartLegend"></div>
+              </div>
+
+              <div class="dash-panel">
+                <div class="ts-panel-header">
+                  <h4>Proportion &amp; Verteilung</h4>
+                </div>
+                <div class="donut-wrap">
+                  <div class="donut-ring" id="dynamicDonutChart">
+                    <div class="donut-hole">
+                      <strong>Vol. 2</strong>
+                      <span>Balance</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="dash-activity-list">
+                  <div class="act-row"><span class="act-dot dot-a1"></span><span>Primäre Interaktionen</span><strong>42%</strong></div>
+                  <div class="act-row"><span class="act-dot dot-a2"></span><span>Sekundäre Flächen</span><strong>28%</strong></div>
+                  <div class="act-row"><span class="act-dot dot-a3"></span><span>Highlights &amp; Status</span><strong>18%</strong></div>
+                  <div class="act-row"><span class="act-dot dot-a5"></span><span>Feine Akzente</span><strong>12%</strong></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- VIEW 3: BOOK POSTER & SWATCH CARDS -->
+        <div class="preview-view" id="view-poster">
+          <div class="themed-site ts-poster-view">
+            <div class="poster-frame">
+              <div class="poster-header">
+                <span class="poster-jp">配色総鑑 · 第二巻</span>
+                <h2 class="poster-main-title">A Dictionary of Color Combinations</h2>
+                <p class="poster-sub">Sanzo Wada · Vol. 2 Personal Color Study</p>
+              </div>
+
+              <!-- Dynamic Bauhaus / Japanese Textile Geometric Composition -->
+              <div class="poster-canvas-grid" id="posterGeometricArt"></div>
+
+              <!-- Detailed Book Chips Strip -->
+              <div class="poster-chips-showcase" id="posterChipsShowcase"></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </main>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toastNotification" class="toast" aria-live="polite"></div>
+
+  <script src="colors-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
